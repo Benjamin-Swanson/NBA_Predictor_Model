@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:23:52+00:00",
+ "generated_at": "2026-11-28T23:20:31+00:00",
  "date": "2026-11-28",
  "ratings_through": "2026-11-27",
  "unmatched_injuries": [],
@@ -115,17 +115,17 @@
    "neutral": false,
    "home_name": "Charlotte Hornets",
    "away_name": "Brooklyn Nets",
-   "home_win_prob": 0.7521,
-   "home_pts": 116.5,
-   "away_pts": 107.4,
+   "home_win_prob": 0.7715,
+   "home_pts": 117.0,
+   "away_pts": 106.9,
    "margin_pct": {
-    "5": -13.7,
-    "25": 0.1,
-    "50": 9.4,
-    "75": 18.5,
-    "95": 31.5
+    "5": -12.8,
+    "25": 1.0,
+    "50": 10.3,
+    "75": 19.4,
+    "95": 32.4
    },
-   "total_mean": 224.0,
+   "total_mean": 224.1,
    "total_pct": {
     "5": 194.2,
     "25": 211.8,
@@ -137,10 +137,10 @@
    "rest_away": 1,
    "injuries_home": [
     {
-     "name": "Grayson Allen",
-     "status": "Out",
-     "note": "Allen (concussion) has been upgraded to probable for Saturday's game against the Nets.",
-     "out": true
+     "name": "Moussa Diabat\u00e9",
+     "status": "Day-To-Day",
+     "note": "Diabate (illness) is questionable to play Saturday's game against the Nets.",
+     "out": false
     },
     {
      "name": "Michael Ajayi",
@@ -186,22 +186,22 @@
    "neutral": false,
    "home_name": "Chicago Bulls",
    "away_name": "Indiana Pacers",
-   "home_win_prob": 0.6434,
-   "home_pts": 118.8,
+   "home_win_prob": 0.6413,
+   "home_pts": 118.7,
    "away_pts": 114.0,
    "margin_pct": {
-    "5": -18.1,
+    "5": -18.2,
     "25": -4.3,
-    "50": 5.0,
+    "50": 4.9,
     "75": 14.1,
-    "95": 27.1
+    "95": 27.0
    },
    "total_mean": 232.8,
    "total_pct": {
     "5": 203.0,
-    "25": 220.6,
-    "50": 232.9,
-    "75": 245.1,
+    "25": 220.5,
+    "50": 232.8,
+    "75": 245.0,
     "95": 262.5
    },
    "rest_home": 3,
@@ -239,6 +239,12 @@
     }
    ],
    "injuries_away": [
+    {
+     "name": "Johnny Furphy",
+     "status": "Out",
+     "note": "The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",
+     "out": true
+    },
     {
      "name": "Quenton Jackson",
      "status": "Out",
@@ -323,6 +329,12 @@
    ],
    "injuries_away": [
     {
+     "name": "Jaylin Williams",
+     "status": "Out",
+     "note": "Williams (back) is listed as out for Saturday's game against Milwaukee.",
+     "out": true
+    },
+    {
      "name": "Nikola Topi\u0107",
      "status": "Out",
      "note": "Topic (hip) is out for Saturday's game against the Bucks, Brandon Rahbar of DailyThunder.com reports.",
@@ -332,12 +344,6 @@
      "name": "Aday Mara",
      "status": "Out",
      "note": "Mara (leg) is out for Saturday's game versus the Bucks, per Clemente Almanza of USA Today.",
-     "out": true
-    },
-    {
-     "name": "Jaylin Williams",
-     "status": "Out",
-     "note": "Williams (back) is listed as out for Wednesday's game against Minnesota.",
      "out": true
     },
     {

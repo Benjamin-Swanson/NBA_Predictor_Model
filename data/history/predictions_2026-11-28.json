@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:23:52+00:00",
+ "generated_at": "2026-11-28T23:20:31+00:00",
  "date": "2026-11-28",
  "ratings_through": "2026-11-27",
  "unmatched_injuries": [],
@@ -188,22 +188,22 @@
    "neutral": false,
    "home_name": "Chicago Bulls",
    "away_name": "Indiana Pacers",
-   "home_win_prob": 0.6434,
-   "home_pts": 118.8,
+   "home_win_prob": 0.6413,
+   "home_pts": 118.7,
    "away_pts": 114.0,
    "margin_pct": {
-    "5": -18.1,
+    "5": -18.2,
     "25": -4.3,
-    "50": 5.0,
+    "50": 4.9,
     "75": 14.1,
-    "95": 27.1
+    "95": 27.0
    },
    "total_mean": 232.8,
    "total_pct": {
     "5": 203.0,
-    "25": 220.6,
-    "50": 232.9,
-    "75": 245.1,
+    "25": 220.5,
+    "50": 232.8,
+    "75": 245.0,
     "95": 262.5
    },
    "rest_home": 3,
@@ -242,6 +242,12 @@
    ],
    "injuries_away": [
     {
+     "name": "Johnny Furphy",
+     "status": "Out",
+     "note": "The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",
+     "out": true
+    },
+    {
      "name": "Quenton Jackson",
      "status": "Out",
      "note": "Jackson has been ruled out for Saturday's game against the Bulls due to personal reasons.",
@@ -266,7 +272,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-11-28T21:23:52+00:00"
+   "predicted_at": "2026-11-28T23:20:31+00:00"
   },
   {
    "game_id": "0022600300",
@@ -326,6 +332,12 @@
    ],
    "injuries_away": [
     {
+     "name": "Jaylin Williams",
+     "status": "Out",
+     "note": "Williams (back) is listed as out for Saturday's game against Milwaukee.",
+     "out": true
+    },
+    {
      "name": "Nikola Topi\u0107",
      "status": "Out",
      "note": "Topic (hip) is out for Saturday's game against the Bucks, Brandon Rahbar of DailyThunder.com reports.",
@@ -335,12 +347,6 @@
      "name": "Aday Mara",
      "status": "Out",
      "note": "Mara (leg) is out for Saturday's game versus the Bucks, per Clemente Almanza of USA Today.",
-     "out": true
-    },
-    {
-     "name": "Jaylin Williams",
-     "status": "Out",
-     "note": "Williams (back) is listed as out for Wednesday's game against Minnesota.",
      "out": true
     },
     {
@@ -368,7 +374,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-11-28T21:23:52+00:00"
+   "predicted_at": "2026-11-28T23:20:31+00:00"
   },
   {
    "game_id": "0022600301",
@@ -452,7 +458,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-11-28T21:23:52+00:00"
+   "predicted_at": "2026-11-28T23:20:31+00:00"
   }
  ]
 }
