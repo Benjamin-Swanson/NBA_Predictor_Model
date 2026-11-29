@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T21:00:13+00:00",
+ "generated_at": "2026-11-29T23:00:15+00:00",
  "date": "2026-11-29",
  "ratings_through": "2026-11-28",
  "unmatched_injuries": [],
@@ -611,23 +611,23 @@
    "neutral": false,
    "home_name": "Golden State Warriors",
    "away_name": "Los Angeles Clippers",
-   "home_win_prob": 0.572,
+   "home_win_prob": 0.5886,
    "home_pts": 113.0,
-   "away_pts": 110.7,
+   "away_pts": 110.1,
    "margin_pct": {
-    "5": -20.7,
-    "25": -6.8,
-    "50": 2.5,
-    "75": 11.6,
-    "95": 24.5
+    "5": -20.1,
+    "25": -6.2,
+    "50": 3.0,
+    "75": 12.2,
+    "95": 25.1
    },
-   "total_mean": 223.8,
+   "total_mean": 223.2,
    "total_pct": {
-    "5": 193.9,
-    "25": 211.5,
-    "50": 223.8,
-    "75": 236.0,
-    "95": 253.4
+    "5": 193.4,
+    "25": 211.0,
+    "50": 223.3,
+    "75": 235.5,
+    "95": 252.9
    },
    "rest_home": 2,
    "rest_away": 2,
@@ -666,9 +666,9 @@
    "injuries_away": [
     {
      "name": "Yanic Konan Niederh\u00e4user",
-     "status": "Day-To-Day",
-     "note": "Niederhauser (toe) is questionable to suit up for Sunday's game against the Warriors.",
-     "out": false
+     "status": "Out",
+     "note": "Niederhauser (toe) has been ruled out for Sunday's game against the Warriors, Ohm Youngmisuk of ESPN.com reports.",
+     "out": true
     },
     {
      "name": "Bradley Beal",
@@ -683,7 +683,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-11-29T21:00:13+00:00"
+   "predicted_at": "2026-11-29T23:00:15+00:00"
   },
   {
    "game_id": "0022600311",
@@ -773,7 +773,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-11-29T21:00:13+00:00"
+   "predicted_at": "2026-11-29T23:00:15+00:00"
   }
  ]
 }
