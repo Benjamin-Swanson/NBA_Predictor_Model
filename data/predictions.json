@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T20:28:55+00:00",
+ "generated_at": "2026-11-30T21:00:19+00:00",
  "date": "2026-11-30",
  "ratings_through": "2026-11-29",
  "unmatched_injuries": [],
@@ -487,23 +487,23 @@
    "neutral": false,
    "home_name": "Sacramento Kings",
    "away_name": "New Orleans Pelicans",
-   "home_win_prob": 0.5605,
-   "home_pts": 113.9,
-   "away_pts": 112.0,
+   "home_win_prob": 0.5904,
+   "home_pts": 114.6,
+   "away_pts": 111.7,
    "margin_pct": {
-    "5": -21.1,
-    "25": -7.2,
-    "50": 2.1,
-    "75": 11.2,
-    "95": 24.1
+    "5": -20.0,
+    "25": -6.2,
+    "50": 3.1,
+    "75": 12.2,
+    "95": 25.2
    },
-   "total_mean": 226.0,
+   "total_mean": 226.5,
    "total_pct": {
-    "5": 196.2,
-    "25": 213.8,
-    "50": 226.1,
-    "75": 238.3,
-    "95": 255.7
+    "5": 196.6,
+    "25": 214.2,
+    "50": 226.5,
+    "75": 238.7,
+    "95": 256.1
    },
    "rest_home": 1,
    "rest_away": 1,
@@ -523,15 +523,27 @@
    ],
    "injuries_away": [
     {
-     "name": "Trey Murphy III",
+     "name": "Bennedict Mathurin",
      "status": "Out",
-     "note": "Murphy produced 30 points (9-16 FG, 4-8 3Pt, 8-8 FT), five rebounds, three assists and one steal in 35 minutes during Sunday's 112-109 loss to Portland.",
+     "note": "Mathurin (foot) is probable for Monday's game against the Kings.",
      "out": true
     },
     {
-     "name": "Bennedict Mathurin",
+     "name": "Herbert Jones",
      "status": "Out",
-     "note": "Mathurin (foot) has been ruled out for Sunday's game against Portland.",
+     "note": "Jones (knee) has been ruled out for Monday's game against the Kings.",
+     "out": true
+    },
+    {
+     "name": "Yves Missi",
+     "status": "Out",
+     "note": "Missi has been ruled out for Monday's game against the Kings due to left knee soreness.",
+     "out": true
+    },
+    {
+     "name": "Trey Murphy III",
+     "status": "Out",
+     "note": "Murphy (knees) has been ruled out for Monday's game against the Kings.",
      "out": true
     },
     {
