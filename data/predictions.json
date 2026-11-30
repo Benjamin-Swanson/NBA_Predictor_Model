@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T21:00:19+00:00",
+ "generated_at": "2026-11-30T23:00:13+00:00",
  "date": "2026-11-30",
  "ratings_through": "2026-11-29",
  "unmatched_injuries": [],
@@ -85,23 +85,23 @@
    "neutral": false,
    "home_name": "Detroit Pistons",
    "away_name": "Denver Nuggets",
-   "home_win_prob": 0.5946,
-   "home_pts": 117.1,
-   "away_pts": 114.1,
+   "home_win_prob": 0.6814,
+   "home_pts": 117.9,
+   "away_pts": 111.7,
    "margin_pct": {
-    "5": -19.9,
-    "25": -6.0,
-    "50": 3.3,
-    "75": 12.4,
-    "95": 25.3
+    "5": -16.7,
+    "25": -2.8,
+    "50": 6.5,
+    "75": 15.6,
+    "95": 28.5
    },
-   "total_mean": 231.3,
+   "total_mean": 229.7,
    "total_pct": {
-    "5": 201.5,
-    "25": 219.0,
-    "50": 231.3,
-    "75": 243.5,
-    "95": 261.0
+    "5": 199.9,
+    "25": 217.4,
+    "50": 229.7,
+    "75": 241.9,
+    "95": 259.4
    },
    "rest_home": 1,
    "rest_away": 1,
@@ -151,34 +151,34 @@
    ],
    "injuries_away": [
     {
-     "name": "Spencer Jones",
+     "name": "DeMar DeRozan",
      "status": "Out",
-     "note": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
+     "note": "DeRozan (back) has been ruled out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
      "out": true
     },
     {
      "name": "Aaron Gordon",
-     "status": "Day-To-Day",
-     "note": "Gordon (knee/rest) is questionable for Monday's game against the Pistons.",
-     "out": false
-    },
-    {
-     "name": "DeMar DeRozan",
-     "status": "Day-To-Day",
-     "note": "DeRozan (back) is listed as questionable for Monday's game against Detroit.",
-     "out": false
+     "status": "Out",
+     "note": "Gordon (knee/rest) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
+     "out": true
     },
     {
      "name": "Christian Braun",
-     "status": "Day-To-Day",
-     "note": "Braun is questionable for Monday's game against the Pistons due to an illness.",
-     "out": false
+     "status": "Out",
+     "note": "Braun (illness) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
+     "out": true
     },
     {
      "name": "Jamal Murray",
-     "status": "Day-To-Day",
-     "note": "Murray (knee) is questionable for Monday's game against Detroit due to left knee injury management.",
-     "out": false
+     "status": "Out",
+     "note": "Murray (knee) is out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
+     "out": true
+    },
+    {
+     "name": "Spencer Jones",
+     "status": "Out",
+     "note": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
+     "out": true
     }
    ]
   },
@@ -487,32 +487,38 @@
    "neutral": false,
    "home_name": "Sacramento Kings",
    "away_name": "New Orleans Pelicans",
-   "home_win_prob": 0.5904,
-   "home_pts": 114.6,
-   "away_pts": 111.7,
+   "home_win_prob": 0.5749,
+   "home_pts": 113.7,
+   "away_pts": 111.3,
    "margin_pct": {
-    "5": -20.0,
-    "25": -6.2,
-    "50": 3.1,
-    "75": 12.2,
-    "95": 25.2
+    "5": -20.6,
+    "25": -6.7,
+    "50": 2.5,
+    "75": 11.7,
+    "95": 24.6
    },
-   "total_mean": 226.5,
+   "total_mean": 225.1,
    "total_pct": {
-    "5": 196.6,
-    "25": 214.2,
-    "50": 226.5,
-    "75": 238.7,
-    "95": 256.1
+    "5": 195.3,
+    "25": 212.8,
+    "50": 225.1,
+    "75": 237.3,
+    "95": 254.8
    },
    "rest_home": 1,
    "rest_away": 1,
    "injuries_home": [
     {
+     "name": "Maxime Raynaud",
+     "status": "Out",
+     "note": "Raynaud (knee) was recalled from the G League's Stockton Kings on Monday, James Ham of ESPN 1320 Sacramento reports.",
+     "out": true
+    },
+    {
      "name": "Zach LaVine",
-     "status": "Day-To-Day",
-     "note": "LaVine (knee) has been ruled out for Sunday's game against Minnesota.",
-     "out": false
+     "status": "Out",
+     "note": "LaVine (knee) has been ruled out for Monday's game against the Pelicans.",
+     "out": true
     },
     {
      "name": "Ben Simmons",
