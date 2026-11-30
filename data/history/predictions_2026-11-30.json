@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T17:12:52+00:00",
+ "generated_at": "2026-11-30T20:28:55+00:00",
  "date": "2026-11-30",
  "ratings_through": "2026-11-29",
  "unmatched_injuries": [],
@@ -74,7 +74,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-11-30T17:12:52+00:00"
+   "predicted_at": "2026-11-30T20:28:55+00:00"
   },
   {
    "game_id": "0022600313",
@@ -86,43 +86,55 @@
    "neutral": false,
    "home_name": "Detroit Pistons",
    "away_name": "Denver Nuggets",
-   "home_win_prob": 0.5904,
-   "home_pts": 117.2,
-   "away_pts": 114.3,
+   "home_win_prob": 0.5946,
+   "home_pts": 117.1,
+   "away_pts": 114.1,
    "margin_pct": {
-    "5": -20.0,
-    "25": -6.2,
-    "50": 3.1,
-    "75": 12.2,
-    "95": 25.2
+    "5": -19.9,
+    "25": -6.0,
+    "50": 3.3,
+    "75": 12.4,
+    "95": 25.3
    },
-   "total_mean": 231.7,
+   "total_mean": 231.3,
    "total_pct": {
-    "5": 201.9,
-    "25": 219.4,
-    "50": 231.7,
-    "75": 243.9,
-    "95": 261.4
+    "5": 201.5,
+    "25": 219.0,
+    "50": 231.3,
+    "75": 243.5,
+    "95": 261.0
    },
    "rest_home": 1,
    "rest_away": 1,
    "injuries_home": [
     {
-     "name": "Jalen Duren",
-     "status": "Out",
-     "note": "Duren (hamstring) was assigned to the G League's Motor City Cruise on Monday.",
-     "out": true
+     "name": "Paul Reed",
+     "status": "Day-To-Day",
+     "note": "Reed (wrist) is listed as questionable for Monday's game against the Nuggets.",
+     "out": false
+    },
+    {
+     "name": "Kevin Huerter",
+     "status": "Day-To-Day",
+     "note": "Huerter (calf) is questionable for Monday's game against Denver.",
+     "out": false
     },
     {
      "name": "Duncan Robinson",
      "status": "Out",
-     "note": "Robinson (quadriceps) has been ruled out for Sunday's game against the Magic.",
+     "note": "Robinson (quadriceps) is listed as questionable for Monday's game against Denver.",
+     "out": true
+    },
+    {
+     "name": "Jalen Duren",
+     "status": "Out",
+     "note": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets.",
      "out": true
     },
     {
      "name": "Cade Cunningham",
      "status": "Out",
-     "note": "Cunningham (knee) has been ruled out for Sunday's game against Orlando, Eric Vincent of ClutchPoints.com reports.",
+     "note": "Cunningham (knee) has been ruled out for Monday's game against Denver.",
      "out": true
     },
     {
@@ -141,12 +153,36 @@
    "injuries_away": [
     {
      "name": "Spencer Jones",
+     "status": "Out",
+     "note": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
+     "out": true
+    },
+    {
+     "name": "Aaron Gordon",
      "status": "Day-To-Day",
-     "note": "Jones (thumb) has been ruled out for the remainder of Sunday's game against the Raptors, Bennett Durando of The Denver Post reports.",
+     "note": "Gordon (knee/rest) is questionable for Monday's game against the Pistons.",
+     "out": false
+    },
+    {
+     "name": "DeMar DeRozan",
+     "status": "Day-To-Day",
+     "note": "DeRozan (back) is listed as questionable for Monday's game against Detroit.",
+     "out": false
+    },
+    {
+     "name": "Christian Braun",
+     "status": "Day-To-Day",
+     "note": "Braun is questionable for Monday's game against the Pistons due to an illness.",
+     "out": false
+    },
+    {
+     "name": "Jamal Murray",
+     "status": "Day-To-Day",
+     "note": "Murray (knee) is questionable for Monday's game against Detroit due to left knee injury management.",
      "out": false
     }
    ],
-   "predicted_at": "2026-11-30T17:12:52+00:00"
+   "predicted_at": "2026-11-30T20:28:55+00:00"
   },
   {
    "game_id": "0022600314",
@@ -236,7 +272,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-11-30T17:12:52+00:00"
+   "predicted_at": "2026-11-30T20:28:55+00:00"
   },
   {
    "game_id": "0022600315",
@@ -248,36 +284,36 @@
    "neutral": false,
    "home_name": "Houston Rockets",
    "away_name": "Los Angeles Lakers",
-   "home_win_prob": 0.6862,
-   "home_pts": 117.3,
-   "away_pts": 110.9,
+   "home_win_prob": 0.7034,
+   "home_pts": 117.9,
+   "away_pts": 110.8,
    "margin_pct": {
-    "5": -16.5,
-    "25": -2.6,
-    "50": 6.6,
-    "75": 15.8,
-    "95": 28.7
+    "5": -15.8,
+    "25": -1.9,
+    "50": 7.4,
+    "75": 16.5,
+    "95": 29.4
    },
-   "total_mean": 228.3,
+   "total_mean": 228.8,
    "total_pct": {
-    "5": 198.5,
-    "25": 216.0,
-    "50": 228.3,
-    "75": 240.5,
-    "95": 258.0
+    "5": 199.0,
+    "25": 216.6,
+    "50": 228.9,
+    "75": 241.1,
+    "95": 258.5
    },
    "rest_home": 2,
    "rest_away": 1,
    "injuries_home": [
     {
-     "name": "Steven Adams",
+     "name": "Isaiah Crawford",
      "status": "Out",
-     "note": "Adams (knee) won't play in Monday's game against the Lakers.",
+     "note": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
      "out": true
     }
    ],
    "injuries_away": [],
-   "predicted_at": "2026-11-30T17:12:52+00:00"
+   "predicted_at": "2026-11-30T20:28:55+00:00"
   },
   {
    "game_id": "0022600316",
@@ -289,23 +325,23 @@
    "neutral": false,
    "home_name": "Dallas Mavericks",
    "away_name": "Boston Celtics",
-   "home_win_prob": 0.5585,
-   "home_pts": 111.3,
-   "away_pts": 109.6,
+   "home_win_prob": 0.6038,
+   "home_pts": 112.0,
+   "away_pts": 108.6,
    "margin_pct": {
-    "5": -21.1,
-    "25": -7.3,
-    "50": 2.0,
-    "75": 11.1,
-    "95": 24.1
+    "5": -19.5,
+    "25": -5.7,
+    "50": 3.6,
+    "75": 12.7,
+    "95": 25.6
    },
-   "total_mean": 221.0,
+   "total_mean": 220.7,
    "total_pct": {
-    "5": 191.2,
-    "25": 208.8,
-    "50": 221.1,
-    "75": 233.3,
-    "95": 250.7
+    "5": 190.9,
+    "25": 208.4,
+    "50": 220.7,
+    "75": 232.9,
+    "95": 250.4
    },
    "rest_home": 3,
    "rest_away": 1,
@@ -313,7 +349,7 @@
     {
      "name": "Daniel Gafford",
      "status": "Day-To-Day",
-     "note": "Gafford (shoulder) is questionable for Monday's game against the Celtics.",
+     "note": "Gafford (shoulder) has been upgraded to probable for Monday's game against Boston.",
      "out": false
     },
     {
@@ -351,11 +387,17 @@
     {
      "name": "Mitchell Robinson",
      "status": "Out",
-     "note": "Robinson (illness) has been ruled out for Sunday's game against the Spurs, Zack Cox of the Boston Herald reports.",
+     "note": "Robinson (illness) is questionable for Monday's game against Dallas, Justin Turpin of WEEI.com reports.",
+     "out": true
+    },
+    {
+     "name": "Paul George",
+     "status": "Out",
+     "note": "George (rest) has been ruled out for Monday's game against the Mavericks, Justin Turpin of WEEI.com reports.",
      "out": true
     }
    ],
-   "predicted_at": "2026-11-30T17:12:52+00:00"
+   "predicted_at": "2026-11-30T20:28:55+00:00"
   },
   {
    "game_id": "0022600317",
@@ -367,35 +409,65 @@
    "neutral": false,
    "home_name": "Milwaukee Bucks",
    "away_name": "San Antonio Spurs",
-   "home_win_prob": 0.2149,
-   "home_pts": 108.6,
-   "away_pts": 119.3,
+   "home_win_prob": 0.3301,
+   "home_pts": 109.6,
+   "away_pts": 115.8,
    "margin_pct": {
-    "5": -33.7,
-    "25": -19.8,
-    "50": -10.5,
-    "75": -1.4,
-    "95": 11.5
+    "5": -29.1,
+    "25": -15.2,
+    "50": -5.9,
+    "75": 3.2,
+    "95": 16.1
    },
-   "total_mean": 228.0,
+   "total_mean": 225.5,
    "total_pct": {
-    "5": 198.2,
-    "25": 215.7,
-    "50": 228.0,
-    "75": 240.2,
-    "95": 257.7
+    "5": 195.7,
+    "25": 213.3,
+    "50": 225.6,
+    "75": 237.8,
+    "95": 255.2
    },
    "rest_home": 2,
    "rest_away": 1,
    "injuries_home": [
     {
+     "name": "Kasparas Jaku\u010dionis",
+     "status": "Out",
+     "note": "Jakucionis (ankle) has been ruled out for Monday's game against the Spurs.",
+     "out": true
+    },
+    {
+     "name": "Jaime Jaquez Jr.",
+     "status": "Day-To-Day",
+     "note": "Jaquez (ankle) has been downgraded to questionable for Monday's game against the Spurs.",
+     "out": false
+    },
+    {
      "name": "Myles Turner",
      "status": "Out",
-     "note": "Turner (knee) won't play in Monday's game against the Spurs.",
+     "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
      "out": true
     }
    ],
    "injuries_away": [
+    {
+     "name": "Keldon Johnson",
+     "status": "Day-To-Day",
+     "note": "Johnson (knee) is questionable for Monday's game against Milwaukee due to left knee soreness.",
+     "out": false
+    },
+    {
+     "name": "Dylan Harper",
+     "status": "Out",
+     "note": "Harper (hip) has been ruled out for Monday's game against Milwaukee due to left hip external rotator management.",
+     "out": true
+    },
+    {
+     "name": "Victor Wembanyama",
+     "status": "Out",
+     "note": "Wembanyama (back) has been ruled out for Monday's game against Milwaukee.",
+     "out": true
+    },
     {
      "name": "Tobias Harris",
      "status": "Out",
@@ -409,7 +481,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-11-30T17:12:52+00:00"
+   "predicted_at": "2026-11-30T20:28:55+00:00"
   },
   {
    "game_id": "0022600318",
@@ -421,23 +493,23 @@
    "neutral": false,
    "home_name": "Sacramento Kings",
    "away_name": "New Orleans Pelicans",
-   "home_win_prob": 0.5635,
-   "home_pts": 114.0,
+   "home_win_prob": 0.5605,
+   "home_pts": 113.9,
    "away_pts": 112.0,
    "margin_pct": {
-    "5": -21.0,
-    "25": -7.1,
-    "50": 2.2,
-    "75": 11.3,
-    "95": 24.2
+    "5": -21.1,
+    "25": -7.2,
+    "50": 2.1,
+    "75": 11.2,
+    "95": 24.1
    },
-   "total_mean": 226.1,
+   "total_mean": 226.0,
    "total_pct": {
-    "5": 196.3,
-    "25": 213.9,
-    "50": 226.2,
-    "75": 238.4,
-    "95": 255.8
+    "5": 196.2,
+    "25": 213.8,
+    "50": 226.1,
+    "75": 238.3,
+    "95": 255.7
    },
    "rest_home": 1,
    "rest_away": 1,
@@ -449,12 +521,6 @@
      "out": false
     },
     {
-     "name": "Maxime Raynaud",
-     "status": "Out",
-     "note": "Raynaud (knee) was recalled from the G League's Stockton Kings on Wednesday, Marc J. Spears of ESPN.com reports.",
-     "out": true
-    },
-    {
      "name": "Ben Simmons",
      "status": "Out",
      "note": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
@@ -463,10 +529,10 @@
    ],
    "injuries_away": [
     {
-     "name": "Zion Williamson",
-     "status": "Day-To-Day",
-     "note": "Williamson (thigh) is out for Sunday's game against the Trail Blazers.",
-     "out": false
+     "name": "Trey Murphy III",
+     "status": "Out",
+     "note": "Murphy produced 30 points (9-16 FG, 4-8 3Pt, 8-8 FT), five rebounds, three assists and one steal in 35 minutes during Sunday's 112-109 loss to Portland.",
+     "out": true
     },
     {
      "name": "Bennedict Mathurin",
@@ -487,7 +553,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-11-30T17:12:52+00:00"
+   "predicted_at": "2026-11-30T20:28:55+00:00"
   }
  ]
 }
