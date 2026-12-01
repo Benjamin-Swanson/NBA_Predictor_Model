@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T21:00:10+00:00",
+ "generated_at": "2026-12-01T23:00:12+00:00",
  "date": "2026-12-01",
  "ratings_through": "2026-11-30",
  "unmatched_injuries": [],
@@ -36,6 +36,12 @@
    "rest_away": 3,
    "injuries_home": [
     {
+     "name": "James Harden",
+     "status": "Day-To-Day",
+     "note": "Harden (illness) is listed as questionable for Tuesday's game against the Pacers.",
+     "out": false
+    },
+    {
      "name": "Norchad Omier",
      "status": "Out",
      "note": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
@@ -55,12 +61,6 @@
     }
    ],
    "injuries_away": [
-    {
-     "name": "T.J. McConnell",
-     "status": "Day-To-Day",
-     "note": "McConnell (hamstring) is questionable for Tuesday's game against Cleveland.",
-     "out": false
-    },
     {
      "name": "Tyrese Haliburton",
      "status": "Out",
@@ -212,20 +212,7 @@
    },
    "rest_home": 2,
    "rest_away": 2,
-   "injuries_home": [
-    {
-     "name": "Giannis Antetokounmpo",
-     "status": "Day-To-Day",
-     "note": "Antetokounmpo (leg) is listed as probable for Tuesday's game against the Hawks.",
-     "out": false
-    },
-    {
-     "name": "Pelle Larsson",
-     "status": "Day-To-Day",
-     "note": "Larsson (hip) is listed as questionable for Tuesday's game against the Hawks.",
-     "out": false
-    }
-   ],
+   "injuries_home": [],
    "injuries_away": [
     {
      "name": "Nickeil Alexander-Walker",
@@ -565,15 +552,15 @@
    "neutral": false,
    "home_name": "Portland Trail Blazers",
    "away_name": "Minnesota Timberwolves",
-   "home_win_prob": 0.6381,
-   "home_pts": 113.6,
-   "away_pts": 109.0,
+   "home_win_prob": 0.6109,
+   "home_pts": 113.1,
+   "away_pts": 109.5,
    "margin_pct": {
-    "5": -18.3,
-    "25": -4.4,
-    "50": 4.8,
-    "75": 14.0,
-    "95": 26.9
+    "5": -19.3,
+    "25": -5.4,
+    "50": 3.9,
+    "75": 13.0,
+    "95": 25.9
    },
    "total_mean": 222.7,
    "total_pct": {
@@ -587,16 +574,16 @@
    "rest_away": 2,
    "injuries_home": [
     {
+     "name": "Robert Williams III",
+     "status": "Out",
+     "note": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
+     "out": true
+    },
+    {
      "name": "Chris Youngblood",
      "status": "Out",
      "note": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves.",
      "out": true
-    },
-    {
-     "name": "Robert Williams III",
-     "status": "Day-To-Day",
-     "note": "Williams (illness) is questionable for Tuesday's game against the Timberwolves.",
-     "out": false
     },
     {
      "name": "Yang Hansen",
