@@ -1,139 +1,74 @@
 {
- "generated_at": "2026-12-01T23:00:12+00:00",
- "date": "2026-12-01",
- "ratings_through": "2026-11-30",
+ "generated_at": "2026-12-02T13:01:45+00:00",
+ "date": "2026-12-02",
+ "ratings_through": "2026-12-01",
  "unmatched_injuries": [],
  "games": [
   {
-   "game_id": "0022600319",
-   "tip_utc": "2026-12-02T00:00:00Z",
+   "game_id": "0022600327",
+   "tip_utc": "2026-12-03T00:00:00Z",
    "tip_et": "7:00 pm ET",
-   "arena": "Rocket Arena, Cleveland",
-   "home": "CLE",
-   "away": "IND",
-   "neutral": false,
-   "home_name": "Cleveland Cavaliers",
-   "away_name": "Indiana Pacers",
-   "home_win_prob": 0.6868,
-   "home_pts": 120.8,
-   "away_pts": 114.3,
-   "margin_pct": {
-    "5": -16.4,
-    "25": -2.6,
-    "50": 6.7,
-    "75": 15.8,
-    "95": 28.8
-   },
-   "total_mean": 235.2,
-   "total_pct": {
-    "5": 205.3,
-    "25": 222.9,
-    "50": 235.2,
-    "75": 247.4,
-    "95": 264.8
-   },
-   "rest_home": 2,
-   "rest_away": 3,
-   "injuries_home": [
-    {
-     "name": "James Harden",
-     "status": "Day-To-Day",
-     "note": "Harden (illness) is listed as questionable for Tuesday's game against the Pacers.",
-     "out": false
-    },
-    {
-     "name": "Norchad Omier",
-     "status": "Out",
-     "note": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
-     "out": true
-    },
-    {
-     "name": "Nae'Qwan Tomlin",
-     "status": "Out",
-     "note": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
-     "out": true
-    },
-    {
-     "name": "Evan Mobley",
-     "status": "Out",
-     "note": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
-     "out": true
-    }
-   ],
-   "injuries_away": [
-    {
-     "name": "Tyrese Haliburton",
-     "status": "Out",
-     "note": "Haliburton (hamstring) is probable for Tuesday's game against the Cavaliers.",
-     "out": true
-    },
-    {
-     "name": "Johnny Furphy",
-     "status": "Out",
-     "note": "The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",
-     "out": true
-    },
-    {
-     "name": "Ben Sheppard",
-     "status": "Out",
-     "note": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
-     "out": true
-    }
-   ]
-  },
-  {
-   "game_id": "0022600320",
-   "tip_utc": "2026-12-02T00:00:00Z",
-   "tip_et": "7:00 pm ET",
-   "arena": "Xfinity Mobile Arena, Philadelphia",
-   "home": "PHI",
+   "arena": "Little Caesars Arena, Detroit",
+   "home": "DET",
    "away": "MEM",
    "neutral": false,
-   "home_name": "Philadelphia 76ers",
+   "home_name": "Detroit Pistons",
    "away_name": "Memphis Grizzlies",
-   "home_win_prob": 0.6346,
-   "home_pts": 118.8,
-   "away_pts": 114.4,
+   "home_win_prob": 0.7963,
+   "home_pts": 116.3,
+   "away_pts": 105.0,
    "margin_pct": {
-    "5": -18.4,
-    "25": -4.6,
-    "50": 4.7,
-    "75": 13.8,
-    "95": 26.8
+    "5": -11.6,
+    "25": 2.2,
+    "50": 11.5,
+    "75": 20.6,
+    "95": 33.6
    },
-   "total_mean": 233.3,
+   "total_mean": 221.3,
    "total_pct": {
-    "5": 203.5,
-    "25": 221.1,
-    "50": 233.4,
-    "75": 245.6,
-    "95": 263.0
+    "5": 191.5,
+    "25": 209.1,
+    "50": 221.4,
+    "75": 233.6,
+    "95": 251.0
    },
-   "rest_home": 3,
-   "rest_away": 2,
+   "rest_home": 2,
+   "rest_away": 1,
    "injuries_home": [
     {
-     "name": "Dean Wade",
+     "name": "Jalen Duren",
      "status": "Out",
-     "note": "Wade (hamstring) won't play in Tuesday's game against the Grizzlies.",
+     "note": "Duren (hamstring) has been ruled out for Wednesday's game against the Grizzlies.",
      "out": true
     },
     {
-     "name": "Dominick Barlow",
+     "name": "Cade Cunningham",
+     "status": "Out",
+     "note": "Cunningham (knee) is listed as questionable for Wednesday's game versus Memphis.",
+     "out": true
+    },
+    {
+     "name": "Paul Reed",
      "status": "Day-To-Day",
-     "note": "Barlow (back) is listed as probable for Tuesday's game against Memphis.",
+     "note": "Reed (wrist) is questionable for Wednesday's game against the Grizzlies.",
      "out": false
     },
     {
-     "name": "Jaylen Brown",
+     "name": "Kevin Huerter",
+     "status": "Day-To-Day",
+     "note": "Huerter (calf) is questionable for Wednesday's game against the Grizzlies.",
+     "out": false
+    },
+    {
+     "name": "Ebuka Okorie",
      "status": "Out",
-     "note": "Brown (hamstring) won't play Tuesday against Memphis.",
+     "note": "The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",
      "out": true
     },
     {
-     "name": "Ariel Hukporti",
+     "name": "Taurean Prince",
      "status": "Out",
-     "note": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
+     "note": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
      "out": true
     }
    ],
@@ -143,12 +78,6 @@
      "status": "Out",
      "note": "Edey (ankle) has been ruled out for Tuesday's game against the 76ers.",
      "out": true
-    },
-    {
-     "name": "Isaiah Stewart",
-     "status": "Day-To-Day",
-     "note": "Stewart (hip) is questionable for Tuesday's game against the 76ers.",
-     "out": false
     },
     {
      "name": "Scotty Pippen Jr.",
@@ -183,43 +112,467 @@
    ]
   },
   {
-   "game_id": "0022600321",
-   "tip_utc": "2026-12-02T00:30:00Z",
-   "tip_et": "7:30 pm ET",
-   "arena": "Kaseya Center, Miami",
-   "home": "MIA",
-   "away": "ATL",
+   "game_id": "0022600328",
+   "tip_utc": "2026-12-03T00:00:00Z",
+   "tip_et": "7:00 pm ET",
+   "arena": "Xfinity Mobile Arena, Philadelphia",
+   "home": "PHI",
+   "away": "DEN",
    "neutral": false,
-   "home_name": "Miami Heat",
-   "away_name": "Atlanta Hawks",
-   "home_win_prob": 0.6221,
-   "home_pts": 118.9,
-   "away_pts": 114.9,
+   "home_name": "Philadelphia 76ers",
+   "away_name": "Denver Nuggets",
+   "home_win_prob": 0.4774,
+   "home_pts": 118.3,
+   "away_pts": 119.3,
    "margin_pct": {
-    "5": -18.9,
-    "25": -5.0,
-    "50": 4.3,
-    "75": 13.4,
-    "95": 26.3
+    "5": -23.9,
+    "25": -10.0,
+    "50": -0.7,
+    "75": 8.4,
+    "95": 21.3
    },
-   "total_mean": 234.0,
+   "total_mean": 237.8,
    "total_pct": {
-    "5": 204.1,
-    "25": 221.7,
-    "50": 234.0,
-    "75": 246.2,
-    "95": 263.6
+    "5": 207.9,
+    "25": 225.5,
+    "50": 237.8,
+    "75": 250.0,
+    "95": 267.4
+   },
+   "rest_home": 1,
+   "rest_away": 2,
+   "injuries_home": [
+    {
+     "name": "Dean Wade",
+     "status": "Out",
+     "note": "Wade (hamstring) won't play in Tuesday's game against the Grizzlies.",
+     "out": true
+    },
+    {
+     "name": "Jaylen Brown",
+     "status": "Out",
+     "note": "Brown (hamstring) won't play Tuesday against Memphis.",
+     "out": true
+    },
+    {
+     "name": "Ariel Hukporti",
+     "status": "Out",
+     "note": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
+     "out": true
+    }
+   ],
+   "injuries_away": [
+    {
+     "name": "Christian Braun",
+     "status": "Day-To-Day",
+     "note": "Braun (illness) is listed as questionable for Wednesday's game versus Philadelphia.",
+     "out": false
+    },
+    {
+     "name": "Spencer Jones",
+     "status": "Out",
+     "note": "Jones (thumb) has been ruled out for Wednesday's game against the 76ers.",
+     "out": true
+    }
+   ]
+  },
+  {
+   "game_id": "0022600329",
+   "tip_utc": "2026-12-03T00:30:00Z",
+   "tip_et": "7:30 pm ET",
+   "arena": "TD Garden, Boston",
+   "home": "BOS",
+   "away": "CHA",
+   "neutral": false,
+   "home_name": "Boston Celtics",
+   "away_name": "Charlotte Hornets",
+   "home_win_prob": 0.7799,
+   "home_pts": 111.9,
+   "away_pts": 101.3,
+   "margin_pct": {
+    "5": -12.4,
+    "25": 1.5,
+    "50": 10.8,
+    "75": 19.9,
+    "95": 32.8
+   },
+   "total_mean": 213.4,
+   "total_pct": {
+    "5": 183.6,
+    "25": 201.1,
+    "50": 213.4,
+    "75": 225.6,
+    "95": 243.1
    },
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [],
    "injuries_away": [
     {
-     "name": "Nickeil Alexander-Walker",
+     "name": "Dennis Schr\u00f6der",
+     "status": "Out",
+     "note": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
+     "out": true
+    },
+    {
+     "name": "Kon Knueppel",
+     "status": "Out",
+     "note": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
+     "out": true
+    }
+   ]
+  },
+  {
+   "game_id": "0022600330",
+   "tip_utc": "2026-12-03T01:00:00Z",
+   "tip_et": "8:00 pm ET",
+   "arena": "American Airlines Center, Dallas",
+   "home": "DAL",
+   "away": "ORL",
+   "neutral": false,
+   "home_name": "Dallas Mavericks",
+   "away_name": "Orlando Magic",
+   "home_win_prob": 0.5296,
+   "home_pts": 110.6,
+   "away_pts": 109.8,
+   "margin_pct": {
+    "5": -22.2,
+    "25": -8.3,
+    "50": 0.9,
+    "75": 10.1,
+    "95": 23.0
+   },
+   "total_mean": 220.6,
+   "total_pct": {
+    "5": 190.7,
+    "25": 208.3,
+    "50": 220.6,
+    "75": 232.8,
+    "95": 250.2
+   },
+   "rest_home": 2,
+   "rest_away": 3,
+   "injuries_home": [
+    {
+     "name": "Tobi Lawal",
+     "status": "Out",
+     "note": "Lawal (groin) won't play Wednesday versus the Magic.",
+     "out": true
+    },
+    {
+     "name": "Marcus Sasser",
+     "status": "Out",
+     "note": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
+     "out": true
+    },
+    {
+     "name": "Tarik Biberovi\u0107",
+     "status": "Out",
+     "note": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.",
+     "out": true
+    },
+    {
+     "name": "Caleb Martin",
      "status": "Day-To-Day",
-     "note": "Alexander-Walker is questionable for Tuesday's game against Miami due to an illness.",
+     "note": "Martin (ankle) is doubtful for Wednesday's game against the Magic.",
      "out": false
     },
+    {
+     "name": "Dereck Lively II",
+     "status": "Out",
+     "note": "Lively (foot) has been ruled out for Monday's game against Boston.",
+     "out": true
+    },
+    {
+     "name": "Sergio de Larrea",
+     "status": "Out",
+     "note": "De Larrea (knee) is out for Friday's game against the Suns.",
+     "out": true
+    }
+   ],
+   "injuries_away": [
+    {
+     "name": "Paolo Banchero",
+     "status": "Out",
+     "note": "Banchero (ankle) has been participating in on-court work and remains \"right on schedule,\" Jason Beede of the Orlando Sentinel reports.",
+     "out": true
+    },
+    {
+     "name": "Izaiyah Nelson",
+     "status": "Out",
+     "note": "Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.",
+     "out": true
+    },
+    {
+     "name": "Jonathan Isaac",
+     "status": "Out",
+     "note": "Isaac (knee) has been ruled out for Sunday's game against the Pistons.",
+     "out": true
+    },
+    {
+     "name": "Noah Penda",
+     "status": "Out",
+     "note": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
+     "out": true
+    }
+   ]
+  },
+  {
+   "game_id": "0022600331",
+   "tip_utc": "2026-12-03T01:00:00Z",
+   "tip_et": "8:00 pm ET",
+   "arena": "Fiserv Forum, Milwaukee",
+   "home": "MIL",
+   "away": "NYK",
+   "neutral": false,
+   "home_name": "Milwaukee Bucks",
+   "away_name": "New York Knicks",
+   "home_win_prob": 0.4023,
+   "home_pts": 111.2,
+   "away_pts": 114.7,
+   "margin_pct": {
+    "5": -26.4,
+    "25": -12.6,
+    "50": -3.3,
+    "75": 5.8,
+    "95": 18.8
+   },
+   "total_mean": 226.0,
+   "total_pct": {
+    "5": 196.1,
+    "25": 213.7,
+    "50": 226.0,
+    "75": 238.2,
+    "95": 255.6
+   },
+   "rest_home": 2,
+   "rest_away": 1,
+   "injuries_home": [
+    {
+     "name": "Kasparas Jaku\u010dionis",
+     "status": "Out",
+     "note": "Jakucionis (ankle) has been ruled out for Wednesday's game against the Knicks.",
+     "out": true
+    },
+    {
+     "name": "Jaime Jaquez Jr.",
+     "status": "Day-To-Day",
+     "note": "Jaquez (ankle) is questionable for Wednesday's game against the Knicks.",
+     "out": false
+    },
+    {
+     "name": "Myles Turner",
+     "status": "Out",
+     "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
+     "out": true
+    }
+   ],
+   "injuries_away": [
+    {
+     "name": "Josh Hart",
+     "status": "Out",
+     "note": "Hart (calf) is out for Tuesday's game against the Bulls.",
+     "out": true
+    },
+    {
+     "name": "Jordan Clarkson",
+     "status": "Out",
+     "note": "Clarkson (foot) has been ruled out for Tuesday's game against Chicago.",
+     "out": true
+    },
+    {
+     "name": "Andre Drummond",
+     "status": "Out",
+     "note": "Drummond (concussion) has been ruled out for Tuesday's game against Chicago.",
+     "out": true
+    }
+   ]
+  },
+  {
+   "game_id": "0022600332",
+   "tip_utc": "2026-12-03T01:00:00Z",
+   "tip_et": "8:00 pm ET",
+   "arena": "Smoothie King Center, New Orleans",
+   "home": "NOP",
+   "away": "LAL",
+   "neutral": false,
+   "home_name": "New Orleans Pelicans",
+   "away_name": "Los Angeles Lakers",
+   "home_win_prob": 0.3311,
+   "home_pts": 108.7,
+   "away_pts": 114.8,
+   "margin_pct": {
+    "5": -29.0,
+    "25": -15.2,
+    "50": -5.9,
+    "75": 3.2,
+    "95": 16.2
+   },
+   "total_mean": 223.6,
+   "total_pct": {
+    "5": 193.8,
+    "25": 211.3,
+    "50": 223.6,
+    "75": 235.8,
+    "95": 253.3
+   },
+   "rest_home": 2,
+   "rest_away": 2,
+   "injuries_home": [
+    {
+     "name": "Yves Missi",
+     "status": "Day-To-Day",
+     "note": "Missi (knee) is listed as questionable for Wednesday's game against the Lakers.",
+     "out": false
+    },
+    {
+     "name": "Bennedict Mathurin",
+     "status": "Day-To-Day",
+     "note": "Mathurin (foot) is questionable for Wednesday's game against the Lakers.",
+     "out": false
+    },
+    {
+     "name": "Trey Murphy III",
+     "status": "Day-To-Day",
+     "note": "Murphy (knees) is probable for Wednesday's game against the Lakers.",
+     "out": false
+    },
+    {
+     "name": "Herbert Jones",
+     "status": "Day-To-Day",
+     "note": "Jones (knee) is questionable for Wednesday's game against the Lakers.",
+     "out": false
+    },
+    {
+     "name": "Julian Reese",
+     "status": "Day-To-Day",
+     "note": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
+     "out": false
+    },
+    {
+     "name": "Dejounte Murray",
+     "status": "Out",
+     "note": "Murray (ankle) is out for Friday's game against Memphis.",
+     "out": true
+    }
+   ],
+   "injuries_away": [
+    {
+     "name": "Matisse Thybulle",
+     "status": "Day-To-Day",
+     "note": "Thybulle (back) is listed as questionable for Wednesday's game versus New Orleans.",
+     "out": false
+    }
+   ]
+  },
+  {
+   "game_id": "0022600333",
+   "tip_utc": "2026-12-03T01:00:00Z",
+   "tip_et": "8:00 pm ET",
+   "arena": "Paycom Center, Oklahoma City",
+   "home": "OKC",
+   "away": "BKN",
+   "neutral": false,
+   "home_name": "Oklahoma City Thunder",
+   "away_name": "Brooklyn Nets",
+   "home_win_prob": 0.8243,
+   "home_pts": 122.3,
+   "away_pts": 109.5,
+   "margin_pct": {
+    "5": -10.1,
+    "25": 3.8,
+    "50": 13.0,
+    "75": 22.2,
+    "95": 35.1
+   },
+   "total_mean": 231.9,
+   "total_pct": {
+    "5": 202.1,
+    "25": 219.7,
+    "50": 232.0,
+    "75": 244.2,
+    "95": 261.6
+   },
+   "rest_home": 2,
+   "rest_away": 2,
+   "injuries_home": [
+    {
+     "name": "Jaylin Williams",
+     "status": "Out",
+     "note": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
+     "out": true
+    },
+    {
+     "name": "Jalen Williams",
+     "status": "Out",
+     "note": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",
+     "out": true
+    },
+    {
+     "name": "Thomas Sorber",
+     "status": "Out",
+     "note": "Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",
+     "out": true
+    },
+    {
+     "name": "Cason Wallace",
+     "status": "Out",
+     "note": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",
+     "out": true
+    },
+    {
+     "name": "Chet Holmgren",
+     "status": "Out",
+     "note": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
+     "out": true
+    }
+   ],
+   "injuries_away": [
+    {
+     "name": "Moritz Wagner",
+     "status": "Out",
+     "note": "Wagner (knee) has been ruled out for Wednesday's game against the Thunder, Erik Slater of ClutchPoints.com reports.",
+     "out": true
+    },
+    {
+     "name": "Nolan Traore",
+     "status": "Out",
+     "note": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
+     "out": true
+    }
+   ]
+  },
+  {
+   "game_id": "0022600336",
+   "tip_utc": "2026-12-03T01:00:00Z",
+   "tip_et": "8:00 pm ET",
+   "arena": "State Farm Arena, Atlanta",
+   "home": "ATL",
+   "away": "IND",
+   "neutral": false,
+   "home_name": "Atlanta Hawks",
+   "away_name": "Indiana Pacers",
+   "home_win_prob": 0.805,
+   "home_pts": 117.6,
+   "away_pts": 105.8,
+   "margin_pct": {
+    "5": -11.1,
+    "25": 2.7,
+    "50": 12.0,
+    "75": 21.1,
+    "95": 34.1
+   },
+   "total_mean": 223.5,
+   "total_pct": {
+    "5": 193.7,
+    "25": 211.3,
+    "50": 223.6,
+    "75": 235.8,
+    "95": 253.2
+   },
+   "rest_home": 1,
+   "rest_away": 1,
+   "injuries_home": [
     {
      "name": "Jock Landale",
      "status": "Out",
@@ -250,173 +603,128 @@
      "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
      "out": true
     }
-   ]
-  },
-  {
-   "game_id": "0022600322",
-   "tip_utc": "2026-12-02T01:00:00Z",
-   "tip_et": "8:00 pm ET",
-   "arena": "United Center, Chicago",
-   "home": "CHI",
-   "away": "NYK",
-   "neutral": false,
-   "home_name": "Chicago Bulls",
-   "away_name": "New York Knicks",
-   "home_win_prob": 0.3745,
-   "home_pts": 110.0,
-   "away_pts": 114.5,
-   "margin_pct": {
-    "5": -27.4,
-    "25": -13.6,
-    "50": -4.3,
-    "75": 4.8,
-    "95": 17.8
-   },
-   "total_mean": 224.6,
-   "total_pct": {
-    "5": 194.8,
-    "25": 212.4,
-    "50": 224.7,
-    "75": 236.9,
-    "95": 254.3
-   },
-   "rest_home": 3,
-   "rest_away": 2,
-   "injuries_home": [
-    {
-     "name": "Leonard Miller",
-     "status": "Day-To-Day",
-     "note": "Miller (hamstring) is listed as questionable for Tuesday's game against New York.",
-     "out": false
-    },
-    {
-     "name": "Norman Powell",
-     "status": "Out",
-     "note": "Powell (hamstring) has been ruled out for Tuesday's game against the Knicks.",
-     "out": true
-    },
-    {
-     "name": "Caleb Wilson",
-     "status": "Out",
-     "note": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
-     "out": true
-    }
    ],
    "injuries_away": [
     {
-     "name": "Josh Hart",
+     "name": "Tyrese Haliburton",
      "status": "Out",
-     "note": "Hart (calf) is out for Tuesday's game against the Bulls.",
+     "note": "Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",
      "out": true
     },
     {
-     "name": "Jordan Clarkson",
+     "name": "Johnny Furphy",
      "status": "Out",
-     "note": "Clarkson (foot) has been ruled out for Tuesday's game against Chicago.",
+     "note": "The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",
      "out": true
     },
     {
-     "name": "Andre Drummond",
+     "name": "Ben Sheppard",
      "status": "Out",
-     "note": "Drummond (concussion) has been ruled out for Tuesday's game against Chicago.",
+     "note": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
      "out": true
     }
    ]
   },
   {
-   "game_id": "0022600323",
-   "tip_utc": "2026-12-02T01:30:00Z",
-   "tip_et": "8:30 pm ET",
-   "arena": "Toyota Center, Houston",
-   "home": "HOU",
+   "game_id": "0022600339",
+   "tip_utc": "2026-12-03T01:00:00Z",
+   "tip_et": "8:00 pm ET",
+   "arena": "Frost Bank Center, San Antonio",
+   "home": "SAS",
    "away": "TOR",
    "neutral": false,
-   "home_name": "Houston Rockets",
+   "home_name": "San Antonio Spurs",
    "away_name": "Toronto Raptors",
-   "home_win_prob": 0.7224,
-   "home_pts": 114.4,
-   "away_pts": 106.4,
+   "home_win_prob": 0.8049,
+   "home_pts": 114.5,
+   "away_pts": 102.7,
    "margin_pct": {
-    "5": -15.0,
-    "25": -1.1,
-    "50": 8.2,
-    "75": 17.3,
-    "95": 30.2
+    "5": -11.1,
+    "25": 2.7,
+    "50": 12.0,
+    "75": 21.1,
+    "95": 34.1
    },
-   "total_mean": 220.9,
+   "total_mean": 217.4,
    "total_pct": {
-    "5": 191.1,
-    "25": 208.7,
-    "50": 221.0,
-    "75": 233.2,
-    "95": 250.6
+    "5": 187.5,
+    "25": 205.1,
+    "50": 217.4,
+    "75": 229.6,
+    "95": 247.0
    },
-   "rest_home": 1,
-   "rest_away": 2,
+   "rest_home": 2,
+   "rest_away": 1,
    "injuries_home": [
     {
-     "name": "Isaiah Crawford",
+     "name": "Stephon Castle",
      "status": "Out",
-     "note": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
+     "note": "Castle (hip) is listed as out for Wednesday's game against the Raptors.",
      "out": true
     },
     {
-     "name": "Fred VanVleet",
+     "name": "Julian Champagnie",
+     "status": "Day-To-Day",
+     "note": "Champagnie is questionable for Wednesday's game against the Raptors due to left hamstring tightness.",
+     "out": false
+    },
+    {
+     "name": "Tobias Harris",
      "status": "Out",
-     "note": "VanVleet (rest) is out for Tuesday's game against Toronto.",
+     "note": "Head coach Mitch Johnson said Sunday that Harris (calf) has been ramping up with live reps, and the coach expects him to return to game action \"soon,\" NBA reporter Matthew Tynan reports.",
+     "out": true
+    },
+    {
+     "name": "Jayden Quaintance",
+     "status": "Out",
+     "note": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
      "out": true
     }
    ],
    "injuries_away": [
-    {
-     "name": "Allen Graves",
-     "status": "Day-To-Day",
-     "note": "Graves is questionable for Tuesday's game at Houston due to a left hip pointer, Vivek Jacob of the Raptors' official site reports.",
-     "out": false
-    },
     {
      "name": "Kawhi Leonard",
      "status": "Out",
-     "note": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports.",
+     "note": "Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",
      "out": true
     },
     {
      "name": "RJ Barrett",
      "status": "Out",
-     "note": "Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.",
+     "note": "Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",
      "out": true
     }
    ]
   },
   {
-   "game_id": "0022600324",
-   "tip_utc": "2026-12-02T02:00:00Z",
+   "game_id": "0022600334",
+   "tip_utc": "2026-12-03T02:00:00Z",
    "tip_et": "9:00 pm ET",
    "arena": "Mortgage Matchup Center, Phoenix",
    "home": "PHX",
-   "away": "LAC",
+   "away": "SAC",
    "neutral": false,
    "home_name": "Phoenix Suns",
-   "away_name": "Los Angeles Clippers",
-   "home_win_prob": 0.7112,
-   "home_pts": 116.0,
-   "away_pts": 108.5,
+   "away_name": "Sacramento Kings",
+   "home_win_prob": 0.7428,
+   "home_pts": 114.6,
+   "away_pts": 105.9,
    "margin_pct": {
-    "5": -15.5,
-    "25": -1.6,
-    "50": 7.7,
-    "75": 16.8,
-    "95": 29.7
+    "5": -14.2,
+    "25": -0.3,
+    "50": 9.0,
+    "75": 18.1,
+    "95": 31.0
    },
-   "total_mean": 224.6,
+   "total_mean": 220.6,
    "total_pct": {
-    "5": 194.8,
-    "25": 212.4,
-    "50": 224.7,
-    "75": 236.9,
-    "95": 254.3
+    "5": 190.8,
+    "25": 208.3,
+    "50": 220.6,
+    "75": 232.8,
+    "95": 250.3
    },
-   "rest_home": 2,
+   "rest_home": 1,
    "rest_away": 2,
    "injuries_home": [
     {
@@ -427,6 +735,51 @@
     }
    ],
    "injuries_away": [
+    {
+     "name": "Zach LaVine",
+     "status": "Out",
+     "note": "LaVine (knee) is listed as out for Wednesday's game versus Phoenix.",
+     "out": true
+    },
+    {
+     "name": "Ben Simmons",
+     "status": "Out",
+     "note": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
+     "out": true
+    }
+   ]
+  },
+  {
+   "game_id": "0022600335",
+   "tip_utc": "2026-12-03T03:30:00Z",
+   "tip_et": "10:30 pm ET",
+   "arena": "Intuit Dome, Inglewood",
+   "home": "LAC",
+   "away": "MIN",
+   "neutral": false,
+   "home_name": "Los Angeles Clippers",
+   "away_name": "Minnesota Timberwolves",
+   "home_win_prob": 0.4291,
+   "home_pts": 108.9,
+   "away_pts": 111.5,
+   "margin_pct": {
+    "5": -25.4,
+    "25": -11.6,
+    "50": -2.3,
+    "75": 6.8,
+    "95": 19.8
+   },
+   "total_mean": 220.5,
+   "total_pct": {
+    "5": 190.7,
+    "25": 208.2,
+    "50": 220.5,
+    "75": 232.7,
+    "95": 250.2
+   },
+   "rest_home": 1,
+   "rest_away": 1,
+   "injuries_home": [
     {
      "name": "Yanic Konan Niederh\u00e4user",
      "status": "Out",
@@ -443,176 +796,6 @@
      "name": "Jordan Miller",
      "status": "Out",
      "note": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
-     "out": true
-    }
-   ]
-  },
-  {
-   "game_id": "0022600326",
-   "tip_utc": "2026-12-02T03:00:00Z",
-   "tip_et": "10:00 pm ET",
-   "arena": "Chase Center, San Francisco",
-   "home": "GSW",
-   "away": "UTA",
-   "neutral": false,
-   "home_name": "Golden State Warriors",
-   "away_name": "Utah Jazz",
-   "home_win_prob": 0.6195,
-   "home_pts": 112.3,
-   "away_pts": 108.3,
-   "margin_pct": {
-    "5": -19.0,
-    "25": -5.1,
-    "50": 4.2,
-    "75": 13.3,
-    "95": 26.2
-   },
-   "total_mean": 220.7,
-   "total_pct": {
-    "5": 190.9,
-    "25": 208.4,
-    "50": 220.7,
-    "75": 232.9,
-    "95": 250.4
-   },
-   "rest_home": 2,
-   "rest_away": 2,
-   "injuries_home": [
-    {
-     "name": "Gui Santos",
-     "status": "Day-To-Day",
-     "note": "Santos (knee) is questionable for Tuesday's game against the Jazz.",
-     "out": false
-    },
-    {
-     "name": "Brandin Podziemski",
-     "status": "Day-To-Day",
-     "note": "Podziemski (knee) is questionable for Tuesday's game against the Jazz.",
-     "out": false
-    },
-    {
-     "name": "De'Anthony Melton",
-     "status": "Day-To-Day",
-     "note": "Melton is questionable for Tuesday's game against the Jazz due to right ankle soreness.",
-     "out": false
-    },
-    {
-     "name": "Stephen Curry",
-     "status": "Out",
-     "note": "Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of The Athletic reports.",
-     "out": true
-    },
-    {
-     "name": "Kristaps Porzi\u0146\u0123is",
-     "status": "Out",
-     "note": "Porzingis announced on his social media that he's stepping away from basketball.",
-     "out": true
-    },
-    {
-     "name": "Moses Moody",
-     "status": "Out",
-     "note": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
-     "out": true
-    },
-    {
-     "name": "Jimmy Butler III",
-     "status": "Out",
-     "note": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
-     "out": true
-    }
-   ],
-   "injuries_away": [
-    {
-     "name": "Svi Mykhailiuk",
-     "status": "Out",
-     "note": "Mykhailiuk (calf) has been ruled out for Tuesday's game against Golden State.",
-     "out": true
-    },
-    {
-     "name": "Lauri Markkanen",
-     "status": "Out",
-     "note": "Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",
-     "out": true
-    },
-    {
-     "name": "Jaren Jackson Jr.",
-     "status": "Out",
-     "note": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
-     "out": true
-    }
-   ]
-  },
-  {
-   "game_id": "0022600325",
-   "tip_utc": "2026-12-02T04:00:00Z",
-   "tip_et": "11:00 pm ET",
-   "arena": "Moda Center, Portland",
-   "home": "POR",
-   "away": "MIN",
-   "neutral": false,
-   "home_name": "Portland Trail Blazers",
-   "away_name": "Minnesota Timberwolves",
-   "home_win_prob": 0.6109,
-   "home_pts": 113.1,
-   "away_pts": 109.5,
-   "margin_pct": {
-    "5": -19.3,
-    "25": -5.4,
-    "50": 3.9,
-    "75": 13.0,
-    "95": 25.9
-   },
-   "total_mean": 222.7,
-   "total_pct": {
-    "5": 192.9,
-    "25": 210.4,
-    "50": 222.7,
-    "75": 234.9,
-    "95": 252.4
-   },
-   "rest_home": 2,
-   "rest_away": 2,
-   "injuries_home": [
-    {
-     "name": "Robert Williams III",
-     "status": "Out",
-     "note": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
-     "out": true
-    },
-    {
-     "name": "Chris Youngblood",
-     "status": "Out",
-     "note": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves.",
-     "out": true
-    },
-    {
-     "name": "Yang Hansen",
-     "status": "Out",
-     "note": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
-     "out": true
-    },
-    {
-     "name": "Damian Lillard",
-     "status": "Out",
-     "note": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
-     "out": true
-    },
-    {
-     "name": "Deni Avdija",
-     "status": "Day-To-Day",
-     "note": "Avdija (quad) is questionable for Tuesday's game against the Timberwolves.",
-     "out": false
-    },
-    {
-     "name": "V\u00edt Krej\u010d\u00ed",
-     "status": "Out",
-     "note": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",
-     "out": true
-    },
-    {
-     "name": "Shaedon Sharpe",
-     "status": "Out",
-     "note": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
      "out": true
     }
    ],
