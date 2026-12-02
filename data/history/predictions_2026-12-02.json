@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T13:01:45+00:00",
+ "generated_at": "2026-12-02T15:13:56+00:00",
  "date": "2026-12-02",
  "ratings_through": "2026-12-01",
  "unmatched_injuries": [],
@@ -14,23 +14,23 @@
    "neutral": false,
    "home_name": "Detroit Pistons",
    "away_name": "Memphis Grizzlies",
-   "home_win_prob": 0.7963,
-   "home_pts": 116.3,
-   "away_pts": 105.0,
+   "home_win_prob": 0.775,
+   "home_pts": 115.6,
+   "away_pts": 105.3,
    "margin_pct": {
-    "5": -11.6,
-    "25": 2.2,
-    "50": 11.5,
-    "75": 20.6,
-    "95": 33.6
+    "5": -12.6,
+    "25": 1.2,
+    "50": 10.5,
+    "75": 19.6,
+    "95": 32.6
    },
-   "total_mean": 221.3,
+   "total_mean": 220.9,
    "total_pct": {
-    "5": 191.5,
-    "25": 209.1,
-    "50": 221.4,
-    "75": 233.6,
-    "95": 251.0
+    "5": 191.1,
+    "25": 208.7,
+    "50": 221.0,
+    "75": 233.2,
+    "95": 250.6
    },
    "rest_home": 2,
    "rest_away": 1,
@@ -75,9 +75,9 @@
    "injuries_away": [
     {
      "name": "Zach Edey",
-     "status": "Out",
+     "status": "Day-To-Day",
      "note": "Edey (ankle) has been ruled out for Tuesday's game against the 76ers.",
-     "out": true
+     "out": false
     },
     {
      "name": "Scotty Pippen Jr.",
@@ -110,7 +110,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-02T13:01:45+00:00"
+   "predicted_at": "2026-12-02T15:13:56+00:00"
   },
   {
    "game_id": "0022600328",
@@ -176,7 +176,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-02T13:01:45+00:00"
+   "predicted_at": "2026-12-02T15:13:56+00:00"
   },
   {
    "game_id": "0022600329",
@@ -223,7 +223,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-02T13:01:45+00:00"
+   "predicted_at": "2026-12-02T15:13:56+00:00"
   },
   {
    "game_id": "0022600330",
@@ -319,7 +319,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-02T13:01:45+00:00"
+   "predicted_at": "2026-12-02T15:13:56+00:00"
   },
   {
    "game_id": "0022600331",
@@ -331,23 +331,23 @@
    "neutral": false,
    "home_name": "Milwaukee Bucks",
    "away_name": "New York Knicks",
-   "home_win_prob": 0.4023,
-   "home_pts": 111.2,
-   "away_pts": 114.7,
+   "home_win_prob": 0.3777,
+   "home_pts": 110.7,
+   "away_pts": 115.1,
    "margin_pct": {
-    "5": -26.4,
-    "25": -12.6,
-    "50": -3.3,
-    "75": 5.8,
-    "95": 18.8
+    "5": -27.3,
+    "25": -13.5,
+    "50": -4.2,
+    "75": 4.9,
+    "95": 17.9
    },
-   "total_mean": 226.0,
+   "total_mean": 225.9,
    "total_pct": {
-    "5": 196.1,
-    "25": 213.7,
-    "50": 226.0,
-    "75": 238.2,
-    "95": 255.6
+    "5": 196.0,
+    "25": 213.6,
+    "50": 225.9,
+    "75": 238.1,
+    "95": 255.5
    },
    "rest_home": 2,
    "rest_away": 1,
@@ -374,15 +374,15 @@
    "injuries_away": [
     {
      "name": "Josh Hart",
-     "status": "Out",
+     "status": "Day-To-Day",
      "note": "Hart (calf) is out for Tuesday's game against the Bulls.",
-     "out": true
+     "out": false
     },
     {
      "name": "Jordan Clarkson",
-     "status": "Out",
+     "status": "Day-To-Day",
      "note": "Clarkson (foot) has been ruled out for Tuesday's game against Chicago.",
-     "out": true
+     "out": false
     },
     {
      "name": "Andre Drummond",
@@ -391,7 +391,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-02T13:01:45+00:00"
+   "predicted_at": "2026-12-02T15:13:56+00:00"
   },
   {
    "game_id": "0022600332",
@@ -469,7 +469,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-02T13:01:45+00:00"
+   "predicted_at": "2026-12-02T15:13:56+00:00"
   },
   {
    "game_id": "0022600333",
@@ -547,7 +547,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-02T13:01:45+00:00"
+   "predicted_at": "2026-12-02T15:13:56+00:00"
   },
   {
    "game_id": "0022600336",
@@ -631,7 +631,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-02T13:01:45+00:00"
+   "predicted_at": "2026-12-02T15:13:56+00:00"
   },
   {
    "game_id": "0022600339",
@@ -703,7 +703,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-02T13:01:45+00:00"
+   "predicted_at": "2026-12-02T15:13:56+00:00"
   },
   {
    "game_id": "0022600334",
@@ -757,7 +757,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-02T13:01:45+00:00"
+   "predicted_at": "2026-12-02T15:13:56+00:00"
   },
   {
    "game_id": "0022600335",
@@ -769,32 +769,32 @@
    "neutral": false,
    "home_name": "Los Angeles Clippers",
    "away_name": "Minnesota Timberwolves",
-   "home_win_prob": 0.4291,
-   "home_pts": 108.9,
-   "away_pts": 111.5,
+   "home_win_prob": 0.4479,
+   "home_pts": 109.4,
+   "away_pts": 111.3,
    "margin_pct": {
-    "5": -25.4,
-    "25": -11.6,
-    "50": -2.3,
-    "75": 6.8,
-    "95": 19.8
+    "5": -24.8,
+    "25": -11.0,
+    "50": -1.7,
+    "75": 7.4,
+    "95": 20.4
    },
-   "total_mean": 220.5,
+   "total_mean": 220.9,
    "total_pct": {
-    "5": 190.7,
-    "25": 208.2,
-    "50": 220.5,
-    "75": 232.7,
-    "95": 250.2
+    "5": 191.1,
+    "25": 208.6,
+    "50": 220.9,
+    "75": 233.1,
+    "95": 250.6
    },
    "rest_home": 1,
    "rest_away": 1,
    "injuries_home": [
     {
      "name": "Yanic Konan Niederh\u00e4user",
-     "status": "Out",
+     "status": "Day-To-Day",
      "note": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
-     "out": true
+     "out": false
     },
     {
      "name": "Bradley Beal",
@@ -835,7 +835,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-02T13:01:45+00:00"
+   "predicted_at": "2026-12-02T15:13:56+00:00"
   }
  ]
 }
