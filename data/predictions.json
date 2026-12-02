@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:23:33+00:00",
+ "generated_at": "2026-12-02T22:23:05+00:00",
  "date": "2026-12-02",
  "ratings_through": "2026-12-01",
  "unmatched_injuries": [],
@@ -36,15 +36,15 @@
    "rest_away": 1,
    "injuries_home": [
     {
-     "name": "Cade Cunningham",
+     "name": "Jalen Duren",
      "status": "Out",
-     "note": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
+     "note": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
      "out": true
     },
     {
-     "name": "Jalen Duren",
+     "name": "Cade Cunningham",
      "status": "Out",
-     "note": "Duren (hamstring) has been ruled out for Wednesday's game against the Grizzlies.",
+     "note": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
      "out": true
     },
     {
@@ -115,27 +115,33 @@
    "neutral": false,
    "home_name": "Philadelphia 76ers",
    "away_name": "Denver Nuggets",
-   "home_win_prob": 0.3749,
-   "home_pts": 116.6,
-   "away_pts": 121.1,
+   "home_win_prob": 0.3355,
+   "home_pts": 115.8,
+   "away_pts": 121.7,
    "margin_pct": {
-    "5": -27.4,
-    "25": -13.6,
-    "50": -4.3,
-    "75": 4.8,
-    "95": 17.8
+    "5": -28.8,
+    "25": -15.0,
+    "50": -5.7,
+    "75": 3.4,
+    "95": 16.3
    },
-   "total_mean": 237.8,
+   "total_mean": 237.6,
    "total_pct": {
-    "5": 208.0,
-    "25": 225.5,
-    "50": 237.8,
-    "75": 250.0,
-    "95": 267.5
+    "5": 207.8,
+    "25": 225.4,
+    "50": 237.7,
+    "75": 249.9,
+    "95": 267.3
    },
    "rest_home": 1,
    "rest_away": 2,
    "injuries_home": [
+    {
+     "name": "LeBron James",
+     "status": "Out",
+     "note": "James (back) is doubtful for Wednesday's game against Denver.",
+     "out": true
+    },
     {
      "name": "Dominick Barlow",
      "status": "Out",
@@ -159,12 +165,6 @@
      "status": "Out",
      "note": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
      "out": true
-    },
-    {
-     "name": "LeBron James",
-     "status": "Day-To-Day",
-     "note": "James (back) is doubtful for Wednesday's game against Denver.",
-     "out": false
     },
     {
      "name": "Ariel Hukporti",
@@ -769,6 +769,12 @@
    "rest_away": 2,
    "injuries_home": [
     {
+     "name": "Jalen Green",
+     "status": "Day-To-Day",
+     "note": "Green (illness) is listed as questionable for Wednesday's game against Sacramento.",
+     "out": false
+    },
+    {
      "name": "Mark Williams",
      "status": "Out",
      "note": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
@@ -800,32 +806,44 @@
    "neutral": false,
    "home_name": "Los Angeles Clippers",
    "away_name": "Minnesota Timberwolves",
-   "home_win_prob": 0.4479,
-   "home_pts": 109.4,
-   "away_pts": 111.3,
+   "home_win_prob": 0.3988,
+   "home_pts": 107.9,
+   "away_pts": 111.5,
    "margin_pct": {
-    "5": -24.8,
-    "25": -11.0,
-    "50": -1.7,
-    "75": 7.4,
-    "95": 20.4
+    "5": -26.5,
+    "25": -12.7,
+    "50": -3.4,
+    "75": 5.7,
+    "95": 18.7
    },
-   "total_mean": 220.9,
+   "total_mean": 219.6,
    "total_pct": {
-    "5": 191.1,
-    "25": 208.6,
-    "50": 220.9,
-    "75": 233.1,
-    "95": 250.6
+    "5": 189.7,
+    "25": 207.3,
+    "50": 219.6,
+    "75": 231.8,
+    "95": 249.2
    },
    "rest_home": 1,
    "rest_away": 1,
    "injuries_home": [
     {
      "name": "Yanic Konan Niederh\u00e4user",
+     "status": "Out",
+     "note": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
+     "out": true
+    },
+    {
+     "name": "Rui Hachimura",
      "status": "Day-To-Day",
-     "note": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
+     "note": "Hachimura (hamstring) is questionable for Wednesday's game against Minnesota, NBA writer Justin Russo reports.",
      "out": false
+    },
+    {
+     "name": "Brandon Ingram",
+     "status": "Out",
+     "note": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
+     "out": true
     },
     {
      "name": "Bradley Beal",
@@ -841,6 +859,12 @@
     }
    ],
    "injuries_away": [
+    {
+     "name": "Rudy Gobert",
+     "status": "Day-To-Day",
+     "note": "Gobert (foot) is listed as questionable for Wednesday's game against the Clippers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+     "out": false
+    },
     {
      "name": "LaMelo Ball",
      "status": "Out",
