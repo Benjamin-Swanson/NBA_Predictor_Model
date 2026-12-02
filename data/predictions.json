@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:23:05+00:00",
+ "generated_at": "2026-12-02T23:00:11+00:00",
  "date": "2026-12-02",
  "ratings_through": "2026-12-01",
  "unmatched_injuries": [],
@@ -139,7 +139,7 @@
     {
      "name": "LeBron James",
      "status": "Out",
-     "note": "James (back) is doubtful for Wednesday's game against Denver.",
+     "note": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
      "out": true
     },
     {
@@ -175,16 +175,16 @@
    ],
    "injuries_away": [
     {
+     "name": "Spencer Jones",
+     "status": "Out",
+     "note": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
+     "out": true
+    },
+    {
      "name": "Christian Braun",
      "status": "Day-To-Day",
      "note": "Braun (illness) is listed as questionable for Wednesday's game versus Philadelphia.",
      "out": false
-    },
-    {
-     "name": "Spencer Jones",
-     "status": "Out",
-     "note": "Jones (thumb) has been ruled out for Wednesday's game against the 76ers.",
-     "out": true
     }
    ]
   },
@@ -387,6 +387,12 @@
    ],
    "injuries_away": [
     {
+     "name": "Josh Hart",
+     "status": "Day-To-Day",
+     "note": "Hart (calf) is listed as probable for Wednesday's game versus Milwaukee.",
+     "out": false
+    },
+    {
      "name": "Jordan Clarkson",
      "status": "Out",
      "note": "Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee.",
@@ -397,12 +403,6 @@
      "status": "Out",
      "note": "Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee.",
      "out": true
-    },
-    {
-     "name": "Josh Hart",
-     "status": "Day-To-Day",
-     "note": "Hart (calf) is listed as questionable for Wednesday's game against the Bucks.",
-     "out": false
     }
    ]
   },
@@ -785,7 +785,7 @@
     {
      "name": "Zach LaVine",
      "status": "Out",
-     "note": "LaVine (knee) is listed as out for Wednesday's game versus Phoenix.",
+     "note": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.",
      "out": true
     },
     {
