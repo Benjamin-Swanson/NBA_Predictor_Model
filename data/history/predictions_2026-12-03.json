@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T18:20:24+00:00",
+ "generated_at": "2026-12-03T19:00:08+00:00",
  "date": "2026-12-03",
  "ratings_through": "2026-12-02",
  "unmatched_injuries": [
@@ -64,7 +64,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-03T18:20:24+00:00"
+   "predicted_at": "2026-12-03T19:00:08+00:00"
   },
   {
    "game_id": "0022600338",
@@ -97,12 +97,6 @@
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
-    {
-     "name": "Leonard Miller",
-     "status": "Day-To-Day",
-     "note": "Miller (hamstring) is questionable for Thursday's game against the Cavaliers.",
-     "out": false
-    },
     {
      "name": "Norman Powell",
      "status": "Out",
@@ -142,7 +136,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-03T18:20:24+00:00"
+   "predicted_at": "2026-12-03T19:00:08+00:00"
   },
   {
    "game_id": "0022600340",
@@ -238,7 +232,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-03T18:20:24+00:00"
+   "predicted_at": "2026-12-03T19:00:08+00:00"
   }
  ]
 }
