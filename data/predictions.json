@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:00:11+00:00",
+ "generated_at": "2026-12-03T23:00:12+00:00",
  "date": "2026-12-03",
  "ratings_through": "2026-12-02",
  "unmatched_injuries": [
@@ -146,15 +146,15 @@
    "neutral": false,
    "home_name": "Portland Trail Blazers",
    "away_name": "Utah Jazz",
-   "home_win_prob": 0.7939,
-   "home_pts": 117.6,
-   "away_pts": 106.4,
+   "home_win_prob": 0.7712,
+   "home_pts": 117.0,
+   "away_pts": 107.0,
    "margin_pct": {
-    "5": -11.7,
-    "25": 2.1,
-    "50": 11.4,
-    "75": 20.5,
-    "95": 33.5
+    "5": -12.8,
+    "25": 1.0,
+    "50": 10.3,
+    "75": 19.4,
+    "95": 32.4
    },
    "total_mean": 224.1,
    "total_pct": {
@@ -168,16 +168,10 @@
    "rest_away": 2,
    "injuries_home": [
     {
-     "name": "Chris Youngblood",
-     "status": "Out",
-     "note": "Youngblood (heel) is listed as questionable for Thursday's game against the Jazz.",
-     "out": true
-    },
-    {
      "name": "Robert Williams III",
-     "status": "Day-To-Day",
-     "note": "Williams (illness) is questionable for Thursday's game against the Jazz.",
-     "out": false
+     "status": "Out",
+     "note": "Williams (illness) has been ruled out for Thursday's game against the Jazz.",
+     "out": true
     },
     {
      "name": "Yang Hansen",
