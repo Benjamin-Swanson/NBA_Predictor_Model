@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-03T23:00:12+00:00",
- "n": 322,
- "accuracy": 0.6242,
- "log_loss": 0.6318,
- "brier": 0.2217,
- "margin_mae": 11.33,
- "band_coverage": 0.8851,
+ "updated": "2026-12-04T13:11:59+00:00",
+ "n": 325,
+ "accuracy": 0.6246,
+ "log_loss": 0.6296,
+ "brier": 0.2207,
+ "margin_mae": 11.29,
+ "band_coverage": 0.8862,
  "buckets": [
   {
    "bucket": "50-60%",
-   "games": 85,
-   "predicted": 0.549,
-   "actual": 0.494
+   "games": 86,
+   "predicted": 0.548,
+   "actual": 0.488
   },
   {
    "bucket": "60-70%",
@@ -21,18 +21,63 @@
   },
   {
    "bucket": "70-80%",
-   "games": 77,
+   "games": 78,
    "predicted": 0.744,
-   "actual": 0.714
+   "actual": 0.718
   },
   {
    "bucket": "80-100%",
-   "games": 49,
-   "predicted": 0.844,
-   "actual": 0.857
+   "games": 50,
+   "predicted": 0.843,
+   "actual": 0.86
   }
  ],
  "games": [
+  {
+   "date": "2026-12-03",
+   "game_id": "0022600340",
+   "away": "UTA",
+   "home": "POR",
+   "home_win_prob": 0.771,
+   "home_won": 1,
+   "pick": "POR",
+   "confidence": 0.771,
+   "correct": 1,
+   "proj": "107-117",
+   "final": "109-118",
+   "margin_err": -1.0,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-03",
+   "game_id": "0022600338",
+   "away": "CLE",
+   "home": "CHI",
+   "home_win_prob": 0.512,
+   "home_won": 0,
+   "pick": "CHI",
+   "confidence": 0.512,
+   "correct": 0,
+   "proj": "116-117",
+   "final": "116-104",
+   "margin_err": -12.3,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-03",
+   "game_id": "0022600337",
+   "away": "WAS",
+   "home": "MIA",
+   "home_win_prob": 0.804,
+   "home_won": 1,
+   "pick": "MIA",
+   "confidence": 0.804,
+   "correct": 1,
+   "proj": "110-122",
+   "final": "121-125",
+   "margin_err": -7.7,
+   "in_band": 1
+  },
   {
    "date": "2026-12-02",
    "game_id": "0022600339",

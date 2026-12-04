@@ -1,0 +1,170 @@
+{
+ "generated_at": "2026-12-04T13:11:59+00:00",
+ "date": "2026-12-04",
+ "ratings_through": "2026-12-03",
+ "unmatched_injuries": [],
+ "games": [
+  {
+   "game_id": "0022601202",
+   "tip_utc": "2026-12-05T00:00:00Z",
+   "tip_et": "7:00 pm ET",
+   "arena": "State Farm Arena, Atlanta",
+   "home": "ATL",
+   "away": "PHI",
+   "neutral": false,
+   "home_name": "Atlanta Hawks",
+   "away_name": "Philadelphia 76ers",
+   "home_win_prob": 0.6111,
+   "home_pts": 114.1,
+   "away_pts": 110.4,
+   "margin_pct": {
+    "5": -19.3,
+    "25": -5.4,
+    "50": 3.9,
+    "75": 13.0,
+    "95": 25.9
+   },
+   "total_mean": 224.7,
+   "total_pct": {
+    "5": 194.8,
+    "25": 212.4,
+    "50": 224.7,
+    "75": 236.9,
+    "95": 254.3
+   },
+   "rest_home": 2,
+   "rest_away": 2,
+   "injuries_home": [
+    {
+     "name": "Asa Newell",
+     "status": "Out",
+     "note": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",
+     "out": true
+    },
+    {
+     "name": "CJ McCollum",
+     "status": "Out",
+     "note": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",
+     "out": true
+    },
+    {
+     "name": "Mouhamed Gueye",
+     "status": "Out",
+     "note": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
+     "out": true
+    },
+    {
+     "name": "Henri Veesaar",
+     "status": "Out",
+     "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
+     "out": true
+    }
+   ],
+   "injuries_away": [
+    {
+     "name": "Dean Wade",
+     "status": "Out",
+     "note": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
+     "out": true
+    },
+    {
+     "name": "Jaylen Brown",
+     "status": "Out",
+     "note": "Brown (hamstring) is out for Friday's game against Atlanta.",
+     "out": true
+    },
+    {
+     "name": "Ariel Hukporti",
+     "status": "Out",
+     "note": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
+     "out": true
+    }
+   ],
+   "predicted_at": "2026-12-04T13:11:59+00:00"
+  },
+  {
+   "game_id": "0022601203",
+   "tip_utc": "2026-12-05T02:30:00Z",
+   "tip_et": "9:30 pm ET",
+   "arena": "American Airlines Center, Dallas",
+   "home": "DAL",
+   "away": "SAS",
+   "neutral": false,
+   "home_name": "Dallas Mavericks",
+   "away_name": "San Antonio Spurs",
+   "home_win_prob": 0.3341,
+   "home_pts": 109.7,
+   "away_pts": 115.7,
+   "margin_pct": {
+    "5": -28.9,
+    "25": -15.1,
+    "50": -5.8,
+    "75": 3.3,
+    "95": 16.3
+   },
+   "total_mean": 225.6,
+   "total_pct": {
+    "5": 195.8,
+    "25": 213.3,
+    "50": 225.6,
+    "75": 237.8,
+    "95": 255.3
+   },
+   "rest_home": 2,
+   "rest_away": 2,
+   "injuries_home": [
+    {
+     "name": "Marcus Sasser",
+     "status": "Day-To-Day",
+     "note": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
+     "out": false
+    },
+    {
+     "name": "Caleb Martin",
+     "status": "Day-To-Day",
+     "note": "Martin (ankle) is doubtful for Friday's game against the Spurs.",
+     "out": false
+    },
+    {
+     "name": "Tobi Lawal",
+     "status": "Out",
+     "note": "Lawal (groin) is questionable for Friday's game against San Antonio.",
+     "out": true
+    },
+    {
+     "name": "Tarik Biberovi\u0107",
+     "status": "Out",
+     "note": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.",
+     "out": true
+    },
+    {
+     "name": "Dereck Lively II",
+     "status": "Out",
+     "note": "Lively (foot) has been ruled out for Monday's game against Boston.",
+     "out": true
+    },
+    {
+     "name": "Sergio de Larrea",
+     "status": "Out",
+     "note": "De Larrea (knee) is out for Friday's game against the Suns.",
+     "out": true
+    }
+   ],
+   "injuries_away": [
+    {
+     "name": "Jayden Quaintance",
+     "status": "Out",
+     "note": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
+     "out": true
+    },
+    {
+     "name": "Tobias Harris",
+     "status": "Out",
+     "note": "Harris (calf) is out for Friday's game against the Mavericks.",
+     "out": true
+    }
+   ],
+   "predicted_at": "2026-12-04T13:11:59+00:00"
+  }
+ ]
+}
