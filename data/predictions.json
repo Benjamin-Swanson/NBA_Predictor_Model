@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T13:11:59+00:00",
+ "generated_at": "2026-12-04T15:13:50+00:00",
  "date": "2026-12-04",
  "ratings_through": "2026-12-03",
  "unmatched_injuries": [],
@@ -151,15 +151,15 @@
    ],
    "injuries_away": [
     {
-     "name": "Jayden Quaintance",
+     "name": "Tobias Harris",
      "status": "Out",
-     "note": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
+     "note": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
      "out": true
     },
     {
-     "name": "Tobias Harris",
+     "name": "Jayden Quaintance",
      "status": "Out",
-     "note": "Harris (calf) is out for Friday's game against the Mavericks.",
+     "note": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
      "out": true
     }
    ]
