@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T19:00:39+00:00",
+ "generated_at": "2026-12-05T21:02:40+00:00",
  "date": "2026-12-05",
  "ratings_through": "2026-12-04",
  "unmatched_injuries": [],
@@ -55,7 +55,7 @@
     }
    ],
    "injuries_away": [],
-   "predicted_at": "2026-12-05T19:00:39+00:00"
+   "predicted_at": "2026-12-05T21:02:40+00:00"
   },
   {
    "game_id": "0022601204",
@@ -67,44 +67,38 @@
    "neutral": false,
    "home_name": "Portland Trail Blazers",
    "away_name": "Memphis Grizzlies",
-   "home_win_prob": 0.6818,
-   "home_pts": 113.7,
-   "away_pts": 107.5,
+   "home_win_prob": 0.6736,
+   "home_pts": 113.6,
+   "away_pts": 107.6,
    "margin_pct": {
-    "5": -16.7,
-    "25": -2.8,
-    "50": 6.5,
-    "75": 15.6,
-    "95": 28.5
+    "5": -16.9,
+    "25": -3.1,
+    "50": 6.2,
+    "75": 15.3,
+    "95": 28.3
    },
    "total_mean": 221.3,
    "total_pct": {
     "5": 191.5,
-    "25": 209.1,
-    "50": 221.4,
-    "75": 233.6,
+    "25": 209.0,
+    "50": 221.3,
+    "75": 233.5,
     "95": 251.0
    },
    "rest_home": 2,
    "rest_away": 3,
    "injuries_home": [
     {
+     "name": "Jrue Holiday",
+     "status": "Out",
+     "note": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness.",
+     "out": true
+    },
+    {
      "name": "Yang Hansen",
      "status": "Out",
      "note": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
      "out": true
-    },
-    {
-     "name": "Robert Williams III",
-     "status": "Out",
-     "note": "Williams (illness) is listed as questionable for Saturday's game against the Grizzlies.",
-     "out": true
-    },
-    {
-     "name": "Jrue Holiday",
-     "status": "Day-To-Day",
-     "note": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness.",
-     "out": false
     },
     {
      "name": "Damian Lillard",
@@ -157,7 +151,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-05T19:00:39+00:00"
+   "predicted_at": "2026-12-05T21:02:40+00:00"
   }
  ]
 }
