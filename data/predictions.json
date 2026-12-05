@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:00:47+00:00",
+ "generated_at": "2026-12-05T19:00:39+00:00",
  "date": "2026-12-05",
  "ratings_through": "2026-12-04",
  "unmatched_injuries": [],
@@ -35,12 +35,6 @@
    "rest_home": 3,
    "rest_away": 3,
    "injuries_home": [
-    {
-     "name": "Ebuka Okorie",
-     "status": "Out",
-     "note": "Okorie (oblique) is questionable for Saturday's game versus Boston.",
-     "out": true
-    },
     {
      "name": "Cade Cunningham",
      "status": "Out",
