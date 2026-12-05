@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T00:07:39+00:00",
- "n": 325,
- "accuracy": 0.6246,
- "log_loss": 0.6296,
- "brier": 0.2207,
- "margin_mae": 11.29,
- "band_coverage": 0.8862,
+ "updated": "2026-12-05T13:12:11+00:00",
+ "n": 327,
+ "accuracy": 0.6269,
+ "log_loss": 0.6285,
+ "brier": 0.2202,
+ "margin_mae": 11.24,
+ "band_coverage": 0.8869,
  "buckets": [
   {
    "bucket": "50-60%",
@@ -15,9 +15,9 @@
   },
   {
    "bucket": "60-70%",
-   "games": 111,
-   "predicted": 0.651,
-   "actual": 0.559
+   "games": 113,
+   "predicted": 0.65,
+   "actual": 0.566
   },
   {
    "bucket": "70-80%",
@@ -33,6 +33,36 @@
   }
  ],
  "games": [
+  {
+   "date": "2026-12-04",
+   "game_id": "0022601203",
+   "away": "SAS",
+   "home": "DAL",
+   "home_win_prob": 0.334,
+   "home_won": 0,
+   "pick": "SAS",
+   "confidence": 0.666,
+   "correct": 1,
+   "proj": "116-110",
+   "final": "129-122",
+   "margin_err": -1.0,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-04",
+   "game_id": "0022601202",
+   "away": "PHI",
+   "home": "ATL",
+   "home_win_prob": 0.611,
+   "home_won": 1,
+   "pick": "ATL",
+   "confidence": 0.611,
+   "correct": 1,
+   "proj": "110-114",
+   "final": "98-107",
+   "margin_err": 5.3,
+   "in_band": 1
+  },
   {
    "date": "2026-12-03",
    "game_id": "0022600340",

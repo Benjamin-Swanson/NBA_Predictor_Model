@@ -1,0 +1,169 @@
+{
+ "generated_at": "2026-12-05T13:12:11+00:00",
+ "date": "2026-12-05",
+ "ratings_through": "2026-12-04",
+ "unmatched_injuries": [],
+ "games": [
+  {
+   "game_id": "0022601201",
+   "tip_utc": "2026-12-06T00:30:00Z",
+   "tip_et": "7:30 pm ET",
+   "arena": "Little Caesars Arena, Detroit",
+   "home": "DET",
+   "away": "BOS",
+   "neutral": false,
+   "home_name": "Detroit Pistons",
+   "away_name": "Boston Celtics",
+   "home_win_prob": 0.5489,
+   "home_pts": 107.8,
+   "away_pts": 106.3,
+   "margin_pct": {
+    "5": -21.5,
+    "25": -7.6,
+    "50": 1.6,
+    "75": 10.8,
+    "95": 23.7
+   },
+   "total_mean": 214.2,
+   "total_pct": {
+    "5": 184.4,
+    "25": 202.0,
+    "50": 214.3,
+    "75": 226.5,
+    "95": 243.9
+   },
+   "rest_home": 3,
+   "rest_away": 3,
+   "injuries_home": [
+    {
+     "name": "Ebuka Okorie",
+     "status": "Out",
+     "note": "Okorie (oblique) is questionable for Saturday's game versus Boston.",
+     "out": true
+    },
+    {
+     "name": "Cade Cunningham",
+     "status": "Out",
+     "note": "Cunningham (knee) won't play Saturday against the Celtics.",
+     "out": true
+    },
+    {
+     "name": "Jalen Duren",
+     "status": "Out",
+     "note": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
+     "out": true
+    },
+    {
+     "name": "Taurean Prince",
+     "status": "Out",
+     "note": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
+     "out": true
+    }
+   ],
+   "injuries_away": [],
+   "predicted_at": "2026-12-05T13:12:11+00:00"
+  },
+  {
+   "game_id": "0022601204",
+   "tip_utc": "2026-12-06T03:00:00Z",
+   "tip_et": "10:00 pm ET",
+   "arena": "Moda Center, Portland",
+   "home": "POR",
+   "away": "MEM",
+   "neutral": false,
+   "home_name": "Portland Trail Blazers",
+   "away_name": "Memphis Grizzlies",
+   "home_win_prob": 0.6818,
+   "home_pts": 113.7,
+   "away_pts": 107.5,
+   "margin_pct": {
+    "5": -16.7,
+    "25": -2.8,
+    "50": 6.5,
+    "75": 15.6,
+    "95": 28.5
+   },
+   "total_mean": 221.3,
+   "total_pct": {
+    "5": 191.5,
+    "25": 209.1,
+    "50": 221.4,
+    "75": 233.6,
+    "95": 251.0
+   },
+   "rest_home": 2,
+   "rest_away": 3,
+   "injuries_home": [
+    {
+     "name": "Yang Hansen",
+     "status": "Out",
+     "note": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
+     "out": true
+    },
+    {
+     "name": "Robert Williams III",
+     "status": "Out",
+     "note": "Williams (illness) is listed as questionable for Saturday's game against the Grizzlies.",
+     "out": true
+    },
+    {
+     "name": "Jrue Holiday",
+     "status": "Day-To-Day",
+     "note": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness.",
+     "out": false
+    },
+    {
+     "name": "Damian Lillard",
+     "status": "Out",
+     "note": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
+     "out": true
+    },
+    {
+     "name": "V\u00edt Krej\u010d\u00ed",
+     "status": "Out",
+     "note": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",
+     "out": true
+    },
+    {
+     "name": "Shaedon Sharpe",
+     "status": "Out",
+     "note": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
+     "out": true
+    }
+   ],
+   "injuries_away": [
+    {
+     "name": "Scotty Pippen Jr.",
+     "status": "Out",
+     "note": "Pippen (back) is out for Wednesday's game against the Clippers.",
+     "out": true
+    },
+    {
+     "name": "Cameron Boozer",
+     "status": "Out",
+     "note": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
+     "out": true
+    },
+    {
+     "name": "Jerami Grant",
+     "status": "Out",
+     "note": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
+     "out": true
+    },
+    {
+     "name": "GG Jackson",
+     "status": "Out",
+     "note": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.",
+     "out": true
+    },
+    {
+     "name": "Richie Saunders",
+     "status": "Out",
+     "note": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
+     "out": true
+    }
+   ],
+   "predicted_at": "2026-12-05T13:12:11+00:00"
+  }
+ ]
+}
