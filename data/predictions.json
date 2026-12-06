@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T19:00:10+00:00",
+ "generated_at": "2026-12-06T21:00:10+00:00",
  "date": "2026-12-06",
  "ratings_through": "2026-12-05",
  "unmatched_injuries": [],
@@ -34,25 +34,12 @@
    },
    "rest_home": 5,
    "rest_away": 4,
-   "injuries_home": [
-    {
-     "name": "Tari Eason",
-     "status": "Day-To-Day",
-     "note": "Eason (illness) is questionable for Sunday's game against the Suns.",
-     "out": false
-    },
-    {
-     "name": "Isaiah Crawford",
-     "status": "Day-To-Day",
-     "note": "Crawford (knee) is listed as questionable Sunday's game against Phoenix.",
-     "out": false
-    }
-   ],
+   "injuries_home": [],
    "injuries_away": [
     {
      "name": "Dejounte Murray",
      "status": "Out",
-     "note": "Murray is questionable for Sunday's game against the Rockets due to return to competition reconditioning.",
+     "note": "Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports.",
      "out": true
     },
     {
