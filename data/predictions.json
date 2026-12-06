@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T17:14:33+00:00",
+ "generated_at": "2026-12-06T19:00:10+00:00",
  "date": "2026-12-06",
  "ratings_through": "2026-12-05",
  "unmatched_injuries": [],
@@ -166,6 +166,12 @@
    "rest_away": 4,
    "injuries_home": [
     {
+     "name": "Meleek Thomas",
+     "status": "Day-To-Day",
+     "note": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
+     "out": false
+    },
+    {
      "name": "Jarrett Allen",
      "status": "Day-To-Day",
      "note": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando.",
@@ -270,9 +276,9 @@
    "injuries_away": [
     {
      "name": "Deandre Ayton",
-     "status": "Day-To-Day",
-     "note": "Ayton (illness) is listed as questionable for Sunday's game against the Knicks.",
-     "out": false
+     "status": "Out",
+     "note": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
+     "out": true
     },
     {
      "name": "Tristan Vuk\u010devi\u0107",
@@ -331,6 +337,12 @@
    "rest_home": 4,
    "rest_away": 4,
    "injuries_home": [
+    {
+     "name": "Jaden McDaniels",
+     "status": "Day-To-Day",
+     "note": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
+     "out": false
+    },
     {
      "name": "LaMelo Ball",
      "status": "Out",
