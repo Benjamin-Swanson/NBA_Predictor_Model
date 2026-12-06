@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-05T23:19:41+00:00",
- "n": 327,
- "accuracy": 0.6269,
- "log_loss": 0.6285,
- "brier": 0.2202,
- "margin_mae": 11.24,
- "band_coverage": 0.8869,
+ "updated": "2026-12-06T17:14:33+00:00",
+ "n": 329,
+ "accuracy": 0.6231,
+ "log_loss": 0.6305,
+ "brier": 0.2211,
+ "margin_mae": 11.28,
+ "band_coverage": 0.8875,
  "buckets": [
   {
    "bucket": "50-60%",
-   "games": 86,
+   "games": 87,
    "predicted": 0.548,
-   "actual": 0.488
+   "actual": 0.483
   },
   {
    "bucket": "60-70%",
-   "games": 113,
-   "predicted": 0.65,
-   "actual": 0.566
+   "games": 114,
+   "predicted": 0.651,
+   "actual": 0.561
   },
   {
    "bucket": "70-80%",
@@ -33,6 +33,36 @@
   }
  ],
  "games": [
+  {
+   "date": "2026-12-05",
+   "game_id": "0022601204",
+   "away": "MEM",
+   "home": "POR",
+   "home_win_prob": 0.674,
+   "home_won": 0,
+   "pick": "POR",
+   "confidence": 0.674,
+   "correct": 0,
+   "proj": "108-114",
+   "final": "102-88",
+   "margin_err": -20.0,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-05",
+   "game_id": "0022601201",
+   "away": "BOS",
+   "home": "DET",
+   "home_win_prob": 0.549,
+   "home_won": 0,
+   "pick": "DET",
+   "confidence": 0.549,
+   "correct": 0,
+   "proj": "106-108",
+   "final": "117-103",
+   "margin_err": -15.5,
+   "in_band": 1
+  },
   {
    "date": "2026-12-04",
    "game_id": "0022601203",
