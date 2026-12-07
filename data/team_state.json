@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05",
+ "as_of": "2026-12-06",
  "season": "2026-27",
  "teams": {
   "ATL": {
@@ -28,8 +28,8 @@
      "pos": "F",
      "value": 16.69,
      "mpg_recent": 34.5,
-     "glue": -0.394,
-     "mpg_season": 33.938,
+     "glue": -0.479,
+     "mpg_season": 34.105,
      "counts_if_out": true
     },
     {
@@ -38,8 +38,8 @@
      "pos": "G",
      "value": 13.025,
      "mpg_recent": 34.9,
-     "glue": 1.418,
-     "mpg_season": 31.737,
+     "glue": 1.394,
+     "mpg_season": 32.409,
      "counts_if_out": true
     },
     {
@@ -48,8 +48,8 @@
      "pos": "G",
      "value": 12.825,
      "mpg_recent": 31.9,
-     "glue": 0.111,
-     "mpg_season": 31.474,
+     "glue": 0.019,
+     "mpg_season": 31.455,
      "counts_if_out": true
     },
     {
@@ -58,8 +58,8 @@
      "pos": "F-C",
      "value": 12.035,
      "mpg_recent": 32.3,
-     "glue": 0.26,
-     "mpg_season": 30.842,
+     "glue": 0.162,
+     "mpg_season": 30.909,
      "counts_if_out": true
     },
     {
@@ -68,7 +68,7 @@
      "pos": "G",
      "value": 11.63,
      "mpg_recent": 26.2,
-     "glue": -0.187,
+     "glue": -0.196,
      "mpg_season": 26.357,
      "counts_if_out": true
     },
@@ -78,8 +78,8 @@
      "pos": "G",
      "value": 9.27,
      "mpg_recent": 25.0,
-     "glue": -0.017,
-     "mpg_season": 25.316,
+     "glue": -0.024,
+     "mpg_season": 25.409,
      "counts_if_out": true
     },
     {
@@ -88,8 +88,8 @@
      "pos": "F",
      "value": 6.935,
      "mpg_recent": 16.3,
-     "glue": -0.475,
-     "mpg_season": 14.9,
+     "glue": -0.503,
+     "mpg_season": 15.154,
      "counts_if_out": true
     },
     {
@@ -98,8 +98,8 @@
      "pos": "G",
      "value": 6.79,
      "mpg_recent": 24.0,
-     "glue": -0.363,
-     "mpg_season": 25.158,
+     "glue": -0.331,
+     "mpg_season": 24.455,
      "counts_if_out": true
     },
     {
@@ -108,7 +108,7 @@
      "pos": "C",
      "value": 6.175,
      "mpg_recent": 14.3,
-     "glue": 0.056,
+     "glue": 0.044,
      "mpg_season": 17.25,
      "counts_if_out": true
     },
@@ -118,8 +118,8 @@
      "pos": "G",
      "value": 5.656,
      "mpg_recent": 25.2,
-     "glue": -0.278,
-     "mpg_season": 22.571,
+     "glue": -0.437,
+     "mpg_season": 23.176,
      "counts_if_out": true
     },
     {
@@ -138,8 +138,8 @@
      "pos": "F",
      "value": 5.037,
      "mpg_recent": 14.8,
-     "glue": 0.444,
-     "mpg_season": 13.077,
+     "glue": 0.62,
+     "mpg_season": 13.75,
      "counts_if_out": true
     },
     {
@@ -230,8 +230,8 @@
      "pos": "F-C",
      "value": 15.185,
      "mpg_recent": 34.3,
-     "glue": -0.086,
-     "mpg_season": 33.474,
+     "glue": -0.109,
+     "mpg_season": 33.714,
      "counts_if_out": true
     },
     {
@@ -240,8 +240,8 @@
      "pos": "F",
      "value": 14.06,
      "mpg_recent": 34.1,
-     "glue": -0.282,
-     "mpg_season": 32.889,
+     "glue": -0.312,
+     "mpg_season": 33.55,
      "counts_if_out": true
     },
     {
@@ -250,8 +250,8 @@
      "pos": "C",
      "value": 11.77,
      "mpg_recent": 26.3,
-     "glue": 1.039,
-     "mpg_season": 24.368,
+     "glue": 1.053,
+     "mpg_season": 24.714,
      "counts_if_out": true
     },
     {
@@ -260,7 +260,7 @@
      "pos": "G",
      "value": 9.575,
      "mpg_recent": 24.2,
-     "glue": -0.399,
+     "glue": -0.407,
      "mpg_season": 23.615,
      "counts_if_out": true
     },
@@ -270,8 +270,8 @@
      "pos": "G",
      "value": 7.712,
      "mpg_recent": 25.2,
-     "glue": -0.197,
-     "mpg_season": 23.429,
+     "glue": -0.152,
+     "mpg_season": 24.25,
      "counts_if_out": true
     },
     {
@@ -280,7 +280,7 @@
      "pos": "F-C",
      "value": 6.88,
      "mpg_recent": 15.9,
-     "glue": 0.245,
+     "glue": 0.24,
      "mpg_season": 17.059,
      "counts_if_out": true
     },
@@ -300,8 +300,8 @@
      "pos": "G",
      "value": 6.06,
      "mpg_recent": 23.2,
-     "glue": -0.109,
-     "mpg_season": 23.462,
+     "glue": -0.177,
+     "mpg_season": 22.867,
      "counts_if_out": true
     },
     {
@@ -310,8 +310,8 @@
      "pos": "F",
      "value": 5.89,
      "mpg_recent": 23.0,
-     "glue": -0.221,
-     "mpg_season": 22.786,
+     "glue": -0.138,
+     "mpg_season": 23.188,
      "counts_if_out": true
     },
     {
@@ -320,8 +320,8 @@
      "pos": "F-C",
      "value": 5.86,
      "mpg_recent": 24.6,
-     "glue": -0.215,
-     "mpg_season": 21.737,
+     "glue": -0.284,
+     "mpg_season": 22.0,
      "counts_if_out": true
     },
     {
@@ -340,7 +340,7 @@
      "pos": "G-F",
      "value": 4.45,
      "mpg_recent": 13.7,
-     "glue": 0.523,
+     "glue": 0.517,
      "mpg_season": 15.867,
      "counts_if_out": true
     },
@@ -350,8 +350,8 @@
      "pos": "G",
      "value": 3.975,
      "mpg_recent": 16.6,
-     "glue": 0.331,
-     "mpg_season": 19.312,
+     "glue": 0.263,
+     "mpg_season": 19.722,
      "counts_if_out": true
     },
     {
@@ -370,8 +370,8 @@
      "pos": "F",
      "value": 3.73,
      "mpg_recent": 12.7,
-     "glue": 0.839,
-     "mpg_season": 15.5,
+     "glue": 0.803,
+     "mpg_season": 15.333,
      "counts_if_out": true
     },
     {
@@ -380,7 +380,7 @@
      "pos": "G-F",
      "value": 2.025,
      "mpg_recent": 11.0,
-     "glue": -0.135,
+     "glue": -0.14,
      "mpg_season": 11.9,
      "counts_if_out": true
     },
@@ -432,8 +432,8 @@
      "pos": "F-G",
      "value": 20.38,
      "mpg_recent": 35.5,
-     "glue": -0.309,
-     "mpg_season": 34.5,
+     "glue": -0.332,
+     "mpg_season": 34.762,
      "counts_if_out": true
     },
     {
@@ -442,8 +442,8 @@
      "pos": "F",
      "value": 13.615,
      "mpg_recent": 30.6,
-     "glue": 0.553,
-     "mpg_season": 30.0,
+     "glue": 0.575,
+     "mpg_season": 30.316,
      "counts_if_out": true
     },
     {
@@ -452,8 +452,8 @@
      "pos": "G",
      "value": 10.715,
      "mpg_recent": 30.0,
-     "glue": 0.222,
-     "mpg_season": 29.895,
+     "glue": 0.254,
+     "mpg_season": 29.909,
      "counts_if_out": true
     },
     {
@@ -462,8 +462,8 @@
      "pos": "C",
      "value": 9.77,
      "mpg_recent": 24.5,
-     "glue": 0.983,
-     "mpg_season": 23.789,
+     "glue": 0.94,
+     "mpg_season": 23.455,
      "counts_if_out": true
     },
     {
@@ -472,8 +472,8 @@
      "pos": "G",
      "value": 9.525,
      "mpg_recent": 30.0,
-     "glue": -0.707,
-     "mpg_season": 27.789,
+     "glue": -0.82,
+     "mpg_season": 27.955,
      "counts_if_out": true
     },
     {
@@ -492,8 +492,8 @@
      "pos": "C-F",
      "value": 7.05,
      "mpg_recent": 17.0,
-     "glue": 0.719,
-     "mpg_season": 17.571,
+     "glue": 0.65,
+     "mpg_season": 18.0,
      "counts_if_out": true
     },
     {
@@ -502,8 +502,8 @@
      "pos": "F",
      "value": 6.195,
      "mpg_recent": 21.7,
-     "glue": -0.239,
-     "mpg_season": 21.65,
+     "glue": -0.26,
+     "mpg_season": 21.227,
      "counts_if_out": true
     },
     {
@@ -512,8 +512,8 @@
      "pos": "G",
      "value": 5.635,
      "mpg_recent": 15.9,
-     "glue": -0.004,
-     "mpg_season": 18.7,
+     "glue": -0.006,
+     "mpg_season": 18.565,
      "counts_if_out": true
     },
     {
@@ -522,8 +522,8 @@
      "pos": "G",
      "value": 5.265,
      "mpg_recent": 11.3,
-     "glue": -0.208,
-     "mpg_season": 10.429,
+     "glue": -0.383,
+     "mpg_season": 9.778,
      "counts_if_out": true
     },
     {
@@ -532,8 +532,8 @@
      "pos": "C",
      "value": 4.2,
      "mpg_recent": 12.2,
-     "glue": 0.876,
-     "mpg_season": 13.3,
+     "glue": 0.848,
+     "mpg_season": 12.545,
      "counts_if_out": true
     },
     {
@@ -542,8 +542,8 @@
      "pos": "G",
      "value": 4.14,
      "mpg_recent": 13.6,
-     "glue": -0.024,
-     "mpg_season": 15.5,
+     "glue": -0.058,
+     "mpg_season": 15.895,
      "counts_if_out": true
     },
     {
@@ -552,8 +552,8 @@
      "pos": "G",
      "value": 2.92,
      "mpg_recent": 14.8,
-     "glue": 0.016,
-     "mpg_season": 14.444,
+     "glue": -0.07,
+     "mpg_season": 14.619,
      "counts_if_out": true
     },
     {
@@ -563,7 +563,7 @@
      "value": 2.685,
      "mpg_recent": 7.7,
      "glue": -0.072,
-     "mpg_season": 7.636,
+     "mpg_season": 7.917,
      "counts_if_out": true
     },
     {
@@ -624,8 +624,8 @@
      "pos": "F",
      "value": 11.97,
      "mpg_recent": 31.3,
-     "glue": 0.696,
-     "mpg_season": 30.533,
+     "glue": 0.684,
+     "mpg_season": 30.529,
      "counts_if_out": true
     },
     {
@@ -644,8 +644,8 @@
      "pos": "G",
      "value": 10.34,
      "mpg_recent": 25.7,
-     "glue": -0.359,
-     "mpg_season": 22.364,
+     "glue": -0.454,
+     "mpg_season": 23.615,
      "counts_if_out": true
     },
     {
@@ -654,8 +654,8 @@
      "pos": "C-F",
      "value": 10.3,
      "mpg_recent": 34.6,
-     "glue": -0.209,
-     "mpg_season": 32.111,
+     "glue": -0.239,
+     "mpg_season": 32.0,
      "counts_if_out": true
     },
     {
@@ -664,8 +664,8 @@
      "pos": "F",
      "value": 10.295,
      "mpg_recent": 29.8,
-     "glue": 0.064,
-     "mpg_season": 31.312,
+     "glue": -0.022,
+     "mpg_season": 31.556,
      "counts_if_out": true
     },
     {
@@ -674,7 +674,7 @@
      "pos": "G",
      "value": 9.855,
      "mpg_recent": 27.0,
-     "glue": -0.337,
+     "glue": -0.321,
      "mpg_season": 27.0,
      "counts_if_out": true
     },
@@ -684,8 +684,8 @@
      "pos": "C",
      "value": 7.155,
      "mpg_recent": 19.0,
-     "glue": 0.56,
-     "mpg_season": 18.059,
+     "glue": 0.57,
+     "mpg_season": 17.895,
      "counts_if_out": true
     },
     {
@@ -694,7 +694,7 @@
      "pos": "G",
      "value": 6.435,
      "mpg_recent": 28.6,
-     "glue": -0.395,
+     "glue": -0.403,
      "mpg_season": 29.889,
      "counts_if_out": false
     },
@@ -704,8 +704,8 @@
      "pos": "F",
      "value": 5.72,
      "mpg_recent": 21.8,
-     "glue": 0.151,
-     "mpg_season": 20.6,
+     "glue": 0.175,
+     "mpg_season": 21.143,
      "counts_if_out": true
     },
     {
@@ -714,8 +714,8 @@
      "pos": "G",
      "value": 5.163,
      "mpg_recent": 20.2,
-     "glue": 0.152,
-     "mpg_season": 16.0,
+     "glue": 0.17,
+     "mpg_season": 16.722,
      "counts_if_out": true
     },
     {
@@ -724,7 +724,7 @@
      "pos": "F",
      "value": 4.41,
      "mpg_recent": 20.6,
-     "glue": -0.539,
+     "glue": -0.585,
      "mpg_season": 19.471,
      "counts_if_out": true
     },
@@ -734,7 +734,7 @@
      "pos": "F",
      "value": 4.3,
      "mpg_recent": 11.5,
-     "glue": 0.145,
+     "glue": 0.141,
      "mpg_season": 11.625,
      "counts_if_out": true
     },
@@ -744,8 +744,8 @@
      "pos": "G",
      "value": 3.845,
      "mpg_recent": 26.9,
-     "glue": -0.508,
-     "mpg_season": 27.0,
+     "glue": -0.555,
+     "mpg_season": 25.8,
      "counts_if_out": true
     },
     {
@@ -764,8 +764,8 @@
      "pos": "F",
      "value": 3.38,
      "mpg_recent": 12.7,
-     "glue": -0.17,
-     "mpg_season": 14.0,
+     "glue": -0.219,
+     "mpg_season": 13.647,
      "counts_if_out": true
     },
     {
@@ -774,7 +774,7 @@
      "pos": "F",
      "value": 1.715,
      "mpg_recent": 8.0,
-     "glue": -0.321,
+     "glue": -0.326,
      "mpg_season": 10.714,
      "counts_if_out": true
     },
@@ -826,7 +826,7 @@
      "pos": "G",
      "value": 12.715,
      "mpg_recent": 29.6,
-     "glue": -0.285,
+     "glue": -0.294,
      "mpg_season": 29.462,
      "counts_if_out": true
     },
@@ -836,8 +836,8 @@
      "pos": "F-C",
      "value": 12.555,
      "mpg_recent": 28.7,
-     "glue": 0.411,
-     "mpg_season": 25.562,
+     "glue": 0.41,
+     "mpg_season": 25.889,
      "counts_if_out": true
     },
     {
@@ -846,7 +846,7 @@
      "pos": "F",
      "value": 12.48,
      "mpg_recent": 30.7,
-     "glue": 0.15,
+     "glue": 0.146,
      "mpg_season": 30.8,
      "counts_if_out": false
     },
@@ -856,8 +856,8 @@
      "pos": "F",
      "value": 11.275,
      "mpg_recent": 31.2,
-     "glue": -0.354,
-     "mpg_season": 28.526,
+     "glue": -0.462,
+     "mpg_season": 28.762,
      "counts_if_out": true
     },
     {
@@ -866,8 +866,8 @@
      "pos": "G",
      "value": 10.845,
      "mpg_recent": 22.2,
-     "glue": -0.31,
-     "mpg_season": 20.316,
+     "glue": -0.311,
+     "mpg_season": 20.286,
      "counts_if_out": true
     },
     {
@@ -876,8 +876,8 @@
      "pos": "G",
      "value": 10.7,
      "mpg_recent": 29.4,
-     "glue": -0.374,
-     "mpg_season": 28.5,
+     "glue": -0.413,
+     "mpg_season": 28.55,
      "counts_if_out": true
     },
     {
@@ -886,8 +886,8 @@
      "pos": "G",
      "value": 9.465,
      "mpg_recent": 25.4,
-     "glue": 0.079,
-     "mpg_season": 20.562,
+     "glue": 0.08,
+     "mpg_season": 20.833,
      "counts_if_out": true
     },
     {
@@ -896,8 +896,8 @@
      "pos": "C",
      "value": 7.77,
      "mpg_recent": 21.0,
-     "glue": 0.063,
-     "mpg_season": 21.333,
+     "glue": 0.07,
+     "mpg_season": 20.455,
      "counts_if_out": true
     },
     {
@@ -906,8 +906,8 @@
      "pos": "F",
      "value": 7.245,
      "mpg_recent": 10.6,
-     "glue": 0.084,
-     "mpg_season": 15.7,
+     "glue": 0.097,
+     "mpg_season": 15.091,
      "counts_if_out": true
     },
     {
@@ -916,8 +916,8 @@
      "pos": "F",
      "value": 6.475,
      "mpg_recent": 17.9,
-     "glue": -0.217,
-     "mpg_season": 20.5,
+     "glue": -0.188,
+     "mpg_season": 19.714,
      "counts_if_out": true
     },
     {
@@ -926,8 +926,8 @@
      "pos": "F-G",
      "value": 6.005,
      "mpg_recent": 28.6,
-     "glue": -0.43,
-     "mpg_season": 24.895,
+     "glue": -0.433,
+     "mpg_season": 24.667,
      "counts_if_out": true
     },
     {
@@ -936,8 +936,8 @@
      "pos": "G",
      "value": 5.91,
      "mpg_recent": 17.3,
-     "glue": -0.436,
-     "mpg_season": 15.375,
+     "glue": -0.457,
+     "mpg_season": 17.5,
      "counts_if_out": true
     },
     {
@@ -946,8 +946,8 @@
      "pos": "F-C",
      "value": 4.585,
      "mpg_recent": 12.2,
-     "glue": 0.471,
-     "mpg_season": 12.083,
+     "glue": 0.466,
+     "mpg_season": 11.462,
      "counts_if_out": true
     },
     {
@@ -956,7 +956,7 @@
      "pos": "G",
      "value": 4.1,
      "mpg_recent": 9.857,
-     "glue": -0.038,
+     "glue": -0.042,
      "mpg_season": 11.167,
      "counts_if_out": true
     },
@@ -976,8 +976,8 @@
      "pos": "F",
      "value": 3.78,
      "mpg_recent": 13.2,
-     "glue": -0.104,
-     "mpg_season": 12.824,
+     "glue": -0.135,
+     "mpg_season": 13.632,
      "counts_if_out": true
     },
     {
@@ -995,31 +995,31 @@
   "CLE": {
    "id": 1610612739,
    "name": "Cleveland Cavaliers",
-   "elo": 1513.6,
+   "elo": 1498.6,
    "recent": {
-    "ORTG": 114.7188,
-    "DRTG": 117.7657,
-    "NET": -3.0468,
-    "PACE": 102.416,
-    "MARGIN": -2.8,
-    "EFG": 0.5483,
-    "TOV_PCT": 0.1433,
-    "ORB_PCT": 0.2796,
-    "FT_RATE": 0.272,
-    "OPP_EFG": 0.5697,
-    "OPP_TOV_PCT": 0.1332,
-    "DRB_PCT": 0.7373,
-    "OPP_FT_RATE": 0.301
+    "ORTG": 113.4605,
+    "DRTG": 116.6492,
+    "NET": -3.1887,
+    "PACE": 102.102,
+    "MARGIN": -2.9,
+    "EFG": 0.5418,
+    "TOV_PCT": 0.1488,
+    "ORB_PCT": 0.2826,
+    "FT_RATE": 0.2636,
+    "OPP_EFG": 0.5675,
+    "OPP_TOV_PCT": 0.1366,
+    "DRB_PCT": 0.7321,
+    "OPP_FT_RATE": 0.299
    },
    "players": [
     {
      "id": 1628378,
      "name": "Donovan Mitchell",
      "pos": "G",
-     "value": 17.925,
-     "mpg_recent": 34.7,
-     "glue": -0.064,
-     "mpg_season": 33.474,
+     "value": 18.435,
+     "mpg_recent": 34.8,
+     "glue": -0.039,
+     "mpg_season": 33.864,
      "counts_if_out": true
     },
     {
@@ -1028,7 +1028,7 @@
      "pos": "C",
      "value": 15.685,
      "mpg_recent": 31.6,
-     "glue": 0.133,
+     "glue": 0.127,
      "mpg_season": 32.0,
      "counts_if_out": false
     },
@@ -1036,20 +1036,20 @@
      "id": 201935,
      "name": "James Harden",
      "pos": "G",
-     "value": 14.905,
-     "mpg_recent": 34.2,
-     "glue": -0.448,
-     "mpg_season": 34.444,
+     "value": 14.84,
+     "mpg_recent": 35.2,
+     "glue": -0.385,
+     "mpg_season": 34.3,
      "counts_if_out": true
     },
     {
      "id": 1628386,
      "name": "Jarrett Allen",
      "pos": "C",
-     "value": 13.895,
+     "value": 14.08,
      "mpg_recent": 31.3,
-     "glue": 0.661,
-     "mpg_season": 27.647,
+     "glue": 0.681,
+     "mpg_season": 28.3,
      "counts_if_out": true
     },
     {
@@ -1058,68 +1058,68 @@
      "pos": "G",
      "value": 8.726,
      "mpg_recent": 22.7,
-     "glue": -0.137,
-     "mpg_season": 23.059,
+     "glue": -0.114,
+     "mpg_season": 22.842,
      "counts_if_out": true
     },
     {
      "id": 1631212,
      "name": "Peyton Watson",
      "pos": "G",
-     "value": 7.83,
-     "mpg_recent": 27.1,
-     "glue": -0.249,
-     "mpg_season": 27.75,
+     "value": 8.21,
+     "mpg_recent": 28.1,
+     "glue": -0.226,
+     "mpg_season": 28.0,
      "counts_if_out": true
     },
     {
      "id": 1630241,
      "name": "Sam Merrill",
      "pos": "G",
-     "value": 7.125,
+     "value": 7.135,
      "mpg_recent": 23.5,
-     "glue": -0.108,
-     "mpg_season": 23.538,
+     "glue": -0.042,
+     "mpg_season": 24.062,
      "counts_if_out": true
     },
     {
      "id": 1628418,
      "name": "Thomas Bryant",
      "pos": "C-F",
-     "value": 6.785,
+     "value": 6.905,
      "mpg_recent": 15.7,
-     "glue": 0.212,
-     "mpg_season": 14.286,
+     "glue": 0.242,
+     "mpg_season": 14.588,
      "counts_if_out": true
     },
     {
      "id": 1642878,
      "name": "Tyrese Proctor",
      "pos": "G",
-     "value": 6.76,
-     "mpg_recent": 23.4,
-     "glue": -0.111,
-     "mpg_season": 21.765,
+     "value": 6.67,
+     "mpg_recent": 22.7,
+     "glue": -0.187,
+     "mpg_season": 21.55,
      "counts_if_out": true
     },
     {
      "id": 1626209,
      "name": "Mario Hezonja",
      "pos": "F-G",
-     "value": 6.54,
-     "mpg_recent": 16.1,
-     "glue": -0.22,
-     "mpg_season": 18.3,
+     "value": 6.46,
+     "mpg_recent": 16.5,
+     "glue": -0.218,
+     "mpg_season": 17.818,
      "counts_if_out": true
     },
     {
      "id": 1642281,
      "name": "Jaylon Tyson",
      "pos": "G-F",
-     "value": 5.69,
-     "mpg_recent": 25.1,
-     "glue": -0.279,
-     "mpg_season": 23.364,
+     "value": 5.15,
+     "mpg_recent": 25.4,
+     "glue": -0.29,
+     "mpg_season": 24.286,
      "counts_if_out": true
     },
     {
@@ -1128,7 +1128,7 @@
      "pos": "F",
      "value": 4.085,
      "mpg_recent": 9.4,
-     "glue": 0.346,
+     "glue": 0.342,
      "mpg_season": 12.286,
      "counts_if_out": true
     },
@@ -1136,10 +1136,10 @@
      "id": 1641854,
      "name": "Craig Porter Jr.",
      "pos": "G",
-     "value": 3.83,
-     "mpg_recent": 12.3,
-     "glue": 0.152,
-     "mpg_season": 12.417,
+     "value": 3.985,
+     "mpg_recent": 11.0,
+     "glue": 0.112,
+     "mpg_season": 12.077,
      "counts_if_out": true
     },
     {
@@ -1156,31 +1156,31 @@
      "id": 1643113,
      "name": "Zack Austin",
      "pos": "G",
-     "value": 1.6,
-     "mpg_recent": 3.0,
-     "glue": null,
-     "mpg_season": null,
-     "counts_if_out": true
-    },
-    {
-     "id": 1631215,
-     "name": "Khalifa Diop",
-     "pos": "C",
-     "value": -1.8,
-     "mpg_recent": 3.0,
-     "glue": null,
-     "mpg_season": null,
+     "value": 0.95,
+     "mpg_recent": 3.5,
+     "glue": 0.0,
+     "mpg_season": 3.0,
      "counts_if_out": true
     },
     {
      "id": 1643640,
      "name": "Ernest Udeh Jr.",
      "pos": "C",
-     "value": null,
-     "mpg_recent": null,
-     "glue": null,
-     "mpg_season": null,
-     "counts_if_out": false
+     "value": 0.3,
+     "mpg_recent": 1.0,
+     "glue": 0.0,
+     "mpg_season": 1.0,
+     "counts_if_out": true
+    },
+    {
+     "id": 1631215,
+     "name": "Khalifa Diop",
+     "pos": "C",
+     "value": -0.6,
+     "mpg_recent": 2.0,
+     "glue": 0.0,
+     "mpg_season": 3.0,
+     "counts_if_out": true
     }
    ]
   },
@@ -1210,8 +1210,8 @@
      "pos": "F",
      "value": 21.43,
      "mpg_recent": 35.1,
-     "glue": 0.353,
-     "mpg_season": 33.778,
+     "glue": 0.337,
+     "mpg_season": 34.333,
      "counts_if_out": true
     },
     {
@@ -1220,8 +1220,8 @@
      "pos": "G",
      "value": 15.135,
      "mpg_recent": 32.3,
-     "glue": -0.035,
-     "mpg_season": 30.933,
+     "glue": -0.138,
+     "mpg_season": 31.167,
      "counts_if_out": true
     },
     {
@@ -1230,8 +1230,8 @@
      "pos": "F-C",
      "value": 10.675,
      "mpg_recent": 25.1,
-     "glue": 0.718,
-     "mpg_season": 22.316,
+     "glue": 0.661,
+     "mpg_season": 23.091,
      "counts_if_out": true
     },
     {
@@ -1240,8 +1240,8 @@
      "pos": "F",
      "value": 10.135,
      "mpg_recent": 28.0,
-     "glue": -0.122,
-     "mpg_season": 30.059,
+     "glue": -0.141,
+     "mpg_season": 30.75,
      "counts_if_out": true
     },
     {
@@ -1260,8 +1260,8 @@
      "pos": "F",
      "value": 7.57,
      "mpg_recent": 21.6,
-     "glue": -0.168,
-     "mpg_season": 24.562,
+     "glue": -0.166,
+     "mpg_season": 23.0,
      "counts_if_out": true
     },
     {
@@ -1270,8 +1270,8 @@
      "pos": "F-C",
      "value": 7.19,
      "mpg_recent": 13.5,
-     "glue": -0.337,
-     "mpg_season": 13.333,
+     "glue": -0.237,
+     "mpg_season": 15.818,
      "counts_if_out": true
     },
     {
@@ -1280,8 +1280,8 @@
      "pos": "F",
      "value": 6.985,
      "mpg_recent": 23.8,
-     "glue": -0.002,
-     "mpg_season": 24.105,
+     "glue": -0.013,
+     "mpg_season": 24.045,
      "counts_if_out": true
     },
     {
@@ -1290,7 +1290,7 @@
      "pos": "F",
      "value": 6.045,
      "mpg_recent": 23.9,
-     "glue": -0.186,
+     "glue": -0.159,
      "mpg_season": 22.714,
      "counts_if_out": true
     },
@@ -1300,8 +1300,8 @@
      "pos": "G",
      "value": 5.61,
      "mpg_recent": 17.6,
-     "glue": -0.173,
-     "mpg_season": 19.235,
+     "glue": -0.156,
+     "mpg_season": 18.05,
      "counts_if_out": true
     },
     {
@@ -1310,8 +1310,8 @@
      "pos": "F",
      "value": 5.01,
      "mpg_recent": 19.0,
-     "glue": 0.402,
-     "mpg_season": 17.833,
+     "glue": 0.452,
+     "mpg_season": 17.762,
      "counts_if_out": true
     },
     {
@@ -1320,8 +1320,8 @@
      "pos": "G",
      "value": 4.63,
      "mpg_recent": 13.9,
-     "glue": -0.607,
-     "mpg_season": 17.188,
+     "glue": -0.613,
+     "mpg_season": 17.421,
      "counts_if_out": true
     },
     {
@@ -1331,7 +1331,7 @@
      "value": 4.18,
      "mpg_recent": 4.1,
      "glue": 1.467,
-     "mpg_season": 3.667,
+     "mpg_season": 3.818,
      "counts_if_out": true
     },
     {
@@ -1351,7 +1351,7 @@
      "value": 2.92,
      "mpg_recent": 4.6,
      "glue": -0.583,
-     "mpg_season": 4.0,
+     "mpg_season": 4.2,
      "counts_if_out": true
     },
     {
@@ -1360,7 +1360,7 @@
      "pos": "G",
      "value": 2.52,
      "mpg_recent": 10.2,
-     "glue": -0.486,
+     "glue": -0.485,
      "mpg_season": 17.556,
      "counts_if_out": true
     },
@@ -1389,81 +1389,91 @@
   "DEN": {
    "id": 1610612743,
    "name": "Denver Nuggets",
-   "elo": 1551.7,
+   "elo": 1554.3,
    "recent": {
-    "ORTG": 110.4221,
-    "DRTG": 113.805,
-    "NET": -3.3828,
-    "PACE": 106.1011,
-    "MARGIN": -3.3,
-    "EFG": 0.5297,
-    "TOV_PCT": 0.1415,
-    "ORB_PCT": 0.2354,
-    "FT_RATE": 0.2915,
-    "OPP_EFG": 0.558,
-    "OPP_TOV_PCT": 0.1411,
-    "DRB_PCT": 0.7275,
-    "OPP_FT_RATE": 0.2566
+    "ORTG": 110.9374,
+    "DRTG": 113.7627,
+    "NET": -2.8253,
+    "PACE": 101.1825,
+    "MARGIN": -2.8,
+    "EFG": 0.5324,
+    "TOV_PCT": 0.1371,
+    "ORB_PCT": 0.2357,
+    "FT_RATE": 0.2595,
+    "OPP_EFG": 0.5597,
+    "OPP_TOV_PCT": 0.1437,
+    "DRB_PCT": 0.7277,
+    "OPP_FT_RATE": 0.2386
    },
    "players": [
     {
      "id": 203999,
      "name": "Nikola Joki\u0107",
      "pos": "C",
-     "value": 23.345,
-     "mpg_recent": 37.7,
+     "value": 24.49,
+     "mpg_recent": 37.5,
      "glue": 0.964,
-     "mpg_season": 36.889,
+     "mpg_season": 36.905,
      "counts_if_out": true
     },
     {
      "id": 1627750,
      "name": "Jamal Murray",
      "pos": "G",
-     "value": 21.51,
-     "mpg_recent": 36.5,
-     "glue": 0.145,
-     "mpg_season": 36.722,
+     "value": 21.115,
+     "mpg_recent": 36.4,
+     "glue": 0.168,
+     "mpg_season": 36.35,
      "counts_if_out": true
     },
     {
      "id": 1631128,
      "name": "Christian Braun",
      "pos": "G",
-     "value": 11.945,
-     "mpg_recent": 32.8,
-     "glue": 0.248,
-     "mpg_season": 33.444,
+     "value": 11.65,
+     "mpg_recent": 32.5,
+     "glue": 0.196,
+     "mpg_season": 33.45,
      "counts_if_out": true
     },
     {
      "id": 1629661,
      "name": "Cameron Johnson",
      "pos": "F",
-     "value": 10.4,
-     "mpg_recent": 30.5,
-     "glue": -0.06,
-     "mpg_season": 29.0,
+     "value": 9.75,
+     "mpg_recent": 29.2,
+     "glue": 0.011,
+     "mpg_season": 28.889,
      "counts_if_out": true
     },
     {
      "id": 203932,
      "name": "Aaron Gordon",
      "pos": "F",
-     "value": 8.39,
-     "mpg_recent": 28.3,
-     "glue": -0.301,
-     "mpg_season": 29.222,
+     "value": 8.575,
+     "mpg_recent": 28.7,
+     "glue": -0.286,
+     "mpg_season": 28.9,
      "counts_if_out": true
     },
     {
      "id": 201942,
      "name": "DeMar DeRozan",
      "pos": "G-F",
-     "value": 6.43,
-     "mpg_recent": 19.3,
-     "glue": -0.761,
-     "mpg_season": 21.938,
+     "value": 6.58,
+     "mpg_recent": 20.3,
+     "glue": -0.792,
+     "mpg_season": 21.722,
+     "counts_if_out": true
+    },
+    {
+     "id": 1642948,
+     "name": "Ryan Nembhard",
+     "pos": "G",
+     "value": 6.385,
+     "mpg_recent": 16.7,
+     "glue": -0.383,
+     "mpg_season": 15.333,
      "counts_if_out": true
     },
     {
@@ -1473,47 +1483,37 @@
      "value": 5.955,
      "mpg_recent": 13.8,
      "glue": -0.01,
-     "mpg_season": 11.0,
-     "counts_if_out": true
-    },
-    {
-     "id": 1642948,
-     "name": "Ryan Nembhard",
-     "pos": "G",
-     "value": 5.84,
-     "mpg_recent": 18.2,
-     "glue": -0.234,
-     "mpg_season": 8.333,
+     "mpg_season": 10.5,
      "counts_if_out": true
     },
     {
      "id": 1631124,
      "name": "Julian Strawther",
      "pos": "G",
-     "value": 5.47,
-     "mpg_recent": 19.8,
-     "glue": -0.525,
-     "mpg_season": 15.5,
+     "value": 5.75,
+     "mpg_recent": 20.3,
+     "glue": -0.454,
+     "mpg_season": 18.0,
      "counts_if_out": true
     },
     {
      "id": 1642350,
      "name": "Trevon Brazile",
      "pos": "F",
-     "value": 5.3,
-     "mpg_recent": 14.4,
-     "glue": -0.202,
-     "mpg_season": 16.294,
+     "value": 5.445,
+     "mpg_recent": 14.5,
+     "glue": -0.201,
+     "mpg_season": 16.9,
      "counts_if_out": true
     },
     {
      "id": 1628963,
      "name": "Marvin Bagley III",
      "pos": "F",
-     "value": 4.905,
+     "value": 5.275,
      "mpg_recent": 12.1,
-     "glue": 0.439,
-     "mpg_season": 11.667,
+     "glue": 0.332,
+     "mpg_season": 12.286,
      "counts_if_out": true
     },
     {
@@ -1522,8 +1522,8 @@
      "pos": "F",
      "value": 2.8,
      "mpg_recent": 13.444,
-     "glue": -0.047,
-     "mpg_season": 19.2,
+     "glue": -0.08,
+     "mpg_season": 18.667,
      "counts_if_out": true
     },
     {
@@ -1532,7 +1532,7 @@
      "pos": "F",
      "value": 2.775,
      "mpg_recent": 17.4,
-     "glue": -0.104,
+     "glue": -0.109,
      "mpg_season": 17.727,
      "counts_if_out": true
     },
@@ -1542,8 +1542,8 @@
      "pos": "G",
      "value": 2.43,
      "mpg_recent": 10.3,
-     "glue": -0.74,
-     "mpg_season": 11.091,
+     "glue": -0.776,
+     "mpg_season": 11.083,
      "counts_if_out": true
     },
     {
@@ -1553,7 +1553,7 @@
      "value": 1.635,
      "mpg_recent": 2.8,
      "glue": 0.568,
-     "mpg_season": 3.5,
+     "mpg_season": 3.333,
      "counts_if_out": true
     },
     {
@@ -1573,7 +1573,7 @@
      "value": 0.414,
      "mpg_recent": 7.714,
      "glue": 0.0,
-     "mpg_season": 9.667,
+     "mpg_season": 9.6,
      "counts_if_out": true
     }
    ]
@@ -1614,7 +1614,7 @@
      "pos": "G",
      "value": 17.895,
      "mpg_recent": 35.1,
-     "glue": 0.025,
+     "glue": 0.017,
      "mpg_season": 34.8,
      "counts_if_out": true
     },
@@ -1624,8 +1624,8 @@
      "pos": "G-F",
      "value": 13.14,
      "mpg_recent": 32.4,
-     "glue": 0.923,
-     "mpg_season": 29.556,
+     "glue": 0.868,
+     "mpg_season": 29.952,
      "counts_if_out": true
     },
     {
@@ -1634,8 +1634,8 @@
      "pos": "F",
      "value": 11.3,
      "mpg_recent": 29.2,
-     "glue": 0.005,
-     "mpg_season": 30.5,
+     "glue": -0.011,
+     "mpg_season": 29.667,
      "counts_if_out": true
     },
     {
@@ -1644,8 +1644,8 @@
      "pos": "F",
      "value": 11.285,
      "mpg_recent": 23.2,
-     "glue": 1.328,
-     "mpg_season": 25.895,
+     "glue": 1.359,
+     "mpg_season": 25.19,
      "counts_if_out": true
     },
     {
@@ -1654,8 +1654,8 @@
      "pos": "G",
      "value": 11.13,
      "mpg_recent": 35.3,
-     "glue": -0.084,
-     "mpg_season": 30.842,
+     "glue": -0.137,
+     "mpg_season": 31.409,
      "counts_if_out": true
     },
     {
@@ -1664,8 +1664,8 @@
      "pos": "G",
      "value": 10.605,
      "mpg_recent": 25.3,
-     "glue": -0.116,
-     "mpg_season": 21.444,
+     "glue": -0.096,
+     "mpg_season": 24.333,
      "counts_if_out": true
     },
     {
@@ -1674,8 +1674,8 @@
      "pos": "F-C",
      "value": 8.14,
      "mpg_recent": 25.1,
-     "glue": -0.085,
-     "mpg_season": 25.579,
+     "glue": -0.137,
+     "mpg_season": 25.727,
      "counts_if_out": true
     },
     {
@@ -1684,8 +1684,8 @@
      "pos": "G-F",
      "value": 7.615,
      "mpg_recent": 31.6,
-     "glue": -0.264,
-     "mpg_season": 27.053,
+     "glue": -0.259,
+     "mpg_season": 27.19,
      "counts_if_out": true
     },
     {
@@ -1704,8 +1704,8 @@
      "pos": "G",
      "value": 5.905,
      "mpg_recent": 11.9,
-     "glue": 0.191,
-     "mpg_season": 12.0,
+     "glue": 0.297,
+     "mpg_season": 12.778,
      "counts_if_out": true
     },
     {
@@ -1714,8 +1714,8 @@
      "pos": "G",
      "value": 5.145,
      "mpg_recent": 20.2,
-     "glue": 0.347,
-     "mpg_season": 19.684,
+     "glue": 0.344,
+     "mpg_season": 19.095,
      "counts_if_out": true
     },
     {
@@ -1724,8 +1724,8 @@
      "pos": "F",
      "value": 4.73,
      "mpg_recent": 16.7,
-     "glue": 0.036,
-     "mpg_season": 16.062,
+     "glue": 0.013,
+     "mpg_season": 16.105,
      "counts_if_out": true
     },
     {
@@ -1735,7 +1735,7 @@
      "value": 2.205,
      "mpg_recent": 5.6,
      "glue": 0.04,
-     "mpg_season": 4.5,
+     "mpg_season": 5.9,
      "counts_if_out": true
     },
     {
@@ -1744,8 +1744,8 @@
      "pos": "G",
      "value": 1.545,
      "mpg_recent": 10.1,
-     "glue": -0.492,
-     "mpg_season": 10.5,
+     "glue": -0.531,
+     "mpg_season": 11.857,
      "counts_if_out": true
     },
     {
@@ -1806,7 +1806,7 @@
      "pos": "G",
      "value": 19.52,
      "mpg_recent": 26.5,
-     "glue": -0.097,
+     "glue": -0.105,
      "mpg_season": 26.3,
      "counts_if_out": true
     },
@@ -1826,8 +1826,8 @@
      "pos": "F",
      "value": 14.835,
      "mpg_recent": 32.3,
-     "glue": -0.367,
-     "mpg_season": 32.0,
+     "glue": -0.393,
+     "mpg_season": 32.095,
      "counts_if_out": true
     },
     {
@@ -1836,8 +1836,8 @@
      "pos": "G",
      "value": 12.43,
      "mpg_recent": 32.5,
-     "glue": -0.14,
-     "mpg_season": 32.5,
+     "glue": -0.169,
+     "mpg_season": 32.737,
      "counts_if_out": true
     },
     {
@@ -1866,8 +1866,8 @@
      "pos": "F-C",
      "value": 8.88,
      "mpg_recent": 21.2,
-     "glue": 0.026,
-     "mpg_season": 16.778,
+     "glue": 0.075,
+     "mpg_season": 17.053,
      "counts_if_out": true
     },
     {
@@ -1876,8 +1876,8 @@
      "pos": "G",
      "value": 8.875,
      "mpg_recent": 15.4,
-     "glue": 0.152,
-     "mpg_season": 16.909,
+     "glue": 0.195,
+     "mpg_season": 17.0,
      "counts_if_out": true
     },
     {
@@ -1886,8 +1886,8 @@
      "pos": "G",
      "value": 8.32,
      "mpg_recent": 24.3,
-     "glue": 0.203,
-     "mpg_season": 23.15,
+     "glue": 0.217,
+     "mpg_season": 23.238,
      "counts_if_out": true
     },
     {
@@ -1896,8 +1896,8 @@
      "pos": "F",
      "value": 6.395,
      "mpg_recent": 18.9,
-     "glue": 0.268,
-     "mpg_season": 18.647,
+     "glue": 0.32,
+     "mpg_season": 19.056,
      "counts_if_out": true
     },
     {
@@ -1906,8 +1906,8 @@
      "pos": "F-C",
      "value": 5.85,
      "mpg_recent": 24.2,
-     "glue": 0.166,
-     "mpg_season": 25.765,
+     "glue": 0.159,
+     "mpg_season": 25.611,
      "counts_if_out": true
     },
     {
@@ -1916,8 +1916,8 @@
      "pos": "G",
      "value": 4.92,
      "mpg_recent": 20.3,
-     "glue": -0.158,
-     "mpg_season": 20.0,
+     "glue": -0.115,
+     "mpg_season": 19.579,
      "counts_if_out": true
     },
     {
@@ -1926,8 +1926,8 @@
      "pos": "C",
      "value": 4.195,
      "mpg_recent": 16.0,
-     "glue": 0.175,
-     "mpg_season": 16.882,
+     "glue": 0.212,
+     "mpg_season": 16.833,
      "counts_if_out": true
     },
     {
@@ -1936,7 +1936,7 @@
      "pos": "G",
      "value": 4.17,
      "mpg_recent": 13.2,
-     "glue": -0.847,
+     "glue": -0.855,
      "mpg_season": 17.625,
      "counts_if_out": true
     },
@@ -1946,8 +1946,8 @@
      "pos": "F",
      "value": 4.13,
      "mpg_recent": 15.2,
-     "glue": 0.061,
-     "mpg_season": 18.421,
+     "glue": 0.06,
+     "mpg_season": 18.2,
      "counts_if_out": true
     },
     {
@@ -1956,7 +1956,7 @@
      "pos": "F-C",
      "value": 4.023,
      "mpg_recent": 7.3,
-     "glue": 0.267,
+     "glue": 0.26,
      "mpg_season": 10.818,
      "counts_if_out": true
     },
@@ -1966,8 +1966,8 @@
      "pos": "G",
      "value": 3.65,
      "mpg_recent": 14.7,
-     "glue": 0.351,
-     "mpg_season": 14.0,
+     "glue": 0.348,
+     "mpg_season": 14.053,
      "counts_if_out": true
     },
     {
@@ -1985,91 +1985,91 @@
   "HOU": {
    "id": 1610612745,
    "name": "Houston Rockets",
-   "elo": 1656.2,
+   "elo": 1660.6,
    "recent": {
-    "ORTG": 123.0589,
-    "DRTG": 113.3412,
-    "NET": 9.7177,
-    "PACE": 98.878,
-    "MARGIN": 9.5,
-    "EFG": 0.5977,
-    "TOV_PCT": 0.1423,
-    "ORB_PCT": 0.3294,
-    "FT_RATE": 0.3222,
-    "OPP_EFG": 0.5365,
-    "OPP_TOV_PCT": 0.1236,
-    "DRB_PCT": 0.7466,
-    "OPP_FT_RATE": 0.2278
+    "ORTG": 122.5249,
+    "DRTG": 112.4114,
+    "NET": 10.1135,
+    "PACE": 98.98,
+    "MARGIN": 9.9,
+    "EFG": 0.6008,
+    "TOV_PCT": 0.1473,
+    "ORB_PCT": 0.321,
+    "FT_RATE": 0.3162,
+    "OPP_EFG": 0.5349,
+    "OPP_TOV_PCT": 0.1245,
+    "DRB_PCT": 0.7526,
+    "OPP_FT_RATE": 0.2269
    },
    "players": [
     {
      "id": 1630578,
      "name": "Alperen Sengun",
      "pos": "C",
-     "value": 20.87,
+     "value": 21.475,
      "mpg_recent": 31.4,
-     "glue": 0.615,
-     "mpg_season": 32.722,
+     "glue": 0.626,
+     "mpg_season": 33.381,
      "counts_if_out": true
     },
     {
      "id": 201142,
      "name": "Kevin Durant",
      "pos": "F",
-     "value": 15.98,
-     "mpg_recent": 32.1,
-     "glue": -0.365,
-     "mpg_season": 33.0,
+     "value": 15.825,
+     "mpg_recent": 31.8,
+     "glue": -0.392,
+     "mpg_season": 33.087,
      "counts_if_out": true
     },
     {
      "id": 1641708,
      "name": "Amen Thompson",
      "pos": "G-F",
-     "value": 15.04,
-     "mpg_recent": 32.1,
-     "glue": -0.387,
-     "mpg_season": 32.368,
+     "value": 14.71,
+     "mpg_recent": 32.3,
+     "glue": -0.352,
+     "mpg_season": 32.773,
      "counts_if_out": true
     },
     {
      "id": 1631095,
      "name": "Jabari Smith Jr.",
      "pos": "F",
-     "value": 12.55,
-     "mpg_recent": 28.8,
-     "glue": -0.389,
-     "mpg_season": 32.65,
+     "value": 12.655,
+     "mpg_recent": 30.0,
+     "glue": -0.482,
+     "mpg_season": 32.565,
      "counts_if_out": true
     },
     {
      "id": 1627832,
      "name": "Fred VanVleet",
      "pos": "G",
-     "value": 11.005,
-     "mpg_recent": 30.0,
-     "glue": 0.035,
-     "mpg_season": 29.765,
+     "value": 11.55,
+     "mpg_recent": 29.4,
+     "glue": 0.075,
+     "mpg_season": 29.579,
      "counts_if_out": true
     },
     {
      "id": 1631106,
      "name": "Tari Eason",
      "pos": "F",
-     "value": 8.775,
-     "mpg_recent": 23.8,
-     "glue": -0.003,
-     "mpg_season": 24.15,
+     "value": 8.385,
+     "mpg_recent": 22.4,
+     "glue": 0.002,
+     "mpg_season": 23.565,
      "counts_if_out": true
     },
     {
      "id": 1642263,
      "name": "Reed Sheppard",
      "pos": "G",
-     "value": 7.32,
-     "mpg_recent": 19.1,
-     "glue": 0.568,
-     "mpg_season": 19.647,
+     "value": 7.57,
+     "mpg_recent": 19.6,
+     "glue": 0.622,
+     "mpg_season": 19.75,
      "counts_if_out": true
     },
     {
@@ -2086,10 +2086,10 @@
      "id": 203500,
      "name": "Steven Adams",
      "pos": "C",
-     "value": 6.205,
-     "mpg_recent": 16.6,
-     "glue": 1.157,
-     "mpg_season": 13.5,
+     "value": 6.07,
+     "mpg_recent": 15.7,
+     "glue": 1.086,
+     "mpg_season": 13.125,
      "counts_if_out": true
     },
     {
@@ -2098,18 +2098,18 @@
      "pos": "C",
      "value": 5.13,
      "mpg_recent": 13.6,
-     "glue": 1.437,
-     "mpg_season": 13.429,
+     "glue": 1.354,
+     "mpg_season": 13.25,
      "counts_if_out": true
     },
     {
      "id": 203935,
      "name": "Marcus Smart",
      "pos": "G",
-     "value": 4.86,
-     "mpg_recent": 21.2,
-     "glue": 0.461,
-     "mpg_season": 21.214,
+     "value": 4.27,
+     "mpg_recent": 21.7,
+     "glue": 0.335,
+     "mpg_season": 22.118,
      "counts_if_out": true
     },
     {
@@ -2118,18 +2118,18 @@
      "pos": "G",
      "value": 3.47,
      "mpg_recent": 13.0,
-     "glue": -0.424,
-     "mpg_season": 13.5,
+     "glue": -0.456,
+     "mpg_season": 13.412,
      "counts_if_out": true
     },
     {
      "id": 1642384,
      "name": "Isaiah Crawford",
      "pos": "F",
-     "value": 2.12,
-     "mpg_recent": 6.5,
+     "value": 2.085,
+     "mpg_recent": 6.2,
      "glue": 0.092,
-     "mpg_season": 7.75,
+     "mpg_season": 7.111,
      "counts_if_out": true
     },
     {
@@ -2146,18 +2146,18 @@
      "id": 1630256,
      "name": "Jae'Sean Tate",
      "pos": "F",
-     "value": 1.705,
-     "mpg_recent": 4.0,
+     "value": 1.67,
+     "mpg_recent": 4.1,
      "glue": 0.119,
-     "mpg_season": 6.0,
+     "mpg_season": 6.4,
      "counts_if_out": true
     },
     {
      "id": 1643570,
      "name": "Bruce Thornton",
      "pos": "G",
-     "value": 1.192,
-     "mpg_recent": 4.1,
+     "value": 1.1,
+     "mpg_recent": 4.2,
      "glue": 0.0,
      "mpg_season": 5.333,
      "counts_if_out": true
@@ -2200,8 +2200,8 @@
      "pos": "G",
      "value": 21.115,
      "mpg_recent": 31.2,
-     "glue": 0.0,
-     "mpg_season": 33.0,
+     "glue": -0.065,
+     "mpg_season": 29.6,
      "counts_if_out": true
     },
     {
@@ -2210,8 +2210,8 @@
      "pos": "F",
      "value": 16.69,
      "mpg_recent": 31.8,
-     "glue": -0.1,
-     "mpg_season": 31.842,
+     "glue": -0.124,
+     "mpg_season": 31.952,
      "counts_if_out": true
     },
     {
@@ -2220,8 +2220,8 @@
      "pos": "G-F",
      "value": 11.405,
      "mpg_recent": 32.4,
-     "glue": -0.572,
-     "mpg_season": 32.938,
+     "glue": -0.556,
+     "mpg_season": 32.722,
      "counts_if_out": true
     },
     {
@@ -2230,8 +2230,8 @@
      "pos": "C",
      "value": 10.335,
      "mpg_recent": 26.3,
-     "glue": 0.03,
-     "mpg_season": 25.0,
+     "glue": -0.006,
+     "mpg_season": 24.882,
      "counts_if_out": true
     },
     {
@@ -2240,8 +2240,8 @@
      "pos": "F-G",
      "value": 9.89,
      "mpg_recent": 26.9,
-     "glue": -0.08,
-     "mpg_season": 24.889,
+     "glue": -0.039,
+     "mpg_season": 25.15,
      "counts_if_out": true
     },
     {
@@ -2250,8 +2250,8 @@
      "pos": "G",
      "value": 9.71,
      "mpg_recent": 14.4,
-     "glue": 0.546,
-     "mpg_season": 13.625,
+     "glue": 0.567,
+     "mpg_season": 14.111,
      "counts_if_out": true
     },
     {
@@ -2260,8 +2260,8 @@
      "pos": "F",
      "value": 8.5,
      "mpg_recent": 19.0,
-     "glue": -0.272,
-     "mpg_season": 20.438,
+     "glue": -0.325,
+     "mpg_season": 20.056,
      "counts_if_out": true
     },
     {
@@ -2270,8 +2270,8 @@
      "pos": "G",
      "value": 7.89,
      "mpg_recent": 20.2,
-     "glue": 0.167,
-     "mpg_season": 21.579,
+     "glue": 0.177,
+     "mpg_season": 21.048,
      "counts_if_out": true
     },
     {
@@ -2280,8 +2280,8 @@
      "pos": "G-F",
      "value": 7.355,
      "mpg_recent": 30.6,
-     "glue": -0.291,
-     "mpg_season": 27.588,
+     "glue": -0.283,
+     "mpg_season": 28.158,
      "counts_if_out": true
     },
     {
@@ -2290,7 +2290,7 @@
      "pos": "F",
      "value": 6.57,
      "mpg_recent": 12.7,
-     "glue": -0.556,
+     "glue": -0.561,
      "mpg_season": 16.6,
      "counts_if_out": true
     },
@@ -2300,8 +2300,8 @@
      "pos": "C",
      "value": 6.485,
      "mpg_recent": 12.0,
-     "glue": 0.203,
-     "mpg_season": 16.0,
+     "glue": 0.199,
+     "mpg_season": 16.25,
      "counts_if_out": true
     },
     {
@@ -2320,8 +2320,8 @@
      "pos": "F",
      "value": 5.545,
      "mpg_recent": 14.2,
-     "glue": 0.416,
-     "mpg_season": 14.722,
+     "glue": 0.369,
+     "mpg_season": 14.579,
      "counts_if_out": true
     },
     {
@@ -2340,8 +2340,8 @@
      "pos": "G",
      "value": 4.729,
      "mpg_recent": 20.6,
-     "glue": 0.188,
-     "mpg_season": 17.909,
+     "glue": 0.129,
+     "mpg_season": 18.583,
      "counts_if_out": true
     },
     {
@@ -2350,7 +2350,7 @@
      "pos": "F",
      "value": 4.715,
      "mpg_recent": 11.9,
-     "glue": -0.344,
+     "glue": -0.353,
      "mpg_season": 18.389,
      "counts_if_out": true
     },
@@ -2360,8 +2360,8 @@
      "pos": "F-C",
      "value": 4.255,
      "mpg_recent": 9.7,
-     "glue": 0.262,
-     "mpg_season": 13.938,
+     "glue": 0.342,
+     "mpg_season": 13.667,
      "counts_if_out": true
     }
    ]
@@ -2369,61 +2369,61 @@
   "LAC": {
    "id": 1610612746,
    "name": "Los Angeles Clippers",
-   "elo": 1432.6,
+   "elo": 1431.3,
    "recent": {
-    "ORTG": 107.7208,
-    "DRTG": 114.1497,
-    "NET": -6.4289,
-    "PACE": 98.934,
-    "MARGIN": -6.4,
-    "EFG": 0.532,
-    "TOV_PCT": 0.1491,
-    "ORB_PCT": 0.23,
-    "FT_RATE": 0.2481,
-    "OPP_EFG": 0.5466,
-    "OPP_TOV_PCT": 0.1461,
-    "DRB_PCT": 0.7134,
-    "OPP_FT_RATE": 0.2417
+    "ORTG": 106.572,
+    "DRTG": 113.9196,
+    "NET": -7.3475,
+    "PACE": 99.148,
+    "MARGIN": -7.3,
+    "EFG": 0.5214,
+    "TOV_PCT": 0.1557,
+    "ORB_PCT": 0.2371,
+    "FT_RATE": 0.2559,
+    "OPP_EFG": 0.5517,
+    "OPP_TOV_PCT": 0.1498,
+    "DRB_PCT": 0.7117,
+    "OPP_FT_RATE": 0.2525
    },
    "players": [
     {
      "id": 1627742,
      "name": "Brandon Ingram",
      "pos": "F",
-     "value": 14.39,
-     "mpg_recent": 31.6,
-     "glue": -0.757,
-     "mpg_season": 28.75,
+     "value": 14.775,
+     "mpg_recent": 31.9,
+     "glue": -0.619,
+     "mpg_season": 31.0,
      "counts_if_out": true
     },
     {
      "id": 1629636,
      "name": "Darius Garland",
      "pos": "G",
-     "value": 13.34,
-     "mpg_recent": 31.4,
-     "glue": -0.783,
-     "mpg_season": 32.947,
-     "counts_if_out": true
-    },
-    {
-     "id": 201572,
-     "name": "Brook Lopez",
-     "pos": "C",
-     "value": 11.425,
-     "mpg_recent": 24.3,
-     "glue": 0.397,
-     "mpg_season": 24.474,
+     "value": 13.125,
+     "mpg_recent": 31.1,
+     "glue": -0.776,
+     "mpg_season": 32.318,
      "counts_if_out": true
     },
     {
      "id": 1629060,
      "name": "Rui Hachimura",
      "pos": "F",
-     "value": 10.975,
-     "mpg_recent": 31.1,
-     "glue": -0.593,
-     "mpg_season": 30.294,
+     "value": 10.81,
+     "mpg_recent": 30.3,
+     "glue": -0.615,
+     "mpg_season": 30.053,
+     "counts_if_out": true
+    },
+    {
+     "id": 201572,
+     "name": "Brook Lopez",
+     "pos": "C",
+     "value": 10.46,
+     "mpg_recent": 24.0,
+     "glue": 0.355,
+     "mpg_season": 24.273,
      "counts_if_out": true
     },
     {
@@ -2440,10 +2440,10 @@
      "id": 1627884,
      "name": "Derrick Jones Jr.",
      "pos": "F",
-     "value": 9.655,
-     "mpg_recent": 26.9,
-     "glue": -0.133,
-     "mpg_season": 27.722,
+     "value": 9.62,
+     "mpg_recent": 27.3,
+     "glue": -0.141,
+     "mpg_season": 28.095,
      "counts_if_out": true
     },
     {
@@ -2460,50 +2460,50 @@
      "id": 1627739,
      "name": "Kris Dunn",
      "pos": "G",
-     "value": 8.02,
-     "mpg_recent": 22.3,
-     "glue": 0.366,
-     "mpg_season": 25.053,
+     "value": 7.86,
+     "mpg_recent": 22.6,
+     "glue": 0.271,
+     "mpg_season": 24.909,
      "counts_if_out": true
     },
     {
      "id": 1630543,
      "name": "Isaiah Jackson",
      "pos": "F",
-     "value": 7.55,
-     "mpg_recent": 13.0,
-     "glue": 0.891,
-     "mpg_season": 16.667,
+     "value": 7.605,
+     "mpg_recent": 13.7,
+     "glue": 0.927,
+     "mpg_season": 16.857,
      "counts_if_out": true
     },
     {
      "id": 1643413,
      "name": "Keaton Wagler",
      "pos": "G",
-     "value": 7.33,
-     "mpg_recent": 19.7,
-     "glue": -0.156,
-     "mpg_season": 21.211,
+     "value": 7.225,
+     "mpg_recent": 18.6,
+     "glue": -0.183,
+     "mpg_season": 21.091,
      "counts_if_out": true
     },
     {
      "id": 1629622,
      "name": "Max Strus",
      "pos": "G-F",
-     "value": 6.01,
-     "mpg_recent": 26.0,
-     "glue": -0.443,
-     "mpg_season": 24.0,
+     "value": 5.615,
+     "mpg_recent": 25.9,
+     "glue": -0.51,
+     "mpg_season": 24.562,
      "counts_if_out": true
     },
     {
      "id": 1642920,
      "name": "Kobe Sanders",
      "pos": "G",
-     "value": 4.91,
-     "mpg_recent": 14.2,
-     "glue": -0.208,
-     "mpg_season": 20.353,
+     "value": 4.85,
+     "mpg_recent": 13.4,
+     "glue": -0.231,
+     "mpg_season": 20.158,
      "counts_if_out": true
     },
     {
@@ -2512,7 +2512,7 @@
      "pos": "C",
      "value": 4.57,
      "mpg_recent": 15.4,
-     "glue": 0.572,
+     "glue": 0.569,
      "mpg_season": 12.4,
      "counts_if_out": true
     },
@@ -2522,8 +2522,8 @@
      "pos": "G-F",
      "value": 4.43,
      "mpg_recent": 14.3,
-     "glue": 0.37,
-     "mpg_season": 15.643,
+     "glue": 0.361,
+     "mpg_season": 15.333,
      "counts_if_out": true
     },
     {
@@ -2532,8 +2532,8 @@
      "pos": "F",
      "value": 3.247,
      "mpg_recent": 8.5,
-     "glue": 0.0,
-     "mpg_season": 9.273,
+     "glue": 0.323,
+     "mpg_season": 10.231,
      "counts_if_out": true
     },
     {
@@ -2571,111 +2571,111 @@
   "LAL": {
    "id": 1610612747,
    "name": "Los Angeles Lakers",
-   "elo": 1619.1,
+   "elo": 1625.3,
    "recent": {
-    "ORTG": 110.8607,
-    "DRTG": 107.4635,
-    "NET": 3.3973,
-    "PACE": 99.6968,
-    "MARGIN": 3.4,
-    "EFG": 0.523,
-    "TOV_PCT": 0.1551,
-    "ORB_PCT": 0.311,
-    "FT_RATE": 0.2964,
-    "OPP_EFG": 0.5261,
-    "OPP_TOV_PCT": 0.1725,
-    "DRB_PCT": 0.6973,
-    "OPP_FT_RATE": 0.2763
+    "ORTG": 110.3877,
+    "DRTG": 107.674,
+    "NET": 2.7137,
+    "PACE": 99.5948,
+    "MARGIN": 2.7,
+    "EFG": 0.5277,
+    "TOV_PCT": 0.1524,
+    "ORB_PCT": 0.2921,
+    "FT_RATE": 0.2984,
+    "OPP_EFG": 0.527,
+    "OPP_TOV_PCT": 0.1706,
+    "DRB_PCT": 0.6986,
+    "OPP_FT_RATE": 0.2547
    },
    "players": [
     {
      "id": 1629029,
      "name": "Luka Don\u010di\u0107",
      "pos": "F-G",
-     "value": 26.37,
-     "mpg_recent": 36.6,
-     "glue": 0.523,
-     "mpg_season": 36.333,
+     "value": 26.315,
+     "mpg_recent": 37.1,
+     "glue": 0.603,
+     "mpg_season": 36.476,
      "counts_if_out": true
     },
     {
      "id": 1630559,
      "name": "Austin Reaves",
      "pos": "G",
-     "value": 16.28,
+     "value": 16.295,
      "mpg_recent": 36.1,
-     "glue": 0.099,
-     "mpg_season": 35.429,
+     "glue": 0.031,
+     "mpg_season": 36.059,
      "counts_if_out": true
     },
     {
      "id": 1631117,
      "name": "Walker Kessler",
      "pos": "C",
-     "value": 14.345,
-     "mpg_recent": 32.2,
-     "glue": 1.117,
-     "mpg_season": 31.526,
+     "value": 13.61,
+     "mpg_recent": 32.5,
+     "glue": 1.076,
+     "mpg_season": 31.636,
      "counts_if_out": true
     },
     {
      "id": 1629656,
      "name": "Quentin Grimes",
      "pos": "G",
-     "value": 9.085,
-     "mpg_recent": 31.5,
-     "glue": -0.369,
-     "mpg_season": 28.667,
-     "counts_if_out": true
-    },
-    {
-     "id": 1630572,
-     "name": "Sandro Mamukelashvili",
-     "pos": "F-C",
-     "value": 7.44,
-     "mpg_recent": 19.8,
-     "glue": 0.181,
-     "mpg_season": 21.75,
+     "value": 9.105,
+     "mpg_recent": 30.4,
+     "glue": -0.363,
+     "mpg_season": 28.143,
      "counts_if_out": true
     },
     {
      "id": 1630533,
      "name": "Ziaire Williams",
      "pos": "F",
-     "value": 7.425,
-     "mpg_recent": 20.6,
-     "glue": -0.031,
-     "mpg_season": 22.706,
+     "value": 7.95,
+     "mpg_recent": 21.2,
+     "glue": 0.064,
+     "mpg_season": 22.7,
+     "counts_if_out": true
+    },
+    {
+     "id": 1630572,
+     "name": "Sandro Mamukelashvili",
+     "pos": "F-C",
+     "value": 7.29,
+     "mpg_recent": 18.6,
+     "glue": 0.136,
+     "mpg_season": 21.522,
      "counts_if_out": true
     },
     {
      "id": 1629680,
      "name": "Matisse Thybulle",
      "pos": "G-F",
-     "value": 6.94,
-     "mpg_recent": 23.2,
-     "glue": 0.846,
-     "mpg_season": 24.7,
+     "value": 6.525,
+     "mpg_recent": 23.4,
+     "glue": 0.796,
+     "mpg_season": 24.043,
      "counts_if_out": true
     },
     {
      "id": 1629012,
      "name": "Collin Sexton",
      "pos": "G",
-     "value": 6.505,
-     "mpg_recent": 17.5,
-     "glue": -0.426,
-     "mpg_season": 18.579,
+     "value": 6.36,
+     "mpg_recent": 17.3,
+     "glue": -0.416,
+     "mpg_season": 17.81,
      "counts_if_out": true
     },
     {
      "id": 1631222,
      "name": "Jake LaRavia",
      "pos": "F",
-     "value": 6.09,
+     "value": 6.305,
      "mpg_recent": 27.1,
-     "glue": 0.252,
-     "mpg_season": 26.263,
+     "glue": 0.202,
+     "mpg_season": 25.591,
      "counts_if_out": true
     },
     {
@@ -2702,10 +2702,10 @@
      "id": 1629020,
      "name": "Jarred Vanderbilt",
      "pos": "F",
-     "value": 3.1,
+     "value": 3.025,
      "mpg_recent": 10.1,
-     "glue": 0.395,
-     "mpg_season": 11.333,
+     "glue": 0.348,
+     "mpg_season": 10.944,
      "counts_if_out": true
     },
     {
@@ -2722,10 +2722,10 @@
      "id": 1642876,
      "name": "Adou Thiero",
      "pos": "G",
-     "value": 2.05,
-     "mpg_recent": 7.5,
+     "value": 2.0,
+     "mpg_recent": 7.2,
      "glue": 0.308,
-     "mpg_season": 8.167,
+     "mpg_season": 7.5,
      "counts_if_out": true
     },
     {
@@ -2796,8 +2796,8 @@
      "pos": "G-F",
      "value": 15.16,
      "mpg_recent": 27.8,
-     "glue": -0.204,
-     "mpg_season": 29.5,
+     "glue": -0.226,
+     "mpg_season": 29.158,
      "counts_if_out": true
     },
     {
@@ -2806,7 +2806,7 @@
      "pos": "F",
      "value": 14.031,
      "mpg_recent": 30.6,
-     "glue": -0.212,
+     "glue": -0.22,
      "mpg_season": 30.875,
      "counts_if_out": true
     },
@@ -2816,8 +2816,8 @@
      "pos": "G",
      "value": 13.53,
      "mpg_recent": 27.2,
-     "glue": -0.245,
-     "mpg_season": 23.286,
+     "glue": -0.218,
+     "mpg_season": 24.0,
      "counts_if_out": true
     },
     {
@@ -2826,8 +2826,8 @@
      "pos": "G",
      "value": 13.37,
      "mpg_recent": 29.2,
-     "glue": 0.328,
-     "mpg_season": 28.8,
+     "glue": 0.332,
+     "mpg_season": 28.913,
      "counts_if_out": true
     },
     {
@@ -2836,7 +2836,7 @@
      "pos": "F",
      "value": 8.525,
      "mpg_recent": 20.9,
-     "glue": -0.506,
+     "glue": -0.512,
      "mpg_season": 22.267,
      "counts_if_out": true
     },
@@ -2856,8 +2856,8 @@
      "pos": "G",
      "value": 7.85,
      "mpg_recent": 18.2,
-     "glue": -0.426,
-     "mpg_season": 20.538,
+     "glue": -0.327,
+     "mpg_season": 19.125,
      "counts_if_out": true
     },
     {
@@ -2866,8 +2866,8 @@
      "pos": "F-C",
      "value": 7.755,
      "mpg_recent": 19.0,
-     "glue": -0.199,
-     "mpg_season": 18.267,
+     "glue": -0.156,
+     "mpg_season": 18.667,
      "counts_if_out": true
     },
     {
@@ -2876,8 +2876,8 @@
      "pos": "C",
      "value": 7.735,
      "mpg_recent": 19.6,
-     "glue": 1.014,
-     "mpg_season": 19.75,
+     "glue": 0.969,
+     "mpg_season": 20.0,
      "counts_if_out": true
     },
     {
@@ -2886,8 +2886,8 @@
      "pos": "F",
      "value": 7.655,
      "mpg_recent": 25.0,
-     "glue": -0.412,
-     "mpg_season": 26.286,
+     "glue": -0.47,
+     "mpg_season": 26.167,
      "counts_if_out": true
     },
     {
@@ -2896,7 +2896,7 @@
      "pos": "F",
      "value": 7.64,
      "mpg_recent": 14.6,
-     "glue": -0.327,
+     "glue": -0.334,
      "mpg_season": 17.0,
      "counts_if_out": false
     },
@@ -2906,8 +2906,8 @@
      "pos": "F",
      "value": 7.305,
      "mpg_recent": 22.3,
-     "glue": 0.239,
-     "mpg_season": 17.143,
+     "glue": 0.116,
+     "mpg_season": 17.824,
      "counts_if_out": true
     },
     {
@@ -2916,8 +2916,8 @@
      "pos": "F",
      "value": 5.05,
      "mpg_recent": 16.0,
-     "glue": 0.042,
-     "mpg_season": 14.308,
+     "glue": 0.017,
+     "mpg_season": 13.6,
      "counts_if_out": true
     },
     {
@@ -2926,8 +2926,8 @@
      "pos": "F",
      "value": 4.595,
      "mpg_recent": 23.5,
-     "glue": 0.222,
-     "mpg_season": 19.308,
+     "glue": 0.272,
+     "mpg_season": 21.188,
      "counts_if_out": true
     },
     {
@@ -2936,8 +2936,8 @@
      "pos": "G",
      "value": 3.305,
      "mpg_recent": 13.9,
-     "glue": 0.113,
-     "mpg_season": 12.429,
+     "glue": 0.345,
+     "mpg_season": 13.8,
      "counts_if_out": true
     },
     {
@@ -2946,18 +2946,8 @@
      "pos": "C",
      "value": 3.275,
      "mpg_recent": 8.6,
-     "glue": -0.004,
+     "glue": -0.015,
      "mpg_season": 11.429,
-     "counts_if_out": true
-    },
-    {
-     "id": 1643133,
-     "name": "Lawson Lovering",
-     "pos": "C",
-     "value": 1.756,
-     "mpg_recent": 11.556,
-     "glue": 1.414,
-     "mpg_season": 8.75,
      "counts_if_out": true
     },
     {
@@ -3008,8 +2998,8 @@
      "pos": "F",
      "value": 24.795,
      "mpg_recent": 32.0,
-     "glue": 0.53,
-     "mpg_season": 32.333,
+     "glue": 0.493,
+     "mpg_season": 32.4,
      "counts_if_out": true
     },
     {
@@ -3018,8 +3008,8 @@
      "pos": "C-F",
      "value": 18.45,
      "mpg_recent": 33.8,
-     "glue": 0.581,
-     "mpg_season": 33.263,
+     "glue": 0.582,
+     "mpg_season": 33.524,
      "counts_if_out": true
     },
     {
@@ -3028,8 +3018,8 @@
      "pos": "G",
      "value": 15.98,
      "mpg_recent": 36.1,
-     "glue": -0.137,
-     "mpg_season": 35.842,
+     "glue": -0.051,
+     "mpg_season": 35.905,
      "counts_if_out": true
     },
     {
@@ -3038,8 +3028,8 @@
      "pos": "G-F",
      "value": 9.8,
      "mpg_recent": 25.7,
-     "glue": -0.55,
-     "mpg_season": 24.611,
+     "glue": -0.622,
+     "mpg_season": 25.0,
      "counts_if_out": true
     },
     {
@@ -3048,8 +3038,8 @@
      "pos": "G",
      "value": 8.945,
      "mpg_recent": 26.1,
-     "glue": -0.058,
-     "mpg_season": 28.625,
+     "glue": -0.109,
+     "mpg_season": 28.0,
      "counts_if_out": true
     },
     {
@@ -3058,8 +3048,8 @@
      "pos": "F",
      "value": 6.68,
      "mpg_recent": 24.8,
-     "glue": -0.381,
-     "mpg_season": 25.737,
+     "glue": -0.376,
+     "mpg_season": 25.238,
      "counts_if_out": true
     },
     {
@@ -3068,8 +3058,8 @@
      "pos": "F",
      "value": 5.65,
      "mpg_recent": 17.3,
-     "glue": -0.024,
-     "mpg_season": 19.316,
+     "glue": -0.016,
+     "mpg_season": 19.0,
      "counts_if_out": true
     },
     {
@@ -3079,7 +3069,7 @@
      "value": 5.479,
      "mpg_recent": 25.5,
      "glue": -0.022,
-     "mpg_season": 19.625,
+     "mpg_season": 20.222,
      "counts_if_out": true
     },
     {
@@ -3098,7 +3088,7 @@
      "pos": "F",
      "value": 4.78,
      "mpg_recent": 9.6,
-     "glue": -0.251,
+     "glue": -0.258,
      "mpg_season": 11.0,
      "counts_if_out": true
     },
@@ -3108,7 +3098,7 @@
      "pos": "G",
      "value": 3.98,
      "mpg_recent": 12.0,
-     "glue": -0.652,
+     "glue": -0.655,
      "mpg_season": 16.0,
      "counts_if_out": true
     },
@@ -3138,8 +3128,8 @@
      "pos": "F",
      "value": 2.455,
      "mpg_recent": 11.0,
-     "glue": -0.157,
-     "mpg_season": 13.667,
+     "glue": -0.162,
+     "mpg_season": 12.818,
      "counts_if_out": true
     },
     {
@@ -3148,8 +3138,8 @@
      "pos": "F",
      "value": 2.27,
      "mpg_recent": 14.1,
-     "glue": -0.07,
-     "mpg_season": 10.5,
+     "glue": 0.048,
+     "mpg_season": 10.714,
      "counts_if_out": true
     },
     {
@@ -3177,31 +3167,31 @@
   "MIL": {
    "id": 1610612749,
    "name": "Milwaukee Bucks",
-   "elo": 1366.8,
+   "elo": 1350.1,
    "recent": {
-    "ORTG": 112.7363,
-    "DRTG": 114.3821,
-    "NET": -1.6457,
-    "PACE": 102.454,
-    "MARGIN": -1.8,
-    "EFG": 0.552,
-    "TOV_PCT": 0.1499,
-    "ORB_PCT": 0.2735,
-    "FT_RATE": 0.2386,
-    "OPP_EFG": 0.548,
-    "OPP_TOV_PCT": 0.1249,
-    "DRB_PCT": 0.7546,
-    "OPP_FT_RATE": 0.3097
+    "ORTG": 113.1513,
+    "DRTG": 116.7176,
+    "NET": -3.5663,
+    "PACE": 102.32,
+    "MARGIN": -3.8,
+    "EFG": 0.5509,
+    "TOV_PCT": 0.1454,
+    "ORB_PCT": 0.2734,
+    "FT_RATE": 0.2452,
+    "OPP_EFG": 0.5592,
+    "OPP_TOV_PCT": 0.1194,
+    "DRB_PCT": 0.7536,
+    "OPP_FT_RATE": 0.3055
    },
    "players": [
     {
      "id": 1629639,
      "name": "Tyler Herro",
      "pos": "G",
-     "value": 16.19,
-     "mpg_recent": 32.5,
-     "glue": -0.667,
-     "mpg_season": 31.556,
+     "value": 15.51,
+     "mpg_recent": 32.1,
+     "glue": -0.681,
+     "mpg_season": 31.667,
      "counts_if_out": true
     },
     {
@@ -3218,60 +3208,50 @@
      "id": 1643415,
      "name": "Brayden Burries",
      "pos": "G",
-     "value": 10.325,
-     "mpg_recent": 25.8,
-     "glue": -0.105,
-     "mpg_season": 23.905,
-     "counts_if_out": true
-    },
-    {
-     "id": 1642276,
-     "name": "Kel'el Ware",
-     "pos": "C",
-     "value": 10.12,
-     "mpg_recent": 24.5,
-     "glue": 0.27,
-     "mpg_season": 19.762,
+     "value": 10.3,
+     "mpg_recent": 25.1,
+     "glue": -0.154,
+     "mpg_season": 23.292,
      "counts_if_out": true
     },
     {
      "id": 1631170,
      "name": "Jaime Jaquez Jr.",
      "pos": "G",
-     "value": 9.855,
-     "mpg_recent": 27.4,
-     "glue": -0.257,
-     "mpg_season": 27.75,
+     "value": 9.93,
+     "mpg_recent": 26.9,
+     "glue": -0.283,
+     "mpg_season": 27.318,
+     "counts_if_out": true
+    },
+    {
+     "id": 1642276,
+     "name": "Kel'el Ware",
+     "pos": "C",
+     "value": 9.715,
+     "mpg_recent": 25.2,
+     "glue": 0.298,
+     "mpg_season": 21.042,
      "counts_if_out": true
     },
     {
      "id": 1628398,
      "name": "Kyle Kuzma",
      "pos": "F",
-     "value": 9.835,
-     "mpg_recent": 28.9,
-     "glue": -0.791,
-     "mpg_season": 28.0,
+     "value": 9.185,
+     "mpg_recent": 28.1,
+     "glue": -0.77,
+     "mpg_season": 27.455,
      "counts_if_out": true
     },
     {
      "id": 1631157,
      "name": "Ryan Rollins",
      "pos": "G",
-     "value": 8.26,
-     "mpg_recent": 27.8,
-     "glue": 0.535,
-     "mpg_season": 24.632,
-     "counts_if_out": true
-    },
-    {
-     "id": 1642857,
-     "name": "Kasparas Jaku\u010dionis",
-     "pos": "G",
-     "value": 7.345,
-     "mpg_recent": 14.7,
-     "glue": 0.196,
-     "mpg_season": 18.176,
+     "value": 8.33,
+     "mpg_recent": 28.3,
+     "glue": 0.491,
+     "mpg_season": 25.591,
      "counts_if_out": true
     },
     {
@@ -3280,38 +3260,38 @@
      "pos": "C-F",
      "value": 7.29,
      "mpg_recent": 25.0,
-     "glue": 0.136,
+     "glue": 0.128,
      "mpg_season": 26.211,
      "counts_if_out": true
     },
     {
-     "id": 1631172,
-     "name": "Ousmane Dieng",
-     "pos": "F",
-     "value": 6.695,
-     "mpg_recent": 16.5,
-     "glue": -0.562,
-     "mpg_season": 14.8,
+     "id": 1642857,
+     "name": "Kasparas Jaku\u010dionis",
+     "pos": "G",
+     "value": 6.81,
+     "mpg_recent": 14.1,
+     "glue": 0.224,
+     "mpg_season": 17.389,
      "counts_if_out": true
     },
     {
      "id": 1631250,
      "name": "Pete Nance",
      "pos": "F",
-     "value": 6.075,
-     "mpg_recent": 20.6,
-     "glue": -0.123,
-     "mpg_season": 17.25,
+     "value": 6.16,
+     "mpg_recent": 18.6,
+     "glue": -0.145,
+     "mpg_season": 17.0,
      "counts_if_out": true
     },
     {
-     "id": 1627747,
-     "name": "Caris LeVert",
-     "pos": "G",
-     "value": 5.415,
-     "mpg_recent": 11.5,
-     "glue": -0.375,
-     "mpg_season": 8.333,
+     "id": 1631172,
+     "name": "Ousmane Dieng",
+     "pos": "F",
+     "value": 5.94,
+     "mpg_recent": 17.8,
+     "glue": -0.539,
+     "mpg_season": 17.538,
      "counts_if_out": true
     },
     {
@@ -3325,13 +3305,23 @@
      "counts_if_out": false
     },
     {
+     "id": 1627747,
+     "name": "Caris LeVert",
+     "pos": "G",
+     "value": 4.97,
+     "mpg_recent": 9.9,
+     "glue": -0.375,
+     "mpg_season": 9.429,
+     "counts_if_out": true
+    },
+    {
      "id": 1630579,
      "name": "Jericho Sims",
      "pos": "C",
-     "value": 5.2,
-     "mpg_recent": 10.3,
-     "glue": -0.138,
-     "mpg_season": 11.375,
+     "value": 4.75,
+     "mpg_recent": 9.5,
+     "glue": -0.154,
+     "mpg_season": 10.778,
      "counts_if_out": true
     },
     {
@@ -3340,28 +3330,28 @@
      "pos": "G",
      "value": 3.985,
      "mpg_recent": 11.7,
-     "glue": -0.576,
+     "glue": -0.58,
      "mpg_season": 13.25,
-     "counts_if_out": true
-    },
-    {
-     "id": 1643417,
-     "name": "Nate Ament",
-     "pos": "F",
-     "value": 3.875,
-     "mpg_recent": 18.8,
-     "glue": -0.274,
-     "mpg_season": 18.684,
      "counts_if_out": true
     },
     {
      "id": 1631260,
      "name": "AJ Green",
      "pos": "G",
+     "value": 3.87,
+     "mpg_recent": 12.6,
+     "glue": -0.417,
+     "mpg_season": 16.0,
+     "counts_if_out": true
+    },
+    {
+     "id": 1643417,
+     "name": "Nate Ament",
+     "pos": "F",
      "value": 3.78,
-     "mpg_recent": 11.7,
-     "glue": -0.435,
-     "mpg_season": 15.316,
+     "mpg_recent": 18.7,
+     "glue": -0.299,
+     "mpg_season": 18.045,
      "counts_if_out": true
     },
     {
@@ -3379,21 +3369,21 @@
   "MIN": {
    "id": 1610612750,
    "name": "Minnesota Timberwolves",
-   "elo": 1624.0,
+   "elo": 1625.3,
    "recent": {
-    "ORTG": 111.3937,
-    "DRTG": 104.3857,
-    "NET": 7.008,
-    "PACE": 101.602,
-    "MARGIN": 7.2,
-    "EFG": 0.5684,
-    "TOV_PCT": 0.1528,
-    "ORB_PCT": 0.2447,
-    "FT_RATE": 0.2801,
-    "OPP_EFG": 0.5034,
-    "OPP_TOV_PCT": 0.1525,
-    "DRB_PCT": 0.752,
-    "OPP_FT_RATE": 0.2244
+    "ORTG": 111.6529,
+    "DRTG": 105.3186,
+    "NET": 6.3343,
+    "PACE": 101.252,
+    "MARGIN": 6.5,
+    "EFG": 0.5772,
+    "TOV_PCT": 0.1603,
+    "ORB_PCT": 0.2536,
+    "FT_RATE": 0.2678,
+    "OPP_EFG": 0.5137,
+    "OPP_TOV_PCT": 0.163,
+    "DRB_PCT": 0.7536,
+    "OPP_FT_RATE": 0.2461
    },
    "players": [
     {
@@ -3412,18 +3402,18 @@
      "pos": "F",
      "value": 14.895,
      "mpg_recent": 33.9,
-     "glue": -0.028,
-     "mpg_season": 33.619,
+     "glue": -0.053,
+     "mpg_season": 33.609,
      "counts_if_out": true
     },
     {
      "id": 1630245,
      "name": "Ayo Dosunmu",
      "pos": "G",
-     "value": 13.985,
-     "mpg_recent": 34.0,
-     "glue": -0.25,
-     "mpg_season": 32.333,
+     "value": 13.995,
+     "mpg_recent": 34.4,
+     "glue": -0.286,
+     "mpg_season": 32.417,
      "counts_if_out": true
     },
     {
@@ -3432,7 +3422,7 @@
      "pos": "G",
      "value": 11.55,
      "mpg_recent": 30.1,
-     "glue": 0.129,
+     "glue": 0.121,
      "mpg_season": 28.368,
      "counts_if_out": true
     },
@@ -3440,60 +3430,60 @@
      "id": 1630538,
      "name": "Bones Hyland",
      "pos": "G",
-     "value": 10.24,
-     "mpg_recent": 19.3,
-     "glue": -0.239,
-     "mpg_season": 15.381,
+     "value": 10.85,
+     "mpg_recent": 20.8,
+     "glue": -0.28,
+     "mpg_season": 16.583,
      "counts_if_out": true
     },
     {
      "id": 1630545,
      "name": "Terrence Shannon Jr",
      "pos": "G-F",
-     "value": 10.125,
-     "mpg_recent": 26.9,
-     "glue": -0.524,
-     "mpg_season": 23.882,
+     "value": 10.48,
+     "mpg_recent": 27.0,
+     "glue": -0.641,
+     "mpg_season": 25.1,
      "counts_if_out": true
     },
     {
      "id": 1630228,
      "name": "Jonathan Kuminga",
      "pos": "F",
-     "value": 9.995,
-     "mpg_recent": 33.5,
-     "glue": -0.194,
-     "mpg_season": 31.5,
+     "value": 10.095,
+     "mpg_recent": 33.8,
+     "glue": -0.057,
+     "mpg_season": 32.0,
      "counts_if_out": true
     },
     {
      "id": 203497,
      "name": "Rudy Gobert",
      "pos": "C",
-     "value": 9.39,
-     "mpg_recent": 29.7,
-     "glue": 0.545,
-     "mpg_season": 29.45,
+     "value": 9.26,
+     "mpg_recent": 30.2,
+     "glue": 0.555,
+     "mpg_season": 29.591,
      "counts_if_out": true
     },
     {
      "id": 1642866,
      "name": "Joan Beringer",
      "pos": "F",
-     "value": 7.67,
+     "value": 7.49,
      "mpg_recent": 19.9,
-     "glue": 0.753,
-     "mpg_season": 16.952,
+     "glue": 0.799,
+     "mpg_season": 17.875,
      "counts_if_out": true
     },
     {
      "id": 1626168,
      "name": "Trey Lyles",
      "pos": "F",
-     "value": 6.525,
-     "mpg_recent": 21.3,
-     "glue": 0.092,
-     "mpg_season": 19.333,
+     "value": 6.98,
+     "mpg_recent": 23.0,
+     "glue": 0.022,
+     "mpg_season": 20.292,
      "counts_if_out": true
     },
     {
@@ -3512,7 +3502,7 @@
      "pos": "G",
      "value": 4.25,
      "mpg_recent": 15.7,
-     "glue": 0.529,
+     "glue": 0.526,
      "mpg_season": 14.545,
      "counts_if_out": false
     },
@@ -3520,10 +3510,10 @@
      "id": 1642262,
      "name": "Cody Williams",
      "pos": "F",
-     "value": 3.825,
-     "mpg_recent": 5.5,
+     "value": 4.02,
+     "mpg_recent": 6.0,
      "glue": -0.25,
-     "mpg_season": 6.6,
+     "mpg_season": 7.429,
      "counts_if_out": true
     },
     {
@@ -3540,10 +3530,10 @@
      "id": 1642389,
      "name": "Zyon Pullin",
      "pos": "G",
-     "value": 2.8,
-     "mpg_recent": 10.0,
-     "glue": -0.735,
-     "mpg_season": 8.333,
+     "value": 2.706,
+     "mpg_recent": 10.6,
+     "glue": -0.667,
+     "mpg_season": 10.667,
      "counts_if_out": true
     },
     {
@@ -3594,8 +3584,8 @@
      "pos": "F",
      "value": 19.04,
      "mpg_recent": 33.2,
-     "glue": 0.243,
-     "mpg_season": 32.667,
+     "glue": 0.387,
+     "mpg_season": 33.05,
      "counts_if_out": true
     },
     {
@@ -3604,8 +3594,8 @@
      "pos": "F",
      "value": 13.78,
      "mpg_recent": 33.3,
-     "glue": -0.346,
-     "mpg_season": 32.846,
+     "glue": -0.315,
+     "mpg_season": 33.0,
      "counts_if_out": true
     },
     {
@@ -3614,8 +3604,8 @@
      "pos": "G",
      "value": 12.76,
      "mpg_recent": 34.1,
-     "glue": -0.137,
-     "mpg_season": 30.952,
+     "glue": -0.088,
+     "mpg_season": 31.391,
      "counts_if_out": true
     },
     {
@@ -3624,8 +3614,8 @@
      "pos": "F",
      "value": 11.76,
      "mpg_recent": 34.2,
-     "glue": -0.524,
-     "mpg_season": 30.333,
+     "glue": -0.468,
+     "mpg_season": 30.348,
      "counts_if_out": true
     },
     {
@@ -3634,8 +3624,8 @@
      "pos": "C",
      "value": 9.785,
      "mpg_recent": 22.5,
-     "glue": 0.373,
-     "mpg_season": 22.238,
+     "glue": 0.398,
+     "mpg_season": 22.0,
      "counts_if_out": true
     },
     {
@@ -3644,8 +3634,8 @@
      "pos": "G",
      "value": 9.5,
      "mpg_recent": 24.1,
-     "glue": -0.534,
-     "mpg_season": 22.733,
+     "glue": -0.563,
+     "mpg_season": 22.294,
      "counts_if_out": true
     },
     {
@@ -3654,8 +3644,8 @@
      "pos": "G",
      "value": 8.18,
      "mpg_recent": 26.9,
-     "glue": -0.771,
-     "mpg_season": 27.158,
+     "glue": -0.777,
+     "mpg_season": 27.3,
      "counts_if_out": false
     },
     {
@@ -3674,8 +3664,8 @@
      "pos": "C",
      "value": 7.385,
      "mpg_recent": 21.1,
-     "glue": 0.583,
-     "mpg_season": 22.4,
+     "glue": 0.575,
+     "mpg_season": 21.909,
      "counts_if_out": true
     },
     {
@@ -3684,8 +3674,8 @@
      "pos": "G",
      "value": 6.44,
      "mpg_recent": 15.3,
-     "glue": 0.002,
-     "mpg_season": 11.714,
+     "glue": 0.079,
+     "mpg_season": 17.625,
      "counts_if_out": true
     },
     {
@@ -3694,8 +3684,8 @@
      "pos": "G-F",
      "value": 6.125,
      "mpg_recent": 18.9,
-     "glue": -0.19,
-     "mpg_season": 18.625,
+     "glue": -0.195,
+     "mpg_season": 18.9,
      "counts_if_out": true
     },
     {
@@ -3704,8 +3694,8 @@
      "pos": "C",
      "value": 5.865,
      "mpg_recent": 14.6,
-     "glue": 0.132,
-     "mpg_season": 14.2,
+     "glue": 0.169,
+     "mpg_season": 16.167,
      "counts_if_out": true
     },
     {
@@ -3714,8 +3704,8 @@
      "pos": "G-F",
      "value": 4.33,
      "mpg_recent": 13.6,
-     "glue": -0.803,
-     "mpg_season": 16.0,
+     "glue": -0.813,
+     "mpg_season": 15.167,
      "counts_if_out": true
     },
     {
@@ -3724,8 +3714,8 @@
      "pos": "F-C",
      "value": 4.19,
      "mpg_recent": 13.5,
-     "glue": 0.455,
-     "mpg_season": 16.722,
+     "glue": 0.445,
+     "mpg_season": 16.368,
      "counts_if_out": true
     },
     {
@@ -3734,7 +3724,7 @@
      "pos": "F",
      "value": 3.545,
      "mpg_recent": 28.5,
-     "glue": 0.333,
+     "glue": 0.315,
      "mpg_season": 25.524,
      "counts_if_out": true
     },
@@ -3744,7 +3734,7 @@
      "pos": "G",
      "value": 2.486,
      "mpg_recent": 14.143,
-     "glue": -0.035,
+     "glue": -0.039,
      "mpg_season": 17.8,
      "counts_if_out": true
     },
@@ -3773,41 +3763,41 @@
   "NYK": {
    "id": 1610612752,
    "name": "New York Knicks",
-   "elo": 1565.4,
+   "elo": 1553.0,
    "recent": {
-    "ORTG": 109.9762,
-    "DRTG": 109.8936,
-    "NET": 0.0826,
-    "PACE": 98.2562,
-    "MARGIN": -0.1,
-    "EFG": 0.5468,
-    "TOV_PCT": 0.1419,
-    "ORB_PCT": 0.2333,
-    "FT_RATE": 0.2089,
-    "OPP_EFG": 0.5273,
-    "OPP_TOV_PCT": 0.1306,
-    "DRB_PCT": 0.7555,
-    "OPP_FT_RATE": 0.2524
+    "ORTG": 110.8053,
+    "DRTG": 111.4094,
+    "NET": -0.6041,
+    "PACE": 98.488,
+    "MARGIN": -0.8,
+    "EFG": 0.5527,
+    "TOV_PCT": 0.1381,
+    "ORB_PCT": 0.2268,
+    "FT_RATE": 0.1991,
+    "OPP_EFG": 0.5352,
+    "OPP_TOV_PCT": 0.1266,
+    "DRB_PCT": 0.7632,
+    "OPP_FT_RATE": 0.2725
    },
    "players": [
     {
      "id": 1626157,
      "name": "Karl-Anthony Towns",
      "pos": "C-F",
-     "value": 19.35,
-     "mpg_recent": 34.1,
-     "glue": 0.58,
-     "mpg_season": 32.684,
+     "value": 19.18,
+     "mpg_recent": 34.0,
+     "glue": 0.573,
+     "mpg_season": 32.667,
      "counts_if_out": true
     },
     {
      "id": 1628973,
      "name": "Jalen Brunson",
      "pos": "G",
-     "value": 17.915,
-     "mpg_recent": 35.8,
-     "glue": -0.494,
-     "mpg_season": 34.6,
+     "value": 18.535,
+     "mpg_recent": 35.5,
+     "glue": -0.487,
+     "mpg_season": 34.913,
      "counts_if_out": true
     },
     {
@@ -3816,78 +3806,68 @@
      "pos": "F-G",
      "value": 11.675,
      "mpg_recent": 35.0,
-     "glue": 0.168,
-     "mpg_season": 33.875,
+     "glue": 0.16,
+     "mpg_season": 34.111,
      "counts_if_out": true
     },
     {
      "id": 1629013,
      "name": "Landry Shamet",
      "pos": "G",
-     "value": 9.18,
-     "mpg_recent": 30.4,
-     "glue": -0.237,
-     "mpg_season": 27.65,
+     "value": 9.545,
+     "mpg_recent": 30.8,
+     "glue": -0.183,
+     "mpg_season": 27.957,
      "counts_if_out": true
     },
     {
      "id": 1628969,
      "name": "Mikal Bridges",
      "pos": "G-F",
-     "value": 8.35,
-     "mpg_recent": 32.4,
-     "glue": -0.514,
-     "mpg_season": 27.45,
+     "value": 8.785,
+     "mpg_recent": 32.3,
+     "glue": -0.525,
+     "mpg_season": 28.304,
      "counts_if_out": true
     },
     {
      "id": 1628404,
      "name": "Josh Hart",
      "pos": "G",
-     "value": 7.59,
-     "mpg_recent": 31.1,
-     "glue": 0.128,
-     "mpg_season": 31.188,
-     "counts_if_out": true
-    },
-    {
-     "id": 1630540,
-     "name": "Miles McBride",
-     "pos": "G",
-     "value": 5.73,
-     "mpg_recent": 17.3,
-     "glue": 0.128,
-     "mpg_season": 17.812,
+     "value": 8.27,
+     "mpg_recent": 31.9,
+     "glue": 0.09,
+     "mpg_season": 31.556,
      "counts_if_out": true
     },
     {
      "id": 203083,
      "name": "Andre Drummond",
      "pos": "C",
-     "value": 5.645,
-     "mpg_recent": 14.2,
-     "glue": 0.449,
-     "mpg_season": 13.667,
+     "value": 5.245,
+     "mpg_recent": 14.1,
+     "glue": 0.442,
+     "mpg_season": 13.632,
+     "counts_if_out": true
+    },
+    {
+     "id": 1630540,
+     "name": "Miles McBride",
+     "pos": "G",
+     "value": 4.875,
+     "mpg_recent": 16.7,
+     "glue": 0.071,
+     "mpg_season": 17.895,
      "counts_if_out": true
     },
     {
      "id": 1630631,
      "name": "Jose Alvarado",
      "pos": "G",
-     "value": 5.49,
-     "mpg_recent": 13.0,
-     "glue": -0.01,
-     "mpg_season": 12.583,
-     "counts_if_out": true
-    },
-    {
-     "id": 1630164,
-     "name": "James Wiseman",
-     "pos": "C",
-     "value": 4.485,
-     "mpg_recent": 11.1,
-     "glue": 0.399,
-     "mpg_season": 8.8,
+     "value": 4.835,
+     "mpg_recent": 13.7,
+     "glue": 0.069,
+     "mpg_season": 12.133,
      "counts_if_out": true
     },
     {
@@ -3896,8 +3876,18 @@
      "pos": "G",
      "value": 4.31,
      "mpg_recent": 11.8,
-     "glue": -0.143,
-     "mpg_season": 13.067,
+     "glue": -0.171,
+     "mpg_season": 12.875,
+     "counts_if_out": true
+    },
+    {
+     "id": 1630164,
+     "name": "James Wiseman",
+     "pos": "C",
+     "value": 4.31,
+     "mpg_recent": 11.2,
+     "glue": 0.399,
+     "mpg_season": 9.462,
      "counts_if_out": true
     },
     {
@@ -3906,7 +3896,7 @@
      "pos": "G",
      "value": 3.8,
      "mpg_recent": 10.9,
-     "glue": -0.382,
+     "glue": -0.391,
      "mpg_season": 10.167,
      "counts_if_out": true
     },
@@ -3914,10 +3904,10 @@
      "id": 1642885,
      "name": "Mohamed Diawara",
      "pos": "F",
-     "value": 2.63,
+     "value": 2.7,
      "mpg_recent": 11.9,
-     "glue": -0.475,
-     "mpg_season": 10.75,
+     "glue": -0.48,
+     "mpg_season": 13.0,
      "counts_if_out": true
     },
     {
@@ -3936,8 +3926,18 @@
      "pos": "F",
      "value": 2.315,
      "mpg_recent": 10.4,
-     "glue": -0.227,
+     "glue": -0.235,
      "mpg_season": 15.167,
+     "counts_if_out": true
+    },
+    {
+     "id": 1643589,
+     "name": "Tyler Nickel",
+     "pos": "F",
+     "value": -0.233,
+     "mpg_recent": 5.333,
+     "glue": 0.0,
+     "mpg_season": 7.0,
      "counts_if_out": true
     },
     {
@@ -3949,47 +3949,37 @@
      "glue": null,
      "mpg_season": null,
      "counts_if_out": false
-    },
-    {
-     "id": 1643589,
-     "name": "Tyler Nickel",
-     "pos": "F",
-     "value": 0.0,
-     "mpg_recent": 5.0,
-     "glue": 0.0,
-     "mpg_season": 9.0,
-     "counts_if_out": true
     }
    ]
   },
   "OKC": {
    "id": 1610612760,
    "name": "Oklahoma City Thunder",
-   "elo": 1554.2,
+   "elo": 1548.0,
    "recent": {
-    "ORTG": 113.6844,
-    "DRTG": 114.4587,
-    "NET": -0.7743,
-    "PACE": 100.762,
-    "MARGIN": -0.8,
-    "EFG": 0.5408,
-    "TOV_PCT": 0.1113,
-    "ORB_PCT": 0.2584,
-    "FT_RATE": 0.2174,
-    "OPP_EFG": 0.5553,
-    "OPP_TOV_PCT": 0.1403,
-    "DRB_PCT": 0.7214,
-    "OPP_FT_RATE": 0.2213
+    "ORTG": 113.8384,
+    "DRTG": 114.9108,
+    "NET": -1.0724,
+    "PACE": 100.712,
+    "MARGIN": -1.1,
+    "EFG": 0.5403,
+    "TOV_PCT": 0.1143,
+    "ORB_PCT": 0.2629,
+    "FT_RATE": 0.2164,
+    "OPP_EFG": 0.5597,
+    "OPP_TOV_PCT": 0.1443,
+    "DRB_PCT": 0.7209,
+    "OPP_FT_RATE": 0.2236
    },
    "players": [
     {
      "id": 1628983,
      "name": "Shai Gilgeous-Alexander",
      "pos": "G",
-     "value": 22.55,
-     "mpg_recent": 36.0,
-     "glue": 0.017,
-     "mpg_season": 33.947,
+     "value": 23.065,
+     "mpg_recent": 36.2,
+     "glue": 0.075,
+     "mpg_season": 34.318,
      "counts_if_out": true
     },
     {
@@ -4016,70 +4006,70 @@
      "id": 1642349,
      "name": "Ajay Mitchell",
      "pos": "G",
-     "value": 12.53,
-     "mpg_recent": 30.6,
-     "glue": 0.042,
-     "mpg_season": 28.5,
+     "value": 13.28,
+     "mpg_recent": 31.4,
+     "glue": 0.027,
+     "mpg_season": 29.286,
      "counts_if_out": true
     },
     {
      "id": 1628392,
      "name": "Isaiah Hartenstein",
      "pos": "C-F",
-     "value": 10.695,
+     "value": 10.51,
      "mpg_recent": 27.8,
-     "glue": 1.08,
-     "mpg_season": 25.95,
+     "glue": 1.103,
+     "mpg_season": 26.435,
      "counts_if_out": true
     },
     {
      "id": 1643530,
      "name": "Aday Mara",
      "pos": "C",
-     "value": 10.071,
-     "mpg_recent": 25.2,
-     "glue": 0.125,
-     "mpg_season": 22.375,
-     "counts_if_out": true
-    },
-    {
-     "id": 1627936,
-     "name": "Alex Caruso",
-     "pos": "G",
-     "value": 8.225,
-     "mpg_recent": 21.7,
-     "glue": 1.127,
-     "mpg_season": 21.0,
+     "value": 10.244,
+     "mpg_recent": 25.3,
+     "glue": 0.066,
+     "mpg_season": 22.444,
      "counts_if_out": true
     },
     {
      "id": 1642272,
      "name": "Jared McCain",
      "pos": "G",
-     "value": 8.025,
-     "mpg_recent": 30.0,
-     "glue": -0.347,
-     "mpg_season": 28.05,
+     "value": 9.08,
+     "mpg_recent": 30.2,
+     "glue": -0.326,
+     "mpg_season": 28.087,
+     "counts_if_out": true
+    },
+    {
+     "id": 1627936,
+     "name": "Alex Caruso",
+     "pos": "G",
+     "value": 8.22,
+     "mpg_recent": 23.4,
+     "glue": 1.009,
+     "mpg_season": 22.188,
      "counts_if_out": true
     },
     {
      "id": 1629026,
      "name": "Kenrich Williams",
      "pos": "G-F",
-     "value": 7.965,
-     "mpg_recent": 24.8,
-     "glue": -0.119,
-     "mpg_season": 23.222,
+     "value": 8.065,
+     "mpg_recent": 24.0,
+     "glue": -0.199,
+     "mpg_season": 23.286,
      "counts_if_out": true
     },
     {
      "id": 1642892,
      "name": "Bennett Stirtz",
      "pos": "G",
-     "value": 7.27,
-     "mpg_recent": 21.0,
-     "glue": 0.128,
-     "mpg_season": 20.316,
+     "value": 7.505,
+     "mpg_recent": 20.8,
+     "glue": 0.131,
+     "mpg_season": 20.136,
      "counts_if_out": true
     },
     {
@@ -4098,7 +4088,7 @@
      "pos": "F",
      "value": 4.405,
      "mpg_recent": 16.8,
-     "glue": 0.469,
+     "glue": 0.468,
      "mpg_season": 17.111,
      "counts_if_out": true
     },
@@ -4106,10 +4096,10 @@
      "id": 1642877,
      "name": "Micah Peavy",
      "pos": "G-F",
-     "value": 3.95,
-     "mpg_recent": 19.1,
-     "glue": -0.106,
-     "mpg_season": 18.714,
+     "value": 3.915,
+     "mpg_recent": 18.0,
+     "glue": -0.108,
+     "mpg_season": 17.941,
      "counts_if_out": true
     },
     {
@@ -4129,7 +4119,7 @@
      "value": 2.745,
      "mpg_recent": 6.3,
      "glue": -0.702,
-     "mpg_season": 8.75,
+     "mpg_season": 7.7,
      "counts_if_out": true
     },
     {
@@ -4138,8 +4128,8 @@
      "pos": "G",
      "value": 1.985,
      "mpg_recent": 15.2,
-     "glue": -0.141,
-     "mpg_season": 13.2,
+     "glue": -0.125,
+     "mpg_season": 13.294,
      "counts_if_out": true
     },
     {
@@ -4148,7 +4138,7 @@
      "pos": "G",
      "value": 1.909,
      "mpg_recent": 15.1,
-     "glue": -0.153,
+     "glue": -0.161,
      "mpg_season": 17.3,
      "counts_if_out": true
     },
@@ -4167,31 +4157,31 @@
   "ORL": {
    "id": 1610612753,
    "name": "Orlando Magic",
-   "elo": 1515.8,
+   "elo": 1530.8,
    "recent": {
-    "ORTG": 112.4206,
-    "DRTG": 109.1892,
-    "NET": 3.2314,
-    "PACE": 96.426,
-    "MARGIN": 3.2,
-    "EFG": 0.5553,
-    "TOV_PCT": 0.1536,
-    "ORB_PCT": 0.2732,
-    "FT_RATE": 0.2299,
-    "OPP_EFG": 0.5287,
-    "OPP_TOV_PCT": 0.1389,
-    "DRB_PCT": 0.775,
-    "OPP_FT_RATE": 0.293
+    "ORTG": 112.3638,
+    "DRTG": 109.2827,
+    "NET": 3.0811,
+    "PACE": 96.062,
+    "MARGIN": 3.0,
+    "EFG": 0.5547,
+    "TOV_PCT": 0.1531,
+    "ORB_PCT": 0.2857,
+    "FT_RATE": 0.2377,
+    "OPP_EFG": 0.5322,
+    "OPP_TOV_PCT": 0.1435,
+    "DRB_PCT": 0.7745,
+    "OPP_FT_RATE": 0.2717
    },
    "players": [
     {
      "id": 1630532,
      "name": "Franz Wagner",
      "pos": "F",
-     "value": 19.15,
-     "mpg_recent": 35.9,
-     "glue": -0.071,
-     "mpg_season": 36.211,
+     "value": 20.055,
+     "mpg_recent": 35.7,
+     "glue": -0.067,
+     "mpg_season": 36.286,
      "counts_if_out": true
     },
     {
@@ -4208,80 +4198,70 @@
      "id": 1629645,
      "name": "Kevin Porter Jr.",
      "pos": "G-F",
-     "value": 14.37,
-     "mpg_recent": 30.0,
+     "value": 14.2,
+     "mpg_recent": 28.3,
      "glue": 0.351,
-     "mpg_season": 33.184,
+     "mpg_season": 13.5,
      "counts_if_out": true
     },
     {
      "id": 1630217,
      "name": "Desmond Bane",
      "pos": "G",
-     "value": 12.115,
-     "mpg_recent": 34.3,
-     "glue": -0.035,
-     "mpg_season": 34.333,
+     "value": 12.49,
+     "mpg_recent": 34.4,
+     "glue": -0.041,
+     "mpg_season": 34.45,
      "counts_if_out": true
     },
     {
      "id": 1628976,
      "name": "Wendell Carter Jr.",
      "pos": "C-F",
-     "value": 11.81,
-     "mpg_recent": 31.7,
-     "glue": 0.502,
-     "mpg_season": 32.421,
+     "value": 11.415,
+     "mpg_recent": 31.6,
+     "glue": 0.468,
+     "mpg_season": 32.286,
      "counts_if_out": true
     },
     {
      "id": 1641710,
      "name": "Anthony Black",
      "pos": "G",
-     "value": 10.495,
-     "mpg_recent": 33.0,
-     "glue": -0.124,
-     "mpg_season": 31.8,
+     "value": 10.615,
+     "mpg_recent": 32.7,
+     "glue": -0.102,
+     "mpg_season": 31.706,
      "counts_if_out": true
     },
     {
      "id": 1641783,
      "name": "Tristan da Silva",
      "pos": "F",
-     "value": 10.325,
-     "mpg_recent": 29.9,
-     "glue": -0.273,
-     "mpg_season": 29.647,
+     "value": 10.57,
+     "mpg_recent": 29.0,
+     "glue": -0.227,
+     "mpg_season": 29.684,
      "counts_if_out": true
     },
     {
      "id": 1630591,
      "name": "Jalen Suggs",
      "pos": "G",
-     "value": 8.71,
-     "mpg_recent": 28.0,
-     "glue": 0.437,
-     "mpg_season": 29.364,
+     "value": 8.3,
+     "mpg_recent": 27.3,
+     "glue": 0.381,
+     "mpg_season": 28.692,
      "counts_if_out": true
     },
     {
      "id": 1629048,
      "name": "Goga Bitadze",
      "pos": "C-F",
-     "value": 5.755,
-     "mpg_recent": 19.7,
-     "glue": 0.805,
-     "mpg_season": 15.059,
-     "counts_if_out": true
-    },
-    {
-     "id": 1628975,
-     "name": "Jevon Carter",
-     "pos": "G",
-     "value": 4.925,
-     "mpg_recent": 15.2,
-     "glue": -0.428,
-     "mpg_season": 16.692,
+     "value": 5.315,
+     "mpg_recent": 20.6,
+     "glue": 0.771,
+     "mpg_season": 15.947,
      "counts_if_out": true
     },
     {
@@ -4292,25 +4272,35 @@
      "mpg_recent": 8.9,
      "glue": 0.884,
      "mpg_season": 5.5,
-     "counts_if_out": true
+     "counts_if_out": false
     },
     {
      "id": 202696,
      "name": "Nikola Vu\u010devi\u0107",
      "pos": "C",
-     "value": 4.6,
-     "mpg_recent": 15.3,
-     "glue": -0.105,
-     "mpg_season": 12.812,
+     "value": 4.515,
+     "mpg_recent": 15.7,
+     "glue": -0.143,
+     "mpg_season": 12.667,
+     "counts_if_out": true
+    },
+    {
+     "id": 1628975,
+     "name": "Jevon Carter",
+     "pos": "G",
+     "value": 4.48,
+     "mpg_recent": 14.9,
+     "glue": -0.448,
+     "mpg_season": 16.692,
      "counts_if_out": true
     },
     {
      "id": 1631288,
      "name": "Jamal Cain",
      "pos": "F",
-     "value": 3.38,
-     "mpg_recent": 14.5,
-     "glue": -0.469,
+     "value": 3.2,
+     "mpg_recent": 12.1,
+     "glue": -0.485,
      "mpg_season": 17.333,
      "counts_if_out": true
     },
@@ -4318,10 +4308,10 @@
      "id": 1642859,
      "name": "Jase Richardson",
      "pos": "G",
-     "value": 2.825,
-     "mpg_recent": 19.0,
-     "glue": -0.054,
-     "mpg_season": 19.154,
+     "value": 2.785,
+     "mpg_recent": 15.8,
+     "glue": -0.014,
+     "mpg_season": 17.857,
      "counts_if_out": true
     },
     {
@@ -4350,7 +4340,7 @@
      "pos": "G",
      "value": 1.073,
      "mpg_recent": 10.7,
-     "glue": -0.686,
+     "glue": -0.693,
      "mpg_season": 10.9,
      "counts_if_out": true
     },
@@ -4392,8 +4382,8 @@
      "pos": "G",
      "value": 18.9,
      "mpg_recent": 34.5,
-     "glue": -0.018,
-     "mpg_season": 35.15,
+     "glue": -0.019,
+     "mpg_season": 35.391,
      "counts_if_out": true
     },
     {
@@ -4402,8 +4392,8 @@
      "pos": "F",
      "value": 17.07,
      "mpg_recent": 32.7,
-     "glue": -0.481,
-     "mpg_season": 32.312,
+     "glue": -0.471,
+     "mpg_season": 32.833,
      "counts_if_out": true
     },
     {
@@ -4412,8 +4402,8 @@
      "pos": "C-F",
      "value": 16.565,
      "mpg_recent": 31.3,
-     "glue": 0.405,
-     "mpg_season": 31.8,
+     "glue": 0.429,
+     "mpg_season": 32.176,
      "counts_if_out": true
     },
     {
@@ -4422,7 +4412,7 @@
      "pos": "G-F",
      "value": 15.885,
      "mpg_recent": 31.2,
-     "glue": -0.215,
+     "glue": -0.229,
      "mpg_season": 33.188,
      "counts_if_out": true
     },
@@ -4432,8 +4422,8 @@
      "pos": "G",
      "value": 12.95,
      "mpg_recent": 35.0,
-     "glue": 0.299,
-     "mpg_season": 34.15,
+     "glue": 0.366,
+     "mpg_season": 34.13,
      "counts_if_out": true
     },
     {
@@ -4442,8 +4432,8 @@
      "pos": "F",
      "value": 7.83,
      "mpg_recent": 19.5,
-     "glue": 0.451,
-     "mpg_season": 15.25,
+     "glue": 0.489,
+     "mpg_season": 19.5,
      "counts_if_out": true
     },
     {
@@ -4453,7 +4443,7 @@
      "value": 7.325,
      "mpg_recent": 21.5,
      "glue": -0.288,
-     "mpg_season": 16.0,
+     "mpg_season": 12.0,
      "counts_if_out": true
     },
     {
@@ -4462,8 +4452,8 @@
      "pos": "G",
      "value": 7.125,
      "mpg_recent": 22.9,
-     "glue": -0.513,
-     "mpg_season": 22.25,
+     "glue": -0.516,
+     "mpg_season": 22.087,
      "counts_if_out": true
     },
     {
@@ -4472,7 +4462,7 @@
      "pos": "F-C",
      "value": 5.74,
      "mpg_recent": 26.2,
-     "glue": 0.146,
+     "glue": 0.133,
      "mpg_season": 26.6,
      "counts_if_out": true
     },
@@ -4482,8 +4472,8 @@
      "pos": "F",
      "value": 5.65,
      "mpg_recent": 17.8,
-     "glue": -0.1,
-     "mpg_season": 17.2,
+     "glue": -0.216,
+     "mpg_season": 16.889,
      "counts_if_out": true
     },
     {
@@ -4492,8 +4482,8 @@
      "pos": "G",
      "value": 5.155,
      "mpg_recent": 26.8,
-     "glue": -0.608,
-     "mpg_season": 23.667,
+     "glue": -0.588,
+     "mpg_season": 24.0,
      "counts_if_out": true
     },
     {
@@ -4503,7 +4493,7 @@
      "value": 3.94,
      "mpg_recent": 5.4,
      "glue": -0.878,
-     "mpg_season": 11.0,
+     "mpg_season": 8.333,
      "counts_if_out": true
     },
     {
@@ -4512,8 +4502,8 @@
      "pos": "F",
      "value": 3.49,
      "mpg_recent": 16.0,
-     "glue": 0.672,
-     "mpg_season": 14.385,
+     "glue": 0.603,
+     "mpg_season": 14.812,
      "counts_if_out": true
     },
     {
@@ -4532,8 +4522,8 @@
      "pos": "F",
      "value": 2.415,
      "mpg_recent": 8.0,
-     "glue": -0.187,
-     "mpg_season": 7.5,
+     "glue": -0.291,
+     "mpg_season": 10.333,
      "counts_if_out": true
     },
     {
@@ -4543,7 +4533,7 @@
      "value": 1.86,
      "mpg_recent": 6.6,
      "glue": 0.0,
-     "mpg_season": 8.25,
+     "mpg_season": 9.4,
      "counts_if_out": true
     },
     {
@@ -4552,8 +4542,8 @@
      "pos": "G",
      "value": 1.776,
      "mpg_recent": 8.5,
-     "glue": -0.173,
-     "mpg_season": 10.333,
+     "glue": -0.219,
+     "mpg_season": 10.273,
      "counts_if_out": true
     }
    ]
@@ -4561,41 +4551,41 @@
   "PHX": {
    "id": 1610612756,
    "name": "Phoenix Suns",
-   "elo": 1509.7,
+   "elo": 1505.3,
    "recent": {
-    "ORTG": 112.1629,
-    "DRTG": 110.1055,
-    "NET": 2.0574,
-    "PACE": 99.6572,
-    "MARGIN": 2.1,
-    "EFG": 0.5453,
-    "TOV_PCT": 0.1506,
-    "ORB_PCT": 0.2942,
-    "FT_RATE": 0.2611,
-    "OPP_EFG": 0.5381,
-    "OPP_TOV_PCT": 0.1498,
-    "DRB_PCT": 0.7145,
-    "OPP_FT_RATE": 0.2604
+    "ORTG": 111.7022,
+    "DRTG": 110.0025,
+    "NET": 1.6998,
+    "PACE": 98.9272,
+    "MARGIN": 1.8,
+    "EFG": 0.5444,
+    "TOV_PCT": 0.1487,
+    "ORB_PCT": 0.2858,
+    "FT_RATE": 0.2568,
+    "OPP_EFG": 0.5358,
+    "OPP_TOV_PCT": 0.1488,
+    "DRB_PCT": 0.7137,
+    "OPP_FT_RATE": 0.2499
    },
    "players": [
     {
      "id": 1626164,
      "name": "Devin Booker",
      "pos": "G",
-     "value": 17.495,
-     "mpg_recent": 35.8,
-     "glue": -0.762,
-     "mpg_season": 34.789,
+     "value": 16.765,
+     "mpg_recent": 36.5,
+     "glue": -0.813,
+     "mpg_season": 34.864,
      "counts_if_out": true
     },
     {
      "id": 1628970,
      "name": "Miles Bridges",
      "pos": "F",
-     "value": 13.065,
-     "mpg_recent": 28.8,
-     "glue": -0.62,
-     "mpg_season": 29.444,
+     "value": 12.83,
+     "mpg_recent": 29.1,
+     "glue": -0.504,
+     "mpg_season": 29.333,
      "counts_if_out": true
     },
     {
@@ -4604,7 +4594,7 @@
      "pos": "G",
      "value": 12.57,
      "mpg_recent": 31.1,
-     "glue": 0.008,
+     "glue": 0.003,
      "mpg_season": 31.333,
      "counts_if_out": false
     },
@@ -4622,60 +4612,50 @@
      "id": 1628415,
      "name": "Dillon Brooks",
      "pos": "G-F",
-     "value": 9.985,
-     "mpg_recent": 28.4,
-     "glue": -0.63,
-     "mpg_season": 29.158,
+     "value": 10.37,
+     "mpg_recent": 29.8,
+     "glue": -0.627,
+     "mpg_season": 29.524,
      "counts_if_out": true
     },
     {
      "id": 1631221,
      "name": "Collin Gillespie",
      "pos": "G",
-     "value": 9.11,
-     "mpg_recent": 25.5,
-     "glue": 0.43,
-     "mpg_season": 25.105,
+     "value": 9.18,
+     "mpg_recent": 25.9,
+     "glue": 0.443,
+     "mpg_season": 25.273,
      "counts_if_out": true
     },
     {
      "id": 1630692,
      "name": "Jordan Goodwin",
      "pos": "G",
-     "value": 8.505,
-     "mpg_recent": 22.2,
-     "glue": 0.707,
-     "mpg_season": 20.6,
+     "value": 7.805,
+     "mpg_recent": 20.7,
+     "glue": 0.689,
+     "mpg_season": 20.5,
      "counts_if_out": true
     },
     {
      "id": 1642863,
      "name": "Khaman Maluach",
      "pos": "C",
-     "value": 7.41,
-     "mpg_recent": 17.9,
-     "glue": 0.668,
-     "mpg_season": 18.632,
+     "value": 7.455,
+     "mpg_recent": 19.1,
+     "glue": 0.579,
+     "mpg_season": 19.0,
      "counts_if_out": true
     },
     {
      "id": 1642345,
      "name": "Oso Ighodaro",
      "pos": "F",
-     "value": 6.56,
-     "mpg_recent": 25.4,
-     "glue": 0.752,
-     "mpg_season": 24.0,
-     "counts_if_out": true
-    },
-    {
-     "id": 1628379,
-     "name": "Luke Kennard",
-     "pos": "G",
-     "value": 5.85,
-     "mpg_recent": 17.7,
-     "glue": -0.533,
-     "mpg_season": 16.667,
+     "value": 6.305,
+     "mpg_recent": 25.5,
+     "glue": 0.802,
+     "mpg_season": 23.6,
      "counts_if_out": true
     },
     {
@@ -4689,33 +4669,43 @@
      "counts_if_out": true
     },
     {
+     "id": 1628379,
+     "name": "Luke Kennard",
+     "pos": "G",
+     "value": 5.21,
+     "mpg_recent": 16.8,
+     "glue": -0.428,
+     "mpg_season": 17.238,
+     "counts_if_out": true
+    },
+    {
      "id": 1642346,
      "name": "Ryan Dunn",
      "pos": "F",
-     "value": 5.115,
-     "mpg_recent": 12.5,
-     "glue": -0.116,
-     "mpg_season": 15.053,
+     "value": 4.985,
+     "mpg_recent": 12.0,
+     "glue": -0.037,
+     "mpg_season": 15.045,
      "counts_if_out": true
     },
     {
      "id": 1642853,
      "name": "Rasheer Fleming",
      "pos": "F",
-     "value": 3.025,
-     "mpg_recent": 11.9,
+     "value": 3.0,
+     "mpg_recent": 12.0,
      "glue": 0.023,
-     "mpg_season": 7.8,
+     "mpg_season": 6.143,
      "counts_if_out": true
     },
     {
      "id": 1631123,
      "name": "Jamaree Bouyea",
      "pos": "G",
-     "value": 2.835,
-     "mpg_recent": 10.6,
+     "value": 2.795,
+     "mpg_recent": 9.1,
      "glue": 0.061,
-     "mpg_season": 4.8,
+     "mpg_season": 5.714,
      "counts_if_out": true
     },
     {
@@ -4732,8 +4722,8 @@
      "id": 1643520,
      "name": "Koa Peat",
      "pos": "F",
-     "value": 1.8,
-     "mpg_recent": 3.8,
+     "value": 1.667,
+     "mpg_recent": 3.7,
      "glue": 0.0,
      "mpg_season": 4.75,
      "counts_if_out": true
@@ -4742,10 +4732,10 @@
      "id": 1641871,
      "name": "Duop Reath",
      "pos": "C",
-     "value": 1.405,
-     "mpg_recent": 7.4,
+     "value": 1.56,
+     "mpg_recent": 6.3,
      "glue": 0.105,
-     "mpg_season": 6.2,
+     "mpg_season": 5.143,
      "counts_if_out": true
     }
    ]
@@ -4776,8 +4766,8 @@
      "pos": "F",
      "value": 19.025,
      "mpg_recent": 32.6,
-     "glue": -0.424,
-     "mpg_season": 31.944,
+     "glue": -0.335,
+     "mpg_season": 32.476,
      "counts_if_out": true
     },
     {
@@ -4786,7 +4776,7 @@
      "pos": "G",
      "value": 14.465,
      "mpg_recent": 29.5,
-     "glue": -0.134,
+     "glue": -0.147,
      "mpg_season": 29.889,
      "counts_if_out": true
     },
@@ -4796,8 +4786,8 @@
      "pos": "C",
      "value": 13.6,
      "mpg_recent": 30.0,
-     "glue": 0.821,
-     "mpg_season": 26.7,
+     "glue": 0.8,
+     "mpg_season": 27.304,
      "counts_if_out": true
     },
     {
@@ -4806,8 +4796,8 @@
      "pos": "G",
      "value": 13.585,
      "mpg_recent": 27.8,
-     "glue": -0.25,
-     "mpg_season": 26.2,
+     "glue": -0.286,
+     "mpg_season": 27.375,
      "counts_if_out": true
     },
     {
@@ -4826,8 +4816,8 @@
      "pos": "G",
      "value": 11.555,
      "mpg_recent": 30.3,
-     "glue": 0.155,
-     "mpg_season": 28.05,
+     "glue": 0.121,
+     "mpg_season": 28.045,
      "counts_if_out": true
     },
     {
@@ -4836,8 +4826,8 @@
      "pos": "C-F",
      "value": 8.26,
      "mpg_recent": 16.7,
-     "glue": 0.328,
-     "mpg_season": 16.625,
+     "glue": 0.342,
+     "mpg_season": 16.647,
      "counts_if_out": true
     },
     {
@@ -4846,8 +4836,8 @@
      "pos": "F",
      "value": 7.81,
      "mpg_recent": 33.8,
-     "glue": 0.153,
-     "mpg_season": 30.2,
+     "glue": 0.243,
+     "mpg_season": 30.957,
      "counts_if_out": true
     },
     {
@@ -4856,8 +4846,8 @@
      "pos": "G",
      "value": 6.715,
      "mpg_recent": 28.8,
-     "glue": -0.443,
-     "mpg_season": 24.05,
+     "glue": -0.389,
+     "mpg_season": 25.087,
      "counts_if_out": true
     },
     {
@@ -4866,8 +4856,8 @@
      "pos": "G",
      "value": 6.25,
      "mpg_recent": 28.0,
-     "glue": -0.423,
-     "mpg_season": 25.7,
+     "glue": -0.536,
+     "mpg_season": 25.522,
      "counts_if_out": true
     },
     {
@@ -4877,7 +4867,7 @@
      "value": 5.13,
      "mpg_recent": 9.8,
      "glue": 0.232,
-     "mpg_season": 8.5,
+     "mpg_season": 9.636,
      "counts_if_out": true
     },
     {
@@ -4887,7 +4877,7 @@
      "value": 4.14,
      "mpg_recent": 8.1,
      "glue": -0.398,
-     "mpg_season": 9.583,
+     "mpg_season": 9.0,
      "counts_if_out": true
     },
     {
@@ -4896,7 +4886,7 @@
      "pos": "G",
      "value": 3.39,
      "mpg_recent": 10.4,
-     "glue": -0.255,
+     "glue": -0.259,
      "mpg_season": 13.2,
      "counts_if_out": false
     },
@@ -4906,8 +4896,8 @@
      "pos": "G",
      "value": 2.355,
      "mpg_recent": 10.8,
-     "glue": -0.161,
-     "mpg_season": 15.2,
+     "glue": -0.222,
+     "mpg_season": 13.0,
      "counts_if_out": true
     },
     {
@@ -4926,8 +4916,8 @@
      "pos": "F",
      "value": 1.788,
      "mpg_recent": 11.7,
-     "glue": 1.625,
-     "mpg_season": 13.333,
+     "glue": 1.55,
+     "mpg_season": 12.7,
      "counts_if_out": true
     },
     {
@@ -4937,7 +4927,7 @@
      "value": 1.733,
      "mpg_recent": 5.7,
      "glue": 0.012,
-     "mpg_season": 4.75,
+     "mpg_season": 4.4,
      "counts_if_out": true
     }
    ]
@@ -4945,51 +4935,51 @@
   "SAC": {
    "id": 1610612758,
    "name": "Sacramento Kings",
-   "elo": 1290.2,
+   "elo": 1287.5,
    "recent": {
-    "ORTG": 103.7876,
-    "DRTG": 116.9808,
-    "NET": -13.1932,
-    "PACE": 100.228,
+    "ORTG": 103.7379,
+    "DRTG": 116.9876,
+    "NET": -13.2497,
+    "PACE": 99.8,
     "MARGIN": -13.3,
-    "EFG": 0.5061,
-    "TOV_PCT": 0.1612,
-    "ORB_PCT": 0.2729,
-    "FT_RATE": 0.241,
-    "OPP_EFG": 0.5635,
-    "OPP_TOV_PCT": 0.1435,
-    "DRB_PCT": 0.712,
-    "OPP_FT_RATE": 0.2794
+    "EFG": 0.5049,
+    "TOV_PCT": 0.1618,
+    "ORB_PCT": 0.2777,
+    "FT_RATE": 0.2334,
+    "OPP_EFG": 0.5621,
+    "OPP_TOV_PCT": 0.136,
+    "DRB_PCT": 0.7048,
+    "OPP_FT_RATE": 0.2534
    },
    "players": [
     {
      "id": 1643411,
      "name": "Darius Acuff Jr.",
      "pos": "G",
-     "value": 16.185,
-     "mpg_recent": 36.1,
-     "glue": -0.239,
-     "mpg_season": 36.684,
+     "value": 15.88,
+     "mpg_recent": 36.3,
+     "glue": -0.28,
+     "mpg_season": 36.727,
      "counts_if_out": true
     },
     {
      "id": 1627734,
      "name": "Domantas Sabonis",
      "pos": "F-C",
-     "value": 15.925,
-     "mpg_recent": 30.5,
-     "glue": 0.273,
-     "mpg_season": 33.333,
+     "value": 15.25,
+     "mpg_recent": 30.0,
+     "glue": 0.235,
+     "mpg_season": 32.333,
      "counts_if_out": true
     },
     {
      "id": 1642875,
      "name": "Maxime Raynaud",
      "pos": "C",
-     "value": 14.145,
-     "mpg_recent": 29.9,
+     "value": 14.07,
+     "mpg_recent": 27.5,
      "glue": 0.083,
-     "mpg_season": 26.541,
+     "mpg_season": 13.0,
      "counts_if_out": true
     },
     {
@@ -4998,38 +4988,38 @@
      "pos": "G",
      "value": 13.825,
      "mpg_recent": 32.3,
-     "glue": -0.895,
+     "glue": -0.904,
      "mpg_season": 33.0,
-     "counts_if_out": true
-    },
-    {
-     "id": 1630173,
-     "name": "Precious Achiuwa",
-     "pos": "F",
-     "value": 8.96,
-     "mpg_recent": 19.1,
-     "glue": 0.393,
-     "mpg_season": 22.875,
      "counts_if_out": true
     },
     {
      "id": 1629631,
      "name": "De'Andre Hunter",
      "pos": "F-G",
-     "value": 8.43,
-     "mpg_recent": 36.7,
-     "glue": -0.615,
-     "mpg_season": 33.941,
+     "value": 9.685,
+     "mpg_recent": 37.0,
+     "glue": -0.628,
+     "mpg_season": 34.2,
+     "counts_if_out": true
+    },
+    {
+     "id": 1630173,
+     "name": "Precious Achiuwa",
+     "pos": "F",
+     "value": 9.065,
+     "mpg_recent": 19.9,
+     "glue": 0.316,
+     "mpg_season": 23.0,
      "counts_if_out": true
     },
     {
      "id": 1631099,
      "name": "Keegan Murray",
      "pos": "F",
-     "value": 7.59,
-     "mpg_recent": 33.5,
-     "glue": -0.14,
-     "mpg_season": 30.917,
+     "value": 7.46,
+     "mpg_recent": 33.1,
+     "glue": -0.19,
+     "mpg_season": 31.4,
      "counts_if_out": true
     },
     {
@@ -5038,7 +5028,7 @@
      "pos": "G",
      "value": 5.69,
      "mpg_recent": 16.9,
-     "glue": -0.515,
+     "glue": -0.524,
      "mpg_season": 18.571,
      "counts_if_out": true
     },
@@ -5046,10 +5036,10 @@
      "id": 1642928,
      "name": "Dylan Cardwell",
      "pos": "C",
-     "value": 5.64,
-     "mpg_recent": 13.2,
-     "glue": 0.805,
-     "mpg_season": 14.25,
+     "value": 5.53,
+     "mpg_recent": 12.2,
+     "glue": 0.823,
+     "mpg_season": 14.067,
      "counts_if_out": true
     },
     {
@@ -5066,30 +5056,30 @@
      "id": 1641778,
      "name": "Leaky Black",
      "pos": "F",
-     "value": 4.715,
-     "mpg_recent": 16.4,
-     "glue": 0.017,
-     "mpg_season": 19.0,
+     "value": 4.275,
+     "mpg_recent": 16.8,
+     "glue": 0.14,
+     "mpg_season": 18.412,
      "counts_if_out": true
     },
     {
      "id": 1631342,
      "name": "Daeqwon Plowden",
      "pos": "G-F",
-     "value": 4.295,
-     "mpg_recent": 8.5,
-     "glue": -0.296,
-     "mpg_season": 13.75,
+     "value": 3.925,
+     "mpg_recent": 9.4,
+     "glue": -0.355,
+     "mpg_season": 14.182,
      "counts_if_out": true
     },
     {
-     "id": 1643567,
-     "name": "Emanuel Sharp",
+     "id": 1629216,
+     "name": "Gabe Vincent",
      "pos": "G",
-     "value": 2.835,
-     "mpg_recent": 17.5,
-     "glue": 0.132,
-     "mpg_season": 17.944,
+     "value": 2.755,
+     "mpg_recent": 12.0,
+     "glue": -0.108,
+     "mpg_season": 11.8,
      "counts_if_out": true
     },
     {
@@ -5103,13 +5093,13 @@
      "counts_if_out": false
     },
     {
-     "id": 1629216,
-     "name": "Gabe Vincent",
+     "id": 1643567,
+     "name": "Emanuel Sharp",
      "pos": "G",
-     "value": 2.74,
-     "mpg_recent": 11.9,
-     "glue": -0.07,
-     "mpg_season": 8.0,
+     "value": 2.675,
+     "mpg_recent": 17.7,
+     "glue": 0.064,
+     "mpg_season": 17.762,
      "counts_if_out": true
     },
     {
@@ -5138,7 +5128,7 @@
      "pos": "F",
      "value": 0.033,
      "mpg_recent": 9.444,
-     "glue": -0.2,
+     "glue": -0.205,
      "mpg_season": 11.833,
      "counts_if_out": true
     }
@@ -5170,8 +5160,8 @@
      "pos": "F-C",
      "value": 29.865,
      "mpg_recent": 32.7,
-     "glue": 1.508,
-     "mpg_season": 30.75,
+     "glue": 1.479,
+     "mpg_season": 31.227,
      "counts_if_out": true
     },
     {
@@ -5180,8 +5170,8 @@
      "pos": "G",
      "value": 15.24,
      "mpg_recent": 30.1,
-     "glue": 0.145,
-     "mpg_season": 31.0,
+     "glue": 0.074,
+     "mpg_season": 31.211,
      "counts_if_out": true
     },
     {
@@ -5190,8 +5180,8 @@
      "pos": "G",
      "value": 14.64,
      "mpg_recent": 33.6,
-     "glue": -0.067,
-     "mpg_season": 30.524,
+     "glue": -0.042,
+     "mpg_season": 30.957,
      "counts_if_out": true
     },
     {
@@ -5210,8 +5200,8 @@
      "pos": "G-F",
      "value": 11.08,
      "mpg_recent": 32.4,
-     "glue": 0.027,
-     "mpg_season": 30.421,
+     "glue": 0.054,
+     "mpg_season": 30.773,
      "counts_if_out": true
     },
     {
@@ -5220,8 +5210,8 @@
      "pos": "G",
      "value": 10.86,
      "mpg_recent": 29.7,
-     "glue": 0.293,
-     "mpg_season": 28.778,
+     "glue": 0.177,
+     "mpg_season": 29.524,
      "counts_if_out": true
     },
     {
@@ -5230,8 +5220,8 @@
      "pos": "F",
      "value": 8.235,
      "mpg_recent": 29.6,
-     "glue": -0.265,
-     "mpg_season": 27.476,
+     "glue": -0.273,
+     "mpg_season": 27.542,
      "counts_if_out": true
     },
     {
@@ -5240,8 +5230,8 @@
      "pos": "F-G",
      "value": 7.215,
      "mpg_recent": 22.4,
-     "glue": -0.33,
-     "mpg_season": 24.35,
+     "glue": -0.365,
+     "mpg_season": 24.045,
      "counts_if_out": true
     },
     {
@@ -5250,8 +5240,8 @@
      "pos": "C-F",
      "value": 5.69,
      "mpg_recent": 15.3,
-     "glue": 0.139,
-     "mpg_season": 14.952,
+     "glue": 0.104,
+     "mpg_season": 15.042,
      "counts_if_out": true
     },
     {
@@ -5260,8 +5250,8 @@
      "pos": "F",
      "value": 3.63,
      "mpg_recent": 13.5,
-     "glue": -0.667,
-     "mpg_season": 15.875,
+     "glue": -0.694,
+     "mpg_season": 15.5,
      "counts_if_out": true
     },
     {
@@ -5270,8 +5260,8 @@
      "pos": "G",
      "value": 3.11,
      "mpg_recent": 11.8,
-     "glue": 0.331,
-     "mpg_season": 11.308,
+     "glue": 0.29,
+     "mpg_season": 11.133,
      "counts_if_out": true
     },
     {
@@ -5280,8 +5270,8 @@
      "pos": "F",
      "value": 3.0,
      "mpg_recent": 16.3,
-     "glue": -0.558,
-     "mpg_season": 13.0,
+     "glue": -0.522,
+     "mpg_season": 14.095,
      "counts_if_out": true
     },
     {
@@ -5301,7 +5291,7 @@
      "value": 1.938,
      "mpg_recent": 7.7,
      "glue": 0.0,
-     "mpg_season": 6.75,
+     "mpg_season": 6.923,
      "counts_if_out": true
     },
     {
@@ -5311,7 +5301,7 @@
      "value": 1.3,
      "mpg_recent": 5.8,
      "glue": 0.0,
-     "mpg_season": 7.667,
+     "mpg_season": 6.5,
      "counts_if_out": true
     },
     {
@@ -5372,8 +5362,8 @@
      "pos": "F-G",
      "value": 19.745,
      "mpg_recent": 36.3,
-     "glue": 0.228,
-     "mpg_season": 34.714,
+     "glue": 0.221,
+     "mpg_season": 34.933,
      "counts_if_out": true
     },
     {
@@ -5382,7 +5372,7 @@
      "pos": "F-G",
      "value": 14.39,
      "mpg_recent": 35.3,
-     "glue": -0.529,
+     "glue": -0.536,
      "mpg_season": 34.071,
      "counts_if_out": true
     },
@@ -5392,8 +5382,8 @@
      "pos": "G",
      "value": 14.125,
      "mpg_recent": 33.1,
-     "glue": -0.497,
-     "mpg_season": 32.412,
+     "glue": -0.525,
+     "mpg_season": 32.444,
      "counts_if_out": true
     },
     {
@@ -5402,8 +5392,8 @@
      "pos": "C",
      "value": 9.415,
      "mpg_recent": 26.9,
-     "glue": 0.694,
-     "mpg_season": 25.0,
+     "glue": 0.695,
+     "mpg_season": 25.421,
      "counts_if_out": true
     },
     {
@@ -5412,8 +5402,8 @@
      "pos": "F",
      "value": 8.455,
      "mpg_recent": 26.5,
-     "glue": 0.848,
-     "mpg_season": 23.824,
+     "glue": 0.846,
+     "mpg_season": 23.889,
      "counts_if_out": true
     },
     {
@@ -5422,8 +5412,8 @@
      "pos": "G",
      "value": 8.18,
      "mpg_recent": 32.2,
-     "glue": 0.079,
-     "mpg_season": 31.474,
+     "glue": 0.11,
+     "mpg_season": 31.048,
      "counts_if_out": true
     },
     {
@@ -5432,8 +5422,8 @@
      "pos": "G",
      "value": 7.765,
      "mpg_recent": 22.7,
-     "glue": -0.224,
-     "mpg_season": 22.947,
+     "glue": -0.255,
+     "mpg_season": 23.429,
      "counts_if_out": true
     },
     {
@@ -5443,7 +5433,7 @@
      "value": 6.635,
      "mpg_recent": 20.9,
      "glue": -0.5,
-     "mpg_season": 6.5,
+     "mpg_season": 10.0,
      "counts_if_out": true
     },
     {
@@ -5452,8 +5442,8 @@
      "pos": "F",
      "value": 6.63,
      "mpg_recent": 25.9,
-     "glue": 0.263,
-     "mpg_season": 18.053,
+     "glue": 0.197,
+     "mpg_season": 19.476,
      "counts_if_out": true
     },
     {
@@ -5462,8 +5452,8 @@
      "pos": "F",
      "value": 5.84,
      "mpg_recent": 20.5,
-     "glue": -0.457,
-     "mpg_season": 19.412,
+     "glue": -0.52,
+     "mpg_season": 20.211,
      "counts_if_out": true
     },
     {
@@ -5473,7 +5463,7 @@
      "value": 4.27,
      "mpg_recent": 7.8,
      "glue": 0.451,
-     "mpg_season": 7.2,
+     "mpg_season": 7.455,
      "counts_if_out": true
     },
     {
@@ -5483,7 +5473,7 @@
      "value": 3.975,
      "mpg_recent": 9.3,
      "glue": 0.634,
-     "mpg_season": 9.583,
+     "mpg_season": 9.357,
      "counts_if_out": true
     },
     {
@@ -5492,8 +5482,8 @@
      "pos": "G",
      "value": 3.235,
      "mpg_recent": 13.9,
-     "glue": 0.414,
-     "mpg_season": 12.688,
+     "glue": 0.408,
+     "mpg_season": 13.765,
      "counts_if_out": true
     },
     {
@@ -5513,7 +5503,7 @@
      "value": 1.5,
      "mpg_recent": 5.6,
      "glue": 0.0,
-     "mpg_season": 5.5,
+     "mpg_season": 7.0,
      "counts_if_out": true
     },
     {
@@ -5522,8 +5512,8 @@
      "pos": "C",
      "value": -2.5,
      "mpg_recent": 9.0,
-     "glue": null,
-     "mpg_season": null,
+     "glue": 0.0,
+     "mpg_season": 9.0,
      "counts_if_out": true
     }
    ]
@@ -5531,21 +5521,21 @@
   "UTA": {
    "id": 1610612762,
    "name": "Utah Jazz",
-   "elo": 1357.3,
+   "elo": 1374.0,
    "recent": {
-    "ORTG": 108.9413,
-    "DRTG": 109.8494,
-    "NET": -0.9081,
-    "PACE": 100.526,
-    "MARGIN": -0.9,
-    "EFG": 0.5618,
-    "TOV_PCT": 0.1802,
-    "ORB_PCT": 0.2536,
-    "FT_RATE": 0.2769,
-    "OPP_EFG": 0.5167,
-    "OPP_TOV_PCT": 0.1335,
-    "DRB_PCT": 0.7412,
-    "OPP_FT_RATE": 0.2941
+    "ORTG": 111.3425,
+    "DRTG": 108.8379,
+    "NET": 2.5045,
+    "PACE": 101.364,
+    "MARGIN": 2.6,
+    "EFG": 0.568,
+    "TOV_PCT": 0.1751,
+    "ORB_PCT": 0.2605,
+    "FT_RATE": 0.305,
+    "OPP_EFG": 0.5094,
+    "OPP_TOV_PCT": 0.1353,
+    "DRB_PCT": 0.7357,
+    "OPP_FT_RATE": 0.2958
    },
    "players": [
     {
@@ -5554,7 +5544,7 @@
      "pos": "F-C",
      "value": 16.115,
      "mpg_recent": 30.0,
-     "glue": -0.143,
+     "glue": -0.149,
      "mpg_season": 30.875,
      "counts_if_out": false
     },
@@ -5562,20 +5552,20 @@
      "id": 1641718,
      "name": "Keyonte George",
      "pos": "G",
-     "value": 14.83,
-     "mpg_recent": 36.0,
-     "glue": -0.477,
-     "mpg_season": 33.55,
+     "value": 14.77,
+     "mpg_recent": 36.2,
+     "glue": -0.513,
+     "mpg_season": 34.217,
      "counts_if_out": true
     },
     {
      "id": 203994,
      "name": "Jusuf Nurki\u0107",
      "pos": "C",
-     "value": 14.32,
-     "mpg_recent": 24.3,
-     "glue": 0.95,
-     "mpg_season": 19.5,
+     "value": 14.035,
+     "mpg_recent": 23.1,
+     "glue": 0.955,
+     "mpg_season": 20.2,
      "counts_if_out": true
     },
     {
@@ -5592,80 +5582,70 @@
      "id": 1643408,
      "name": "Darryn Peterson",
      "pos": "G",
-     "value": 12.78,
-     "mpg_recent": 31.3,
-     "glue": -0.223,
-     "mpg_season": 30.524,
+     "value": 13.3,
+     "mpg_recent": 30.9,
+     "glue": -0.211,
+     "mpg_season": 31.125,
      "counts_if_out": true
     },
     {
      "id": 1642846,
      "name": "Ace Bailey",
      "pos": "F",
-     "value": 10.27,
-     "mpg_recent": 30.0,
-     "glue": -0.356,
-     "mpg_season": 30.238,
+     "value": 10.34,
+     "mpg_recent": 30.2,
+     "glue": -0.228,
+     "mpg_season": 30.792,
      "counts_if_out": true
     },
     {
      "id": 1629637,
      "name": "Jaxson Hayes",
      "pos": "C-F",
-     "value": 10.005,
-     "mpg_recent": 22.0,
-     "glue": 0.342,
-     "mpg_season": 23.412,
+     "value": 10.085,
+     "mpg_recent": 22.9,
+     "glue": 0.325,
+     "mpg_season": 23.8,
      "counts_if_out": true
     },
     {
      "id": 1641729,
      "name": "Brice Sensabaugh",
      "pos": "F",
-     "value": 8.235,
-     "mpg_recent": 24.7,
-     "glue": -0.321,
-     "mpg_season": 19.053,
+     "value": 8.49,
+     "mpg_recent": 25.1,
+     "glue": -0.259,
+     "mpg_season": 20.818,
      "counts_if_out": true
     },
     {
      "id": 1628964,
      "name": "Mo Bamba",
      "pos": "C",
-     "value": 7.88,
-     "mpg_recent": 22.1,
-     "glue": 0.424,
-     "mpg_season": 20.25,
-     "counts_if_out": true
-    },
-    {
-     "id": 1630560,
-     "name": "Cam Thomas",
-     "pos": "G",
-     "value": 6.44,
-     "mpg_recent": 15.2,
-     "glue": -0.915,
-     "mpg_season": 21.513,
+     "value": 7.845,
+     "mpg_recent": 20.7,
+     "glue": 0.39,
+     "mpg_season": 19.294,
      "counts_if_out": true
     },
     {
      "id": 1642268,
      "name": "Isaiah Collier",
      "pos": "G",
-     "value": 6.225,
-     "mpg_recent": 13.7,
-     "glue": -0.506,
-     "mpg_season": 16.4,
+     "value": 6.595,
+     "mpg_recent": 14.3,
+     "glue": -0.464,
+     "mpg_season": 16.5,
      "counts_if_out": true
     },
     {
-     "id": 1642271,
-     "name": "Kyle Filipowski",
-     "pos": "C",
-     "value": 5.045,
-     "mpg_recent": 12.8,
-     "glue": 0.381,
-     "mpg_season": 10.077,
+     "id": 1630560,
+     "name": "Cam Thomas",
+     "pos": "G",
+     "value": 6.555,
+     "mpg_recent": 14.8,
+     "glue": -0.915,
+     "mpg_season": 16.333,
      "counts_if_out": true
     },
     {
@@ -5674,18 +5654,28 @@
      "pos": "G-F",
      "value": 4.645,
      "mpg_recent": 24.9,
-     "glue": -0.262,
+     "glue": -0.273,
      "mpg_season": 20.421,
+     "counts_if_out": true
+    },
+    {
+     "id": 1642271,
+     "name": "Kyle Filipowski",
+     "pos": "C",
+     "value": 4.355,
+     "mpg_recent": 12.9,
+     "glue": 0.365,
+     "mpg_season": 10.562,
      "counts_if_out": true
     },
     {
      "id": 1629006,
      "name": "Josh Okogie",
      "pos": "G",
-     "value": 3.225,
-     "mpg_recent": 16.9,
-     "glue": 0.238,
-     "mpg_season": 18.05,
+     "value": 3.5,
+     "mpg_recent": 15.5,
+     "glue": 0.247,
+     "mpg_season": 17.739,
      "counts_if_out": true
     },
     {
@@ -5694,8 +5684,8 @@
      "pos": "G",
      "value": 3.09,
      "mpg_recent": 19.7,
-     "glue": 0.214,
-     "mpg_season": 23.562,
+     "glue": 0.181,
+     "mpg_season": 22.353,
      "counts_if_out": true
     },
     {
@@ -5733,61 +5723,61 @@
   "WAS": {
    "id": 1610612764,
    "name": "Washington Wizards",
-   "elo": 1326.2,
+   "elo": 1338.7,
    "recent": {
-    "ORTG": 111.5314,
-    "DRTG": 119.0102,
-    "NET": -7.4787,
-    "PACE": 98.8814,
-    "MARGIN": -7.6,
-    "EFG": 0.5392,
-    "TOV_PCT": 0.1305,
-    "ORB_PCT": 0.2249,
-    "FT_RATE": 0.2932,
-    "OPP_EFG": 0.5671,
-    "OPP_TOV_PCT": 0.1179,
-    "DRB_PCT": 0.727,
-    "OPP_FT_RATE": 0.2561
+    "ORTG": 111.3299,
+    "DRTG": 118.1596,
+    "NET": -6.8297,
+    "PACE": 98.974,
+    "MARGIN": -6.9,
+    "EFG": 0.5407,
+    "TOV_PCT": 0.1264,
+    "ORB_PCT": 0.2182,
+    "FT_RATE": 0.3043,
+    "OPP_EFG": 0.5681,
+    "OPP_TOV_PCT": 0.1209,
+    "DRB_PCT": 0.734,
+    "OPP_FT_RATE": 0.239
    },
    "players": [
     {
      "id": 203076,
      "name": "Anthony Davis",
      "pos": "F-C",
-     "value": 20.54,
-     "mpg_recent": 35.7,
-     "glue": 0.499,
-     "mpg_season": 34.0,
+     "value": 21.47,
+     "mpg_recent": 36.3,
+     "glue": 0.512,
+     "mpg_season": 34.65,
      "counts_if_out": true
     },
     {
      "id": 1629027,
      "name": "Trae Young",
      "pos": "G",
-     "value": 14.815,
-     "mpg_recent": 32.6,
-     "glue": -0.589,
-     "mpg_season": 34.5,
+     "value": 14.49,
+     "mpg_recent": 31.6,
+     "glue": -0.553,
+     "mpg_season": 34.174,
      "counts_if_out": true
     },
     {
      "id": 1642273,
      "name": "Kyshawn George",
      "pos": "F",
-     "value": 13.615,
-     "mpg_recent": 33.6,
-     "glue": 0.09,
-     "mpg_season": 33.85,
+     "value": 13.485,
+     "mpg_recent": 34.8,
+     "glue": -0.008,
+     "mpg_season": 33.826,
      "counts_if_out": true
     },
     {
      "id": 1643407,
      "name": "AJ Dybantsa",
      "pos": "F",
-     "value": 12.106,
-     "mpg_recent": 35.9,
-     "glue": 0.093,
-     "mpg_season": 34.5,
+     "value": 12.284,
+     "mpg_recent": 35.0,
+     "glue": 0.046,
+     "mpg_season": 34.474,
      "counts_if_out": true
     },
     {
@@ -5804,10 +5794,10 @@
      "id": 1642259,
      "name": "Alex Sarr",
      "pos": "C",
-     "value": 9.61,
-     "mpg_recent": 27.3,
-     "glue": 0.419,
-     "mpg_season": 26.579,
+     "value": 9.23,
+     "mpg_recent": 24.8,
+     "glue": 0.526,
+     "mpg_season": 26.091,
      "counts_if_out": true
     },
     {
@@ -5844,20 +5834,20 @@
      "id": 1641731,
      "name": "Bilal Coulibaly",
      "pos": "G",
-     "value": 5.125,
-     "mpg_recent": 23.5,
-     "glue": -0.21,
-     "mpg_season": 24.895,
+     "value": 5.03,
+     "mpg_recent": 23.0,
+     "glue": -0.263,
+     "mpg_season": 24.591,
      "counts_if_out": true
     },
     {
      "id": 1642848,
      "name": "Tre Johnson",
      "pos": "G",
-     "value": 4.61,
-     "mpg_recent": 16.9,
-     "glue": -0.789,
-     "mpg_season": 21.312,
+     "value": 4.255,
+     "mpg_recent": 15.5,
+     "glue": -0.735,
+     "mpg_season": 20.789,
      "counts_if_out": true
     },
     {
@@ -5866,7 +5856,7 @@
      "pos": "G",
      "value": 3.915,
      "mpg_recent": 12.1,
-     "glue": -0.535,
+     "glue": -0.545,
      "mpg_season": 16.882,
      "counts_if_out": true
     },
@@ -5876,8 +5866,18 @@
      "pos": "C",
      "value": 3.43,
      "mpg_recent": 9.8,
-     "glue": 0.356,
-     "mpg_season": 12.65,
+     "glue": 0.314,
+     "mpg_season": 12.409,
+     "counts_if_out": true
+    },
+    {
+     "id": 203114,
+     "name": "Khris Middleton",
+     "pos": "F",
+     "value": 2.89,
+     "mpg_recent": 15.3,
+     "glue": -0.54,
+     "mpg_season": 15.714,
      "counts_if_out": true
     },
     {
@@ -5891,23 +5891,13 @@
      "counts_if_out": false
     },
     {
-     "id": 203114,
-     "name": "Khris Middleton",
-     "pos": "F",
-     "value": 2.615,
-     "mpg_recent": 14.6,
-     "glue": -0.538,
-     "mpg_season": 15.917,
-     "counts_if_out": true
-    },
-    {
      "id": 1642860,
      "name": "Will Riley",
      "pos": "F",
-     "value": 1.76,
-     "mpg_recent": 10.5,
-     "glue": -0.628,
-     "mpg_season": 10.091,
+     "value": 2.24,
+     "mpg_recent": 12.4,
+     "glue": -0.64,
+     "mpg_season": 12.143,
      "counts_if_out": true
     },
     {
@@ -5917,7 +5907,7 @@
      "value": 0.9,
      "mpg_recent": 5.1,
      "glue": -0.647,
-     "mpg_season": 5.833,
+     "mpg_season": 5.286,
      "counts_if_out": true
     },
     {

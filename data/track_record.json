@@ -1,38 +1,143 @@
 {
- "updated": "2026-12-06T23:00:12+00:00",
- "n": 329,
- "accuracy": 0.6231,
- "log_loss": 0.6305,
- "brier": 0.2211,
- "margin_mae": 11.28,
- "band_coverage": 0.8875,
+ "updated": "2026-12-07T13:01:47+00:00",
+ "n": 336,
+ "accuracy": 0.622,
+ "log_loss": 0.6301,
+ "brier": 0.2209,
+ "margin_mae": 11.23,
+ "band_coverage": 0.8869,
  "buckets": [
   {
    "bucket": "50-60%",
-   "games": 87,
+   "games": 89,
    "predicted": 0.548,
-   "actual": 0.483
+   "actual": 0.472
   },
   {
    "bucket": "60-70%",
-   "games": 114,
-   "predicted": 0.651,
-   "actual": 0.561
+   "games": 115,
+   "predicted": 0.65,
+   "actual": 0.565
   },
   {
    "bucket": "70-80%",
-   "games": 78,
-   "predicted": 0.744,
-   "actual": 0.718
+   "games": 81,
+   "predicted": 0.745,
+   "actual": 0.716
   },
   {
    "bucket": "80-100%",
-   "games": 50,
+   "games": 51,
    "predicted": 0.843,
-   "actual": 0.86
+   "actual": 0.863
   }
  ],
  "games": [
+  {
+   "date": "2026-12-06",
+   "game_id": "0022601211",
+   "away": "SAC",
+   "home": "DEN",
+   "home_win_prob": 0.831,
+   "home_won": 1,
+   "pick": "DEN",
+   "confidence": 0.831,
+   "correct": 1,
+   "proj": "110-123",
+   "final": "102-115",
+   "margin_err": -0.2,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-06",
+   "game_id": "0022601210",
+   "away": "LAL",
+   "home": "OKC",
+   "home_win_prob": 0.508,
+   "home_won": 0,
+   "pick": "OKC",
+   "confidence": 0.508,
+   "correct": 0,
+   "proj": "114-114",
+   "final": "117-113",
+   "margin_err": -4.1,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-06",
+   "game_id": "0022601209",
+   "away": "LAC",
+   "home": "MIN",
+   "home_win_prob": 0.717,
+   "home_won": 1,
+   "pick": "MIN",
+   "confidence": 0.717,
+   "correct": 1,
+   "proj": "107-114",
+   "final": "104-105",
+   "margin_err": -6.7,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-06",
+   "game_id": "0022601208",
+   "away": "WAS",
+   "home": "NYK",
+   "home_win_prob": 0.768,
+   "home_won": 0,
+   "pick": "NYK",
+   "confidence": 0.768,
+   "correct": 0,
+   "proj": "107-117",
+   "final": "115-112",
+   "margin_err": -12.9,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-06",
+   "game_id": "0022601207",
+   "away": "ORL",
+   "home": "CLE",
+   "home_win_prob": 0.57,
+   "home_won": 0,
+   "pick": "CLE",
+   "confidence": 0.57,
+   "correct": 0,
+   "proj": "113-115",
+   "final": "118-105",
+   "margin_err": -15.2,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-06",
+   "game_id": "0022601206",
+   "away": "MIL",
+   "home": "UTA",
+   "home_win_prob": 0.609,
+   "home_won": 1,
+   "pick": "UTA",
+   "confidence": 0.609,
+   "correct": 1,
+   "proj": "113-117",
+   "final": "109-136",
+   "margin_err": 23.4,
+   "in_band": 0
+  },
+  {
+   "date": "2026-12-06",
+   "game_id": "0022601205",
+   "away": "PHX",
+   "home": "HOU",
+   "home_win_prob": 0.785,
+   "home_won": 1,
+   "pick": "HOU",
+   "confidence": 0.785,
+   "correct": 1,
+   "proj": "111-121",
+   "final": "110-121",
+   "margin_err": 0.2,
+   "in_band": 1
+  },
   {
    "date": "2026-12-05",
    "game_id": "0022601204",
