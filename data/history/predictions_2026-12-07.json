@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:18:27+00:00",
+ "generated_at": "2026-12-07T23:00:53+00:00",
  "date": "2026-12-07",
  "ratings_through": "2026-12-06",
  "unmatched_injuries": [],
@@ -56,19 +56,13 @@
    ],
    "injuries_away": [
     {
-     "name": "Pelle Larsson",
-     "status": "Day-To-Day",
-     "note": "Larsson (ankle) has been upgraded to probable for Monday's game against the Pacers.",
-     "out": false
-    },
-    {
      "name": "Giannis Antetokounmpo",
      "status": "Day-To-Day",
-     "note": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
+     "note": "Antetokounmpo (toe) is listed as doubtful for Monday's game against the Pacers.",
      "out": false
     }
    ],
-   "predicted_at": "2026-12-07T21:18:27+00:00"
+   "predicted_at": "2026-12-07T23:00:53+00:00"
   },
   {
    "game_id": "0022601213",
@@ -102,15 +96,15 @@
    "rest_away": 5,
    "injuries_home": [
     {
-     "name": "Trayce Jackson-Davis",
+     "name": "RJ Barrett",
      "status": "Out",
-     "note": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
+     "note": "Barrett is listed as doubtful for Monday's game against the Hornets.",
      "out": true
     },
     {
-     "name": "RJ Barrett",
+     "name": "Trayce Jackson-Davis",
      "status": "Out",
-     "note": "Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+     "note": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
      "out": true
     },
     {
@@ -134,7 +128,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-07T21:18:27+00:00"
+   "predicted_at": "2026-12-07T23:00:53+00:00"
   },
   {
    "game_id": "0022601214",
@@ -194,7 +188,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-07T21:18:27+00:00"
+   "predicted_at": "2026-12-07T23:00:53+00:00"
   },
   {
    "game_id": "0022601215",
@@ -278,7 +272,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-07T21:18:27+00:00"
+   "predicted_at": "2026-12-07T23:00:53+00:00"
   }
  ]
 }
