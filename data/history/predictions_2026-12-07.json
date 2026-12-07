@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T17:20:52+00:00",
+ "generated_at": "2026-12-07T20:10:21+00:00",
  "date": "2026-12-07",
  "ratings_through": "2026-12-06",
  "unmatched_injuries": [],
@@ -68,7 +68,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-07T17:20:52+00:00"
+   "predicted_at": "2026-12-07T20:10:21+00:00"
   },
   {
    "game_id": "0022601213",
@@ -134,7 +134,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-07T17:20:52+00:00"
+   "predicted_at": "2026-12-07T20:10:21+00:00"
   },
   {
    "game_id": "0022601214",
@@ -170,7 +170,7 @@
     {
      "name": "Norman Powell",
      "status": "Out",
-     "note": "Powell (hamstring) is listed as doubtful for Monday's game against the Nets.",
+     "note": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
      "out": true
     },
     {
@@ -181,12 +181,6 @@
     }
    ],
    "injuries_away": [
-    {
-     "name": "Egor D\u00ebmin",
-     "status": "Day-To-Day",
-     "note": "Demin (back) is listed as probable for Monday's game against the Bulls.",
-     "out": false
-    },
     {
      "name": "Moritz Wagner",
      "status": "Out",
@@ -200,7 +194,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-07T17:20:52+00:00"
+   "predicted_at": "2026-12-07T20:10:21+00:00"
   },
   {
    "game_id": "0022601215",
@@ -212,38 +206,38 @@
    "neutral": false,
    "home_name": "New Orleans Pelicans",
    "away_name": "Golden State Warriors",
-   "home_win_prob": 0.6091,
-   "home_pts": 112.6,
-   "away_pts": 109.0,
+   "home_win_prob": 0.5805,
+   "home_pts": 111.9,
+   "away_pts": 109.3,
    "margin_pct": {
-    "5": -19.3,
-    "25": -5.5,
-    "50": 3.8,
-    "75": 12.9,
-    "95": 25.9
+    "5": -20.3,
+    "25": -6.5,
+    "50": 2.8,
+    "75": 11.9,
+    "95": 24.8
    },
-   "total_mean": 221.7,
+   "total_mean": 221.3,
    "total_pct": {
-    "5": 191.9,
-    "25": 209.4,
-    "50": 221.7,
-    "75": 233.9,
-    "95": 251.4
+    "5": 191.5,
+    "25": 209.1,
+    "50": 221.4,
+    "75": 233.6,
+    "95": 251.0
    },
    "rest_home": 5,
    "rest_away": 6,
    "injuries_home": [
     {
-     "name": "Bennedict Mathurin",
-     "status": "Day-To-Day",
-     "note": "Mathurin (foot) is questionable to play in Monday's game against the Warriors.",
-     "out": false
+     "name": "Karlo Matkovi\u0107",
+     "status": "Out",
+     "note": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
+     "out": true
     },
     {
-     "name": "Karlo Matkovi\u0107",
-     "status": "Day-To-Day",
-     "note": "Matkovic (Achilles) is listed as probable for Monday's game against the Warriors.",
-     "out": false
+     "name": "Bennedict Mathurin",
+     "status": "Out",
+     "note": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
+     "out": true
     },
     {
      "name": "Julian Reese",
@@ -284,7 +278,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-07T17:20:52+00:00"
+   "predicted_at": "2026-12-07T20:10:21+00:00"
   }
  ]
 }
