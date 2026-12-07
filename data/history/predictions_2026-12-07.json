@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T13:01:47+00:00",
+ "generated_at": "2026-12-07T15:13:47+00:00",
  "date": "2026-12-07",
  "ratings_through": "2026-12-06",
  "unmatched_injuries": [],
@@ -68,7 +68,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-07T13:01:47+00:00"
+   "predicted_at": "2026-12-07T15:13:47+00:00"
   },
   {
    "game_id": "0022601213",
@@ -134,7 +134,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-07T13:01:47+00:00"
+   "predicted_at": "2026-12-07T15:13:47+00:00"
   },
   {
    "game_id": "0022601214",
@@ -200,7 +200,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-07T13:01:47+00:00"
+   "predicted_at": "2026-12-07T15:13:47+00:00"
   },
   {
    "game_id": "0022601215",
@@ -212,23 +212,23 @@
    "neutral": false,
    "home_name": "New Orleans Pelicans",
    "away_name": "Golden State Warriors",
-   "home_win_prob": 0.6054,
-   "home_pts": 112.5,
+   "home_win_prob": 0.6091,
+   "home_pts": 112.6,
    "away_pts": 109.0,
    "margin_pct": {
-    "5": -19.5,
-    "25": -5.6,
-    "50": 3.6,
-    "75": 12.8,
-    "95": 25.7
+    "5": -19.3,
+    "25": -5.5,
+    "50": 3.8,
+    "75": 12.9,
+    "95": 25.9
    },
-   "total_mean": 221.6,
+   "total_mean": 221.7,
    "total_pct": {
-    "5": 191.8,
+    "5": 191.9,
     "25": 209.4,
     "50": 221.7,
     "75": 233.9,
-    "95": 251.3
+    "95": 251.4
    },
    "rest_home": 5,
    "rest_away": 6,
@@ -254,6 +254,12 @@
    ],
    "injuries_away": [
     {
+     "name": "Gary Payton II",
+     "status": "Out",
+     "note": "Payton accumulated two points (1-2 FG, 0-1 3Pt), three steals, one rebound and one assist in 24 minutes during Thursday's 126-98 loss to the Grizzlies.",
+     "out": true
+    },
+    {
      "name": "Stephen Curry",
      "status": "Out",
      "note": "Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports.",
@@ -278,7 +284,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-07T13:01:47+00:00"
+   "predicted_at": "2026-12-07T15:13:47+00:00"
   }
  ]
 }
