@@ -1,271 +1,158 @@
 {
- "generated_at": "2026-12-07T23:00:53+00:00",
- "date": "2026-12-07",
- "ratings_through": "2026-12-06",
+ "generated_at": "2026-12-08T13:11:43+00:00",
+ "date": "2026-12-08",
+ "ratings_through": "2026-12-07",
  "unmatched_injuries": [],
  "games": [
   {
-   "game_id": "0022601212",
-   "tip_utc": "2026-12-08T00:00:00Z",
+   "game_id": "0022601229",
+   "tip_utc": "2026-12-09T00:00:00Z",
    "tip_et": "7:00 pm ET",
-   "arena": "Gainbridge Fieldhouse, Indianapolis",
-   "home": "IND",
-   "away": "MIA",
+   "arena": "State Farm Arena, Atlanta",
+   "home": "ATL",
+   "away": "BOS",
    "neutral": false,
-   "home_name": "Indiana Pacers",
-   "away_name": "Miami Heat",
-   "home_win_prob": 0.3483,
-   "home_pts": 115.4,
-   "away_pts": 120.8,
+   "home_name": "Atlanta Hawks",
+   "away_name": "Boston Celtics",
+   "home_win_prob": 0.5018,
+   "home_pts": 108.5,
+   "away_pts": 108.7,
    "margin_pct": {
-    "5": -28.3,
-    "25": -14.5,
-    "50": -5.2,
-    "75": 3.9,
-    "95": 16.9
+    "5": -23.1,
+    "25": -9.2,
+    "50": 0.1,
+    "75": 9.2,
+    "95": 22.1
    },
-   "total_mean": 236.3,
+   "total_mean": 217.3,
    "total_pct": {
-    "5": 206.5,
-    "25": 224.1,
-    "50": 236.4,
-    "75": 248.6,
-    "95": 266.0
+    "5": 187.5,
+    "25": 205.1,
+    "50": 217.4,
+    "75": 229.6,
+    "95": 247.0
    },
-   "rest_home": 5,
+   "rest_home": 4,
+   "rest_away": 3,
+   "injuries_home": [
+    {
+     "name": "Luguentz Dort",
+     "status": "Out",
+     "note": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days.",
+     "out": true
+    },
+    {
+     "name": "Asa Newell",
+     "status": "Out",
+     "note": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",
+     "out": true
+    },
+    {
+     "name": "CJ McCollum",
+     "status": "Out",
+     "note": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",
+     "out": true
+    },
+    {
+     "name": "Mouhamed Gueye",
+     "status": "Out",
+     "note": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
+     "out": true
+    },
+    {
+     "name": "Henri Veesaar",
+     "status": "Out",
+     "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
+     "out": true
+    }
+   ],
+   "injuries_away": []
+  },
+  {
+   "game_id": "0022601230",
+   "tip_utc": "2026-12-09T02:30:00Z",
+   "tip_et": "9:30 pm ET",
+   "arena": "FedExForum, Memphis",
+   "home": "MEM",
+   "away": "SAS",
+   "neutral": false,
+   "home_name": "Memphis Grizzlies",
+   "away_name": "San Antonio Spurs",
+   "home_win_prob": 0.3324,
+   "home_pts": 107.8,
+   "away_pts": 113.8,
+   "margin_pct": {
+    "5": -29.0,
+    "25": -15.1,
+    "50": -5.8,
+    "75": 3.3,
+    "95": 16.2
+   },
+   "total_mean": 221.7,
+   "total_pct": {
+    "5": 191.9,
+    "25": 209.5,
+    "50": 221.8,
+    "75": 234.0,
+    "95": 251.4
+   },
+   "rest_home": 3,
    "rest_away": 4,
    "injuries_home": [
     {
-     "name": "Johnny Furphy",
-     "status": "Out",
-     "note": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
-     "out": true
-    },
-    {
-     "name": "Quenton Jackson",
-     "status": "Out",
-     "note": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
-     "out": true
-    },
-    {
-     "name": "Ben Sheppard",
-     "status": "Out",
-     "note": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
-     "out": true
-    }
-   ],
-   "injuries_away": [
-    {
-     "name": "Giannis Antetokounmpo",
+     "name": "Cedric Coward",
      "status": "Day-To-Day",
-     "note": "Antetokounmpo (toe) is listed as doubtful for Monday's game against the Pacers.",
-     "out": false
-    }
-   ]
-  },
-  {
-   "game_id": "0022601213",
-   "tip_utc": "2026-12-08T00:30:00Z",
-   "tip_et": "7:30 pm ET",
-   "arena": "Scotiabank Arena, Toronto",
-   "home": "TOR",
-   "away": "CHA",
-   "neutral": false,
-   "home_name": "Toronto Raptors",
-   "away_name": "Charlotte Hornets",
-   "home_win_prob": 0.6268,
-   "home_pts": 109.5,
-   "away_pts": 105.3,
-   "margin_pct": {
-    "5": -18.7,
-    "25": -4.8,
-    "50": 4.5,
-    "75": 13.6,
-    "95": 26.5
-   },
-   "total_mean": 214.9,
-   "total_pct": {
-    "5": 185.1,
-    "25": 202.7,
-    "50": 215.0,
-    "75": 227.2,
-    "95": 244.6
-   },
-   "rest_home": 5,
-   "rest_away": 5,
-   "injuries_home": [
-    {
-     "name": "RJ Barrett",
-     "status": "Out",
-     "note": "Barrett is listed as doubtful for Monday's game against the Hornets.",
-     "out": true
-    },
-    {
-     "name": "Trayce Jackson-Davis",
-     "status": "Out",
-     "note": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
-     "out": true
-    },
-    {
-     "name": "Kawhi Leonard",
-     "status": "Out",
-     "note": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
-     "out": true
-    }
-   ],
-   "injuries_away": [
-    {
-     "name": "Coby White",
-     "status": "Day-To-Day",
-     "note": "White (back) is listed as questionable for Monday's game in Toronto.",
+     "note": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
      "out": false
     },
     {
-     "name": "Kon Knueppel",
+     "name": "Jerami Grant",
      "status": "Out",
-     "note": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
-     "out": true
-    }
-   ]
-  },
-  {
-   "game_id": "0022601214",
-   "tip_utc": "2026-12-08T01:00:00Z",
-   "tip_et": "8:00 pm ET",
-   "arena": "United Center, Chicago",
-   "home": "CHI",
-   "away": "BKN",
-   "neutral": false,
-   "home_name": "Chicago Bulls",
-   "away_name": "Brooklyn Nets",
-   "home_win_prob": 0.6186,
-   "home_pts": 118.1,
-   "away_pts": 114.1,
-   "margin_pct": {
-    "5": -19.0,
-    "25": -5.1,
-    "50": 4.1,
-    "75": 13.3,
-    "95": 26.2
-   },
-   "total_mean": 232.4,
-   "total_pct": {
-    "5": 202.5,
-    "25": 220.1,
-    "50": 232.4,
-    "75": 244.6,
-    "95": 262.0
-   },
-   "rest_home": 4,
-   "rest_away": 5,
-   "injuries_home": [
-    {
-     "name": "Norman Powell",
-     "status": "Out",
-     "note": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
+     "note": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
      "out": true
     },
     {
-     "name": "Caleb Wilson",
+     "name": "Scotty Pippen Jr.",
      "status": "Out",
-     "note": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
-     "out": true
-    }
-   ],
-   "injuries_away": [
-    {
-     "name": "Moritz Wagner",
-     "status": "Out",
-     "note": "Wagner (knee) has been ruled out for Monday's game against the Bulls.",
+     "note": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
      "out": true
     },
     {
-     "name": "Nolan Traore",
-     "status": "Out",
-     "note": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
-     "out": true
-    }
-   ]
-  },
-  {
-   "game_id": "0022601215",
-   "tip_utc": "2026-12-08T01:00:00Z",
-   "tip_et": "8:00 pm ET",
-   "arena": "Smoothie King Center, New Orleans",
-   "home": "NOP",
-   "away": "GSW",
-   "neutral": false,
-   "home_name": "New Orleans Pelicans",
-   "away_name": "Golden State Warriors",
-   "home_win_prob": 0.5805,
-   "home_pts": 111.9,
-   "away_pts": 109.3,
-   "margin_pct": {
-    "5": -20.3,
-    "25": -6.5,
-    "50": 2.8,
-    "75": 11.9,
-    "95": 24.8
-   },
-   "total_mean": 221.3,
-   "total_pct": {
-    "5": 191.5,
-    "25": 209.1,
-    "50": 221.4,
-    "75": 233.6,
-    "95": 251.0
-   },
-   "rest_home": 5,
-   "rest_away": 6,
-   "injuries_home": [
-    {
-     "name": "Karlo Matkovi\u0107",
-     "status": "Out",
-     "note": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
-     "out": true
-    },
-    {
-     "name": "Bennedict Mathurin",
-     "status": "Out",
-     "note": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
-     "out": true
-    },
-    {
-     "name": "Julian Reese",
+     "name": "Ty Jerome",
      "status": "Day-To-Day",
-     "note": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
+     "note": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
      "out": false
+    },
+    {
+     "name": "Cameron Boozer",
+     "status": "Out",
+     "note": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
+     "out": true
+    },
+    {
+     "name": "GG Jackson",
+     "status": "Out",
+     "note": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.",
+     "out": true
+    },
+    {
+     "name": "Richie Saunders",
+     "status": "Out",
+     "note": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
+     "out": true
     }
    ],
    "injuries_away": [
     {
-     "name": "Gary Payton II",
+     "name": "Tobias Harris",
      "status": "Out",
-     "note": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
+     "note": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
      "out": true
     },
     {
-     "name": "Stephen Curry",
+     "name": "Jayden Quaintance",
      "status": "Out",
-     "note": "Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports.",
-     "out": true
-    },
-    {
-     "name": "Kristaps Porzi\u0146\u0123is",
-     "status": "Out",
-     "note": "Porzingis announced on his social media that he's stepping away from basketball.",
-     "out": true
-    },
-    {
-     "name": "Moses Moody",
-     "status": "Out",
-     "note": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
-     "out": true
-    },
-    {
-     "name": "Jimmy Butler III",
-     "status": "Out",
-     "note": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
+     "note": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
      "out": true
     }
    ]

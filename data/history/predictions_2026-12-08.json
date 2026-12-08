@@ -1,0 +1,163 @@
+{
+ "generated_at": "2026-12-08T13:11:43+00:00",
+ "date": "2026-12-08",
+ "ratings_through": "2026-12-07",
+ "unmatched_injuries": [],
+ "games": [
+  {
+   "game_id": "0022601229",
+   "tip_utc": "2026-12-09T00:00:00Z",
+   "tip_et": "7:00 pm ET",
+   "arena": "State Farm Arena, Atlanta",
+   "home": "ATL",
+   "away": "BOS",
+   "neutral": false,
+   "home_name": "Atlanta Hawks",
+   "away_name": "Boston Celtics",
+   "home_win_prob": 0.5018,
+   "home_pts": 108.5,
+   "away_pts": 108.7,
+   "margin_pct": {
+    "5": -23.1,
+    "25": -9.2,
+    "50": 0.1,
+    "75": 9.2,
+    "95": 22.1
+   },
+   "total_mean": 217.3,
+   "total_pct": {
+    "5": 187.5,
+    "25": 205.1,
+    "50": 217.4,
+    "75": 229.6,
+    "95": 247.0
+   },
+   "rest_home": 4,
+   "rest_away": 3,
+   "injuries_home": [
+    {
+     "name": "Luguentz Dort",
+     "status": "Out",
+     "note": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days.",
+     "out": true
+    },
+    {
+     "name": "Asa Newell",
+     "status": "Out",
+     "note": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",
+     "out": true
+    },
+    {
+     "name": "CJ McCollum",
+     "status": "Out",
+     "note": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",
+     "out": true
+    },
+    {
+     "name": "Mouhamed Gueye",
+     "status": "Out",
+     "note": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
+     "out": true
+    },
+    {
+     "name": "Henri Veesaar",
+     "status": "Out",
+     "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
+     "out": true
+    }
+   ],
+   "injuries_away": [],
+   "predicted_at": "2026-12-08T13:11:43+00:00"
+  },
+  {
+   "game_id": "0022601230",
+   "tip_utc": "2026-12-09T02:30:00Z",
+   "tip_et": "9:30 pm ET",
+   "arena": "FedExForum, Memphis",
+   "home": "MEM",
+   "away": "SAS",
+   "neutral": false,
+   "home_name": "Memphis Grizzlies",
+   "away_name": "San Antonio Spurs",
+   "home_win_prob": 0.3324,
+   "home_pts": 107.8,
+   "away_pts": 113.8,
+   "margin_pct": {
+    "5": -29.0,
+    "25": -15.1,
+    "50": -5.8,
+    "75": 3.3,
+    "95": 16.2
+   },
+   "total_mean": 221.7,
+   "total_pct": {
+    "5": 191.9,
+    "25": 209.5,
+    "50": 221.8,
+    "75": 234.0,
+    "95": 251.4
+   },
+   "rest_home": 3,
+   "rest_away": 4,
+   "injuries_home": [
+    {
+     "name": "Cedric Coward",
+     "status": "Day-To-Day",
+     "note": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
+     "out": false
+    },
+    {
+     "name": "Jerami Grant",
+     "status": "Out",
+     "note": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
+     "out": true
+    },
+    {
+     "name": "Scotty Pippen Jr.",
+     "status": "Out",
+     "note": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
+     "out": true
+    },
+    {
+     "name": "Ty Jerome",
+     "status": "Day-To-Day",
+     "note": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
+     "out": false
+    },
+    {
+     "name": "Cameron Boozer",
+     "status": "Out",
+     "note": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
+     "out": true
+    },
+    {
+     "name": "GG Jackson",
+     "status": "Out",
+     "note": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.",
+     "out": true
+    },
+    {
+     "name": "Richie Saunders",
+     "status": "Out",
+     "note": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
+     "out": true
+    }
+   ],
+   "injuries_away": [
+    {
+     "name": "Tobias Harris",
+     "status": "Out",
+     "note": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
+     "out": true
+    },
+    {
+     "name": "Jayden Quaintance",
+     "status": "Out",
+     "note": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
+     "out": true
+    }
+   ],
+   "predicted_at": "2026-12-08T13:11:43+00:00"
+  }
+ ]
+}

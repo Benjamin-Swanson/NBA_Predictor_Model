@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-07T23:00:53+00:00",
- "n": 336,
- "accuracy": 0.622,
- "log_loss": 0.6301,
- "brier": 0.2209,
- "margin_mae": 11.23,
- "band_coverage": 0.8869,
+ "updated": "2026-12-08T13:11:43+00:00",
+ "n": 340,
+ "accuracy": 0.6176,
+ "log_loss": 0.6326,
+ "brier": 0.2221,
+ "margin_mae": 11.3,
+ "band_coverage": 0.8824,
  "buckets": [
   {
    "bucket": "50-60%",
-   "games": 89,
+   "games": 90,
    "predicted": 0.548,
-   "actual": 0.472
+   "actual": 0.467
   },
   {
    "bucket": "60-70%",
-   "games": 115,
+   "games": 118,
    "predicted": 0.65,
-   "actual": 0.565
+   "actual": 0.559
   },
   {
    "bucket": "70-80%",
@@ -33,6 +33,66 @@
   }
  ],
  "games": [
+  {
+   "date": "2026-12-07",
+   "game_id": "0022601215",
+   "away": "GSW",
+   "home": "NOP",
+   "home_win_prob": 0.58,
+   "home_won": 0,
+   "pick": "NOP",
+   "confidence": 0.58,
+   "correct": 0,
+   "proj": "109-112",
+   "final": "120-119",
+   "margin_err": -3.6,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-07",
+   "game_id": "0022601214",
+   "away": "BKN",
+   "home": "CHI",
+   "home_win_prob": 0.619,
+   "home_won": 0,
+   "pick": "CHI",
+   "confidence": 0.619,
+   "correct": 0,
+   "proj": "114-118",
+   "final": "118-91",
+   "margin_err": -31.0,
+   "in_band": 0
+  },
+  {
+   "date": "2026-12-07",
+   "game_id": "0022601213",
+   "away": "CHA",
+   "home": "TOR",
+   "home_win_prob": 0.627,
+   "home_won": 1,
+   "pick": "TOR",
+   "confidence": 0.627,
+   "correct": 1,
+   "proj": "105-110",
+   "final": "111-117",
+   "margin_err": 1.8,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-07",
+   "game_id": "0022601212",
+   "away": "MIA",
+   "home": "IND",
+   "home_win_prob": 0.348,
+   "home_won": 1,
+   "pick": "MIA",
+   "confidence": 0.652,
+   "correct": 0,
+   "proj": "121-115",
+   "final": "110-138",
+   "margin_err": 33.4,
+   "in_band": 0
+  },
   {
    "date": "2026-12-06",
    "game_id": "0022601211",
