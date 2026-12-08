@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:33:55+00:00",
+ "generated_at": "2026-12-08T19:00:10+00:00",
  "date": "2026-12-08",
  "ratings_through": "2026-12-07",
  "unmatched_injuries": [],
@@ -78,27 +78,33 @@
    "neutral": false,
    "home_name": "Memphis Grizzlies",
    "away_name": "San Antonio Spurs",
-   "home_win_prob": 0.3324,
-   "home_pts": 107.8,
+   "home_win_prob": 0.3126,
+   "home_pts": 107.0,
    "away_pts": 113.8,
    "margin_pct": {
-    "5": -29.0,
-    "25": -15.1,
-    "50": -5.8,
-    "75": 3.3,
-    "95": 16.2
+    "5": -29.7,
+    "25": -15.8,
+    "50": -6.6,
+    "75": 2.6,
+    "95": 15.5
    },
-   "total_mean": 221.7,
+   "total_mean": 220.9,
    "total_pct": {
-    "5": 191.9,
-    "25": 209.5,
-    "50": 221.8,
-    "75": 234.0,
-    "95": 251.4
+    "5": 191.1,
+    "25": 208.6,
+    "50": 220.9,
+    "75": 233.1,
+    "95": 250.6
    },
    "rest_home": 3,
    "rest_away": 4,
    "injuries_home": [
+    {
+     "name": "Ty Jerome",
+     "status": "Out",
+     "note": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+     "out": true
+    },
     {
      "name": "Cedric Coward",
      "status": "Day-To-Day",
@@ -116,12 +122,6 @@
      "status": "Out",
      "note": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
      "out": true
-    },
-    {
-     "name": "Ty Jerome",
-     "status": "Day-To-Day",
-     "note": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
-     "out": false
     },
     {
      "name": "Cameron Boozer",
@@ -143,6 +143,12 @@
     }
    ],
    "injuries_away": [
+    {
+     "name": "Luke Kornet",
+     "status": "Out",
+     "note": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+     "out": true
+    },
     {
      "name": "Tobias Harris",
      "status": "Out",
