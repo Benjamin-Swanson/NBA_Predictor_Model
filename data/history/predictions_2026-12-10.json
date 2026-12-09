@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:00:14+00:00",
+ "generated_at": "2026-12-09T23:21:57+00:00",
  "date": "2026-12-10",
  "ratings_through": "2026-12-08",
  "unmatched_injuries": [],
@@ -44,9 +44,15 @@
    ],
    "injuries_away": [
     {
+     "name": "Jordan Clarkson",
+     "status": "Out",
+     "note": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
+     "out": true
+    },
+    {
      "name": "OG Anunoby",
      "status": "Day-To-Day",
-     "note": "Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of SportsNet New York.",
+     "note": "Anunoby (hamstring) is doubtful for Thursday's game against the Hornets.",
      "out": false
     },
     {
@@ -54,15 +60,9 @@
      "status": "Day-To-Day",
      "note": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
      "out": false
-    },
-    {
-     "name": "Jordan Clarkson",
-     "status": "Out",
-     "note": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
-     "out": true
     }
    ],
-   "predicted_at": "2026-12-09T17:00:14+00:00"
+   "predicted_at": "2026-12-09T23:21:57+00:00"
   },
   {
    "game_id": "0022601217",
@@ -74,23 +74,23 @@
    "neutral": false,
    "home_name": "Orlando Magic",
    "away_name": "Chicago Bulls",
-   "home_win_prob": 0.7872,
-   "home_pts": 115.9,
-   "away_pts": 105.0,
+   "home_win_prob": 0.7599,
+   "home_pts": 116.0,
+   "away_pts": 106.5,
    "margin_pct": {
-    "5": -12.0,
-    "25": 1.8,
-    "50": 11.1,
-    "75": 20.2,
-    "95": 33.2
+    "5": -13.4,
+    "25": 0.5,
+    "50": 9.7,
+    "75": 18.9,
+    "95": 31.8
    },
-   "total_mean": 221.1,
+   "total_mean": 222.6,
    "total_pct": {
-    "5": 191.3,
-    "25": 208.8,
-    "50": 221.1,
-    "75": 233.3,
-    "95": 250.8
+    "5": 192.8,
+    "25": 210.4,
+    "50": 222.7,
+    "75": 234.9,
+    "95": 252.3
    },
    "rest_home": 4,
    "rest_away": 3,
@@ -124,14 +124,8 @@
     {
      "name": "Josh Giddey",
      "status": "Day-To-Day",
-     "note": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
+     "note": "Giddey (hamstring) is probable for Thursday's game against Orlando.",
      "out": false
-    },
-    {
-     "name": "Norman Powell",
-     "status": "Out",
-     "note": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
-     "out": true
     },
     {
      "name": "Caleb Wilson",
@@ -140,7 +134,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T17:00:14+00:00"
+   "predicted_at": "2026-12-09T23:21:57+00:00"
   },
   {
    "game_id": "0022601218",
@@ -174,12 +168,6 @@
    "rest_away": 3,
    "injuries_home": [
     {
-     "name": "Deandre Ayton",
-     "status": "Day-To-Day",
-     "note": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
-     "out": false
-    },
-    {
      "name": "Tristan Vuk\u010devi\u0107",
      "status": "Out",
      "note": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
@@ -208,7 +196,7 @@
     {
      "name": "Johnny Furphy",
      "status": "Out",
-     "note": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
+     "note": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
      "out": true
     },
     {
@@ -224,7 +212,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T17:00:14+00:00"
+   "predicted_at": "2026-12-09T23:21:57+00:00"
   },
   {
    "game_id": "0022601227",
@@ -236,23 +224,23 @@
    "neutral": false,
    "home_name": "Philadelphia 76ers",
    "away_name": "Detroit Pistons",
-   "home_win_prob": 0.4843,
-   "home_pts": 108.4,
-   "away_pts": 109.1,
+   "home_win_prob": 0.5441,
+   "home_pts": 109.8,
+   "away_pts": 108.5,
    "margin_pct": {
-    "5": -23.6,
-    "25": -9.8,
-    "50": -0.5,
-    "75": 8.6,
-    "95": 21.6
+    "5": -21.6,
+    "25": -7.8,
+    "50": 1.5,
+    "75": 10.6,
+    "95": 23.6
    },
-   "total_mean": 217.6,
+   "total_mean": 218.4,
    "total_pct": {
-    "5": 187.8,
-    "25": 205.3,
-    "50": 217.6,
-    "75": 229.8,
-    "95": 247.3
+    "5": 188.6,
+    "25": 206.1,
+    "50": 218.4,
+    "75": 230.6,
+    "95": 248.1
    },
    "rest_home": 6,
    "rest_away": 5,
@@ -260,13 +248,19 @@
     {
      "name": "Dean Wade",
      "status": "Out",
-     "note": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
+     "note": "Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
      "out": true
+    },
+    {
+     "name": "Adem Bona",
+     "status": "Day-To-Day",
+     "note": "Bona (back) is probable for Thursday's game against the Pistons, Keith Pompey of The Philadelphia Inquirer reports.",
+     "out": false
     },
     {
      "name": "Jaylen Brown",
      "status": "Out",
-     "note": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
+     "note": "Brown (hamstring) has been ruled out for Thursday's game against the Pistons, Derek Bodner of AllPHLY.com reports.",
      "out": true
     },
     {
@@ -278,27 +272,27 @@
    ],
    "injuries_away": [
     {
+     "name": "Jalen Duren",
+     "status": "Out",
+     "note": "Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports.",
+     "out": true
+    },
+    {
      "name": "Javonte Green",
-     "status": "Day-To-Day",
-     "note": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
-     "out": false
+     "status": "Out",
+     "note": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
+     "out": true
     },
     {
      "name": "Paul Reed",
-     "status": "Day-To-Day",
-     "note": "Reed (ankle) did not return to Saturday's 117-103 loss to Boston. He finished with two points (1-3 FG), one rebound, two assists and one steal across 12 minutes.",
-     "out": false
+     "status": "Out",
+     "note": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
+     "out": true
     },
     {
      "name": "Cade Cunningham",
      "status": "Out",
-     "note": "Cunningham (knee) won't play Saturday against the Celtics.",
-     "out": true
-    },
-    {
-     "name": "Jalen Duren",
-     "status": "Out",
-     "note": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
+     "note": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
      "out": true
     },
     {
@@ -308,7 +302,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T17:00:14+00:00"
+   "predicted_at": "2026-12-09T23:21:57+00:00"
   },
   {
    "game_id": "0022601219",
@@ -344,7 +338,7 @@
     {
      "name": "Moritz Wagner",
      "status": "Out",
-     "note": "Wagner (knee) has been ruled out for Monday's game against the Bulls.",
+     "note": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans.",
      "out": true
     },
     {
@@ -356,15 +350,15 @@
    ],
    "injuries_away": [
     {
-     "name": "Karlo Matkovi\u0107",
+     "name": "Bennedict Mathurin",
      "status": "Day-To-Day",
-     "note": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
+     "note": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
      "out": false
     },
     {
-     "name": "Bennedict Mathurin",
+     "name": "Karlo Matkovi\u0107",
      "status": "Day-To-Day",
-     "note": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
+     "note": "Matkovic (Achilles) is probable for Thursday's game against the Nets.",
      "out": false
     },
     {
@@ -374,7 +368,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-09T17:00:14+00:00"
+   "predicted_at": "2026-12-09T23:21:57+00:00"
   },
   {
    "game_id": "0022601220",
@@ -386,46 +380,58 @@
    "neutral": false,
    "home_name": "Miami Heat",
    "away_name": "Cleveland Cavaliers",
-   "home_win_prob": 0.6617,
+   "home_win_prob": 0.6737,
    "home_pts": 122.0,
-   "away_pts": 116.4,
+   "away_pts": 116.0,
    "margin_pct": {
-    "5": -17.4,
-    "25": -3.6,
-    "50": 5.7,
-    "75": 14.8,
-    "95": 27.8
+    "5": -16.9,
+    "25": -3.1,
+    "50": 6.2,
+    "75": 15.3,
+    "95": 28.3
    },
-   "total_mean": 238.5,
+   "total_mean": 238.1,
    "total_pct": {
-    "5": 208.7,
-    "25": 226.3,
-    "50": 238.6,
-    "75": 250.8,
-    "95": 268.2
+    "5": 208.2,
+    "25": 225.8,
+    "50": 238.1,
+    "75": 250.3,
+    "95": 267.7
    },
    "rest_home": 3,
    "rest_away": 4,
    "injuries_home": [
     {
-     "name": "Giannis Antetokounmpo",
+     "name": "Klay Thompson",
      "status": "Day-To-Day",
-     "note": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
+     "note": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
      "out": false
     },
     {
-     "name": "Klay Thompson",
+     "name": "Giannis Antetokounmpo",
      "status": "Day-To-Day",
-     "note": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
+     "note": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
      "out": false
     }
    ],
    "injuries_away": [
     {
+     "name": "Craig Porter Jr.",
+     "status": "Out",
+     "note": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
+     "out": true
+    },
+    {
      "name": "Meleek Thomas",
      "status": "Day-To-Day",
-     "note": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+     "note": "Thomas (illness) is questionable for Thursday's game in Miami.",
      "out": false
+    },
+    {
+     "name": "Evan Mobley",
+     "status": "Out",
+     "note": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+     "out": true
     },
     {
      "name": "Norchad Omier",
@@ -438,15 +444,9 @@
      "status": "Out",
      "note": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
      "out": true
-    },
-    {
-     "name": "Evan Mobley",
-     "status": "Out",
-     "note": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
-     "out": true
     }
    ],
-   "predicted_at": "2026-12-09T17:00:14+00:00"
+   "predicted_at": "2026-12-09T23:21:57+00:00"
   },
   {
    "game_id": "0022601221",
@@ -490,7 +490,13 @@
     {
      "name": "RJ Barrett",
      "status": "Out",
-     "note": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+     "note": "Barrett (hamstring) is questionable for Thursday's game in Milwaukee, Esfandiar Baraheni of The Athletic reports.",
+     "out": true
+    },
+    {
+     "name": "Kawhi Leonard",
+     "status": "Out",
+     "note": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
      "out": true
     },
     {
@@ -498,15 +504,9 @@
      "status": "Out",
      "note": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
      "out": true
-    },
-    {
-     "name": "Kawhi Leonard",
-     "status": "Out",
-     "note": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
-     "out": true
     }
    ],
-   "predicted_at": "2026-12-09T17:00:14+00:00"
+   "predicted_at": "2026-12-09T23:21:57+00:00"
   },
   {
    "game_id": "0022601228",
@@ -518,43 +518,43 @@
    "neutral": false,
    "home_name": "Dallas Mavericks",
    "away_name": "Portland Trail Blazers",
-   "home_win_prob": 0.5157,
-   "home_pts": 113.2,
-   "away_pts": 112.9,
+   "home_win_prob": 0.5583,
+   "home_pts": 114.2,
+   "away_pts": 112.5,
    "margin_pct": {
-    "5": -22.6,
-    "25": -8.8,
-    "50": 0.5,
-    "75": 9.6,
-    "95": 22.6
+    "5": -21.2,
+    "25": -7.3,
+    "50": 2.0,
+    "75": 11.1,
+    "95": 24.0
    },
-   "total_mean": 226.1,
+   "total_mean": 226.8,
    "total_pct": {
-    "5": 196.3,
-    "25": 213.9,
-    "50": 226.2,
-    "75": 238.4,
-    "95": 255.8
+    "5": 197.0,
+    "25": 214.6,
+    "50": 226.9,
+    "75": 239.1,
+    "95": 256.5
    },
    "rest_home": 6,
    "rest_away": 5,
    "injuries_home": [
     {
-     "name": "Dereck Lively II",
-     "status": "Out",
-     "note": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
-     "out": true
-    },
-    {
-     "name": "Marcus Sasser",
+     "name": "Walter Clayton Jr.",
      "status": "Day-To-Day",
-     "note": "Sasser (leg) won't play Friday against the Spurs.",
+     "note": "Clayton (knee) is questionable for Thursday's game against the Trail Blazers.",
      "out": false
     },
     {
-     "name": "Caleb Martin",
+     "name": "P.J. Washington",
+     "status": "Day-To-Day",
+     "note": "Washington (illness) is questionable for Thursday's game against Portland.",
+     "out": false
+    },
+    {
+     "name": "Dereck Lively II",
      "status": "Out",
-     "note": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
+     "note": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
      "out": true
     },
     {
@@ -573,20 +573,20 @@
    "injuries_away": [
     {
      "name": "Jrue Holiday",
-     "status": "Day-To-Day",
-     "note": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
-     "out": false
-    },
-    {
-     "name": "Yang Hansen",
      "status": "Out",
-     "note": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
+     "note": "Holiday (shoulder) is out for Thursday's game in Dallas.",
      "out": true
     },
     {
      "name": "Damian Lillard",
      "status": "Out",
-     "note": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
+     "note": "Lillard (calf) is out for Thursday's game against Dallas.",
+     "out": true
+    },
+    {
+     "name": "Yang Hansen",
+     "status": "Out",
+     "note": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
      "out": true
     },
     {
@@ -602,7 +602,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T17:00:14+00:00"
+   "predicted_at": "2026-12-09T23:21:57+00:00"
   },
   {
    "game_id": "0022601222",
@@ -614,15 +614,15 @@
    "neutral": false,
    "home_name": "Phoenix Suns",
    "away_name": "Oklahoma City Thunder",
-   "home_win_prob": 0.5263,
+   "home_win_prob": 0.5285,
    "home_pts": 114.0,
-   "away_pts": 113.4,
+   "away_pts": 113.3,
    "margin_pct": {
-    "5": -22.3,
+    "5": -22.2,
     "25": -8.4,
     "50": 0.9,
     "75": 10.0,
-    "95": 22.9
+    "95": 23.0
    },
    "total_mean": 227.5,
    "total_pct": {
@@ -635,12 +635,6 @@
    "rest_home": 4,
    "rest_away": 4,
    "injuries_home": [
-    {
-     "name": "Dejounte Murray",
-     "status": "Out",
-     "note": "Murray (reconditioning) is trending toward making his Suns debut in Thursday's game against Oklahoma City, Duane Rankin of The Arizona Republic reports",
-     "out": true
-    },
     {
      "name": "Mark Williams",
      "status": "Out",
@@ -680,7 +674,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T17:00:14+00:00"
+   "predicted_at": "2026-12-09T23:21:57+00:00"
   },
   {
    "game_id": "0022601223",
@@ -716,7 +710,7 @@
     {
      "name": "Gary Payton II",
      "status": "Day-To-Day",
-     "note": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
+     "note": "Payton (knee) is questionable for Thursday's game against the Nuggets.",
      "out": false
     },
     {
@@ -752,7 +746,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T17:00:14+00:00"
+   "predicted_at": "2026-12-09T23:21:57+00:00"
   },
   {
    "game_id": "0022601224",
@@ -824,7 +818,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T17:00:14+00:00"
+   "predicted_at": "2026-12-09T23:21:57+00:00"
   },
   {
    "game_id": "0022601225",
@@ -902,7 +896,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T17:00:14+00:00"
+   "predicted_at": "2026-12-09T23:21:57+00:00"
   },
   {
    "game_id": "0022601226",
@@ -955,7 +949,7 @@
     }
    ],
    "injuries_away": [],
-   "predicted_at": "2026-12-09T17:00:14+00:00"
+   "predicted_at": "2026-12-09T23:21:57+00:00"
   }
  ]
 }
