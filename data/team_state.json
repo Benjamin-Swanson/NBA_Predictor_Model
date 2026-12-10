@@ -2834,7 +2834,7 @@
      "id": 203924,
      "name": "Jerami Grant",
      "pos": "F",
-     "value": 8.525,
+     "value": 8.56,
      "mpg_recent": 20.9,
      "glue": -0.512,
      "mpg_season": 22.267,
@@ -2861,16 +2861,6 @@
      "counts_if_out": true
     },
     {
-     "id": 1642914,
-     "name": "Javon Small",
-     "pos": "G",
-     "value": 7.64,
-     "mpg_recent": 16.4,
-     "glue": -0.327,
-     "mpg_season": 19.125,
-     "counts_if_out": true
-    },
-    {
      "id": 1641713,
      "name": "GG Jackson",
      "pos": "F",
@@ -2879,6 +2869,16 @@
      "glue": -0.334,
      "mpg_season": 17.0,
      "counts_if_out": false
+    },
+    {
+     "id": 1642914,
+     "name": "Javon Small",
+     "pos": "G",
+     "value": 7.605,
+     "mpg_recent": 16.4,
+     "glue": -0.327,
+     "mpg_season": 19.125,
+     "counts_if_out": true
     },
     {
      "id": 1641744,

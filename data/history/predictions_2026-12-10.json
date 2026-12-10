@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T23:21:57+00:00",
+ "generated_at": "2026-12-10T14:20:38+00:00",
  "date": "2026-12-10",
  "ratings_through": "2026-12-08",
  "unmatched_injuries": [],
@@ -62,7 +62,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-09T23:21:57+00:00"
+   "predicted_at": "2026-12-10T14:20:38+00:00"
   },
   {
    "game_id": "0022601217",
@@ -134,7 +134,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T23:21:57+00:00"
+   "predicted_at": "2026-12-10T14:20:38+00:00"
   },
   {
    "game_id": "0022601218",
@@ -212,7 +212,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T23:21:57+00:00"
+   "predicted_at": "2026-12-10T14:20:38+00:00"
   },
   {
    "game_id": "0022601227",
@@ -302,7 +302,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T23:21:57+00:00"
+   "predicted_at": "2026-12-10T14:20:38+00:00"
   },
   {
    "game_id": "0022601219",
@@ -368,7 +368,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-09T23:21:57+00:00"
+   "predicted_at": "2026-12-10T14:20:38+00:00"
   },
   {
    "game_id": "0022601220",
@@ -446,7 +446,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T23:21:57+00:00"
+   "predicted_at": "2026-12-10T14:20:38+00:00"
   },
   {
    "game_id": "0022601221",
@@ -506,7 +506,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T23:21:57+00:00"
+   "predicted_at": "2026-12-10T14:20:38+00:00"
   },
   {
    "game_id": "0022601228",
@@ -602,7 +602,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T23:21:57+00:00"
+   "predicted_at": "2026-12-10T14:20:38+00:00"
   },
   {
    "game_id": "0022601222",
@@ -646,7 +646,7 @@
     {
      "name": "Jaylin Williams",
      "status": "Out",
-     "note": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
+     "note": "Williams (back) has been ruled out for Thursday's game against the Suns.",
      "out": true
     },
     {
@@ -674,7 +674,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T23:21:57+00:00"
+   "predicted_at": "2026-12-10T14:20:38+00:00"
   },
   {
    "game_id": "0022601223",
@@ -734,19 +734,13 @@
    ],
    "injuries_away": [
     {
-     "name": "Jamal Murray",
-     "status": "Day-To-Day",
-     "note": "Murray (ankle) did not participate in Tuesday's practice, per Bennett Durando of The Denver Post",
-     "out": false
-    },
-    {
      "name": "Spencer Jones",
      "status": "Out",
      "note": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T23:21:57+00:00"
+   "predicted_at": "2026-12-10T14:20:38+00:00"
   },
   {
    "game_id": "0022601224",
@@ -758,45 +752,51 @@
    "neutral": false,
    "home_name": "Los Angeles Lakers",
    "away_name": "Utah Jazz",
-   "home_win_prob": 0.8398,
-   "home_pts": 119.4,
-   "away_pts": 105.6,
+   "home_win_prob": 0.7715,
+   "home_pts": 116.5,
+   "away_pts": 106.4,
    "margin_pct": {
-    "5": -9.1,
-    "25": 4.7,
-    "50": 14.0,
-    "75": 23.1,
-    "95": 36.1
+    "5": -12.8,
+    "25": 1.0,
+    "50": 10.3,
+    "75": 19.4,
+    "95": 32.4
    },
-   "total_mean": 225.1,
+   "total_mean": 223.0,
    "total_pct": {
-    "5": 195.3,
-    "25": 212.9,
-    "50": 225.2,
-    "75": 237.4,
-    "95": 254.8
+    "5": 193.1,
+    "25": 210.7,
+    "50": 223.0,
+    "75": 235.2,
+    "95": 252.6
    },
    "rest_home": 4,
    "rest_away": 4,
    "injuries_home": [
     {
-     "name": "Luka Don\u010di\u0107",
+     "name": "Adou Thiero",
      "status": "Day-To-Day",
-     "note": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports.",
+     "note": "Thiero (illness) is listed as questionable for Thursday's game against Utah.",
      "out": false
     },
     {
-     "name": "Austin Reaves",
-     "status": "Day-To-Day",
-     "note": "Reaves (heel) did not practice Tuesday, according to Benjamin Royer of The Orange County Register.",
-     "out": false
+     "name": "Luka Don\u010di\u0107",
+     "status": "Out",
+     "note": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
+     "out": true
     }
    ],
    "injuries_away": [
     {
      "name": "Lauri Markkanen",
      "status": "Out",
-     "note": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports.",
+     "note": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers.",
+     "out": true
+    },
+    {
+     "name": "Svi Mykhailiuk",
+     "status": "Out",
+     "note": "Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers.",
      "out": true
     },
     {
@@ -806,19 +806,13 @@
      "out": true
     },
     {
-     "name": "Svi Mykhailiuk",
-     "status": "Out",
-     "note": "Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.",
-     "out": true
-    },
-    {
      "name": "Josh Green",
      "status": "Out",
      "note": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T23:21:57+00:00"
+   "predicted_at": "2026-12-10T14:20:38+00:00"
   },
   {
    "game_id": "0022601225",
@@ -866,27 +860,33 @@
    ],
    "injuries_away": [
     {
-     "name": "Donte DiVincenzo",
-     "status": "Out",
-     "note": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
-     "out": true
+     "name": "Joan Beringer",
+     "status": "Day-To-Day",
+     "note": "Beringer (knee) is listed as questionable for Thursday's game against the Kings.",
+     "out": false
+    },
+    {
+     "name": "Terrence Shannon Jr",
+     "status": "Day-To-Day",
+     "note": "Shannon (knee) is listed as questionable for Thursday's game against the Kings.",
+     "out": false
     },
     {
      "name": "Jaylen Clark",
      "status": "Out",
-     "note": "Clark (hamstring) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
+     "note": "Clark (hamstring) is out for Thursday's game in Sacramento.",
      "out": true
-    },
-    {
-     "name": "Jaden McDaniels",
-     "status": "Day-To-Day",
-     "note": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
-     "out": false
     },
     {
      "name": "LaMelo Ball",
      "status": "Out",
-     "note": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
+     "note": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento.",
+     "out": true
+    },
+    {
+     "name": "Donte DiVincenzo",
+     "status": "Out",
+     "note": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
      "out": true
     },
     {
@@ -896,7 +896,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-09T23:21:57+00:00"
+   "predicted_at": "2026-12-10T14:20:38+00:00"
   },
   {
    "game_id": "0022601226",
@@ -932,7 +932,7 @@
     {
      "name": "Yanic Konan Niederh\u00e4user",
      "status": "Out",
-     "note": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+     "note": "Niederhauser (toe) is questionable for Thursday's game against the Rockets.",
      "out": true
     },
     {
@@ -949,7 +949,7 @@
     }
    ],
    "injuries_away": [],
-   "predicted_at": "2026-12-09T23:21:57+00:00"
+   "predicted_at": "2026-12-10T14:20:38+00:00"
   }
  ]
 }
