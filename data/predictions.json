@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:21:09+00:00",
+ "generated_at": "2026-12-10T17:07:36+00:00",
  "date": "2026-12-10",
  "ratings_through": "2026-12-08",
  "unmatched_injuries": [],
@@ -121,16 +121,16 @@
    ],
    "injuries_away": [
     {
+     "name": "Caleb Wilson",
+     "status": "Out",
+     "note": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
+     "out": true
+    },
+    {
      "name": "Josh Giddey",
      "status": "Day-To-Day",
      "note": "Giddey (hamstring) is probable for Thursday's game against Orlando.",
      "out": false
-    },
-    {
-     "name": "Caleb Wilson",
-     "status": "Out",
-     "note": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
-     "out": true
     }
    ]
   },
@@ -346,15 +346,21 @@
    ],
    "injuries_away": [
     {
-     "name": "Bennedict Mathurin",
+     "name": "DeAndre Jordan",
      "status": "Day-To-Day",
-     "note": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
+     "note": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.",
      "out": false
     },
     {
      "name": "Karlo Matkovi\u0107",
      "status": "Day-To-Day",
-     "note": "Matkovic (Achilles) is probable for Thursday's game against the Nets.",
+     "note": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
+     "out": false
+    },
+    {
+     "name": "Bennedict Mathurin",
+     "status": "Day-To-Day",
+     "note": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
      "out": false
     },
     {
