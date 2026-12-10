@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:08:01+00:00",
+ "generated_at": "2026-12-10T21:05:53+00:00",
  "date": "2026-12-10",
  "ratings_through": "2026-12-08",
  "unmatched_injuries": [],
@@ -62,7 +62,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-10T19:08:01+00:00"
+   "predicted_at": "2026-12-10T21:05:53+00:00"
   },
   {
    "game_id": "0022601217",
@@ -128,7 +128,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-10T19:08:01+00:00"
+   "predicted_at": "2026-12-10T21:05:53+00:00"
   },
   {
    "game_id": "0022601218",
@@ -212,7 +212,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-10T19:08:01+00:00"
+   "predicted_at": "2026-12-10T21:05:53+00:00"
   },
   {
    "game_id": "0022601227",
@@ -272,6 +272,12 @@
    ],
    "injuries_away": [
     {
+     "name": "Cade Cunningham",
+     "status": "Out",
+     "note": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
+     "out": true
+    },
+    {
      "name": "Jalen Duren",
      "status": "Out",
      "note": "Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports.",
@@ -290,19 +296,13 @@
      "out": true
     },
     {
-     "name": "Cade Cunningham",
-     "status": "Out",
-     "note": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
-     "out": true
-    },
-    {
      "name": "Taurean Prince",
      "status": "Out",
      "note": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
      "out": true
     }
    ],
-   "predicted_at": "2026-12-10T19:08:01+00:00"
+   "predicted_at": "2026-12-10T21:05:53+00:00"
   },
   {
    "game_id": "0022601219",
@@ -374,7 +374,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-10T19:08:01+00:00"
+   "predicted_at": "2026-12-10T21:05:53+00:00"
   },
   {
    "game_id": "0022601220",
@@ -446,7 +446,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-10T19:08:01+00:00"
+   "predicted_at": "2026-12-10T21:05:53+00:00"
   },
   {
    "game_id": "0022601221",
@@ -458,15 +458,15 @@
    "neutral": false,
    "home_name": "Milwaukee Bucks",
    "away_name": "Toronto Raptors",
-   "home_win_prob": 0.4138,
-   "home_pts": 111.4,
-   "away_pts": 114.5,
+   "home_win_prob": 0.4023,
+   "home_pts": 111.2,
+   "away_pts": 114.7,
    "margin_pct": {
-    "5": -26.0,
-    "25": -12.1,
-    "50": -2.9,
-    "75": 6.3,
-    "95": 19.2
+    "5": -26.4,
+    "25": -12.6,
+    "50": -3.3,
+    "75": 5.8,
+    "95": 18.8
    },
    "total_mean": 226.0,
    "total_pct": {
@@ -479,6 +479,12 @@
    "rest_home": 4,
    "rest_away": 3,
    "injuries_home": [
+    {
+     "name": "Gary Trent Jr.",
+     "status": "Out",
+     "note": "Trent (adductor) is out for Thursday's game against Toronto.",
+     "out": true
+    },
     {
      "name": "Myles Turner",
      "status": "Out",
@@ -506,7 +512,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-10T19:08:01+00:00"
+   "predicted_at": "2026-12-10T21:05:53+00:00"
   },
   {
    "game_id": "0022601228",
@@ -596,7 +602,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-10T19:08:01+00:00"
+   "predicted_at": "2026-12-10T21:05:53+00:00"
   },
   {
    "game_id": "0022601222",
@@ -629,6 +635,12 @@
    "rest_home": 4,
    "rest_away": 4,
    "injuries_home": [
+    {
+     "name": "Luke Kennard",
+     "status": "Day-To-Day",
+     "note": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com.",
+     "out": false
+    },
     {
      "name": "Mark Williams",
      "status": "Out",
@@ -668,7 +680,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-10T19:08:01+00:00"
+   "predicted_at": "2026-12-10T21:05:53+00:00"
   },
   {
    "game_id": "0022601223",
@@ -734,7 +746,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-10T19:08:01+00:00"
+   "predicted_at": "2026-12-10T21:05:53+00:00"
   },
   {
    "game_id": "0022601224",
@@ -768,12 +780,6 @@
    "rest_away": 4,
    "injuries_home": [
     {
-     "name": "Adou Thiero",
-     "status": "Day-To-Day",
-     "note": "Thiero (illness) is listed as questionable for Thursday's game against Utah.",
-     "out": false
-    },
-    {
      "name": "Luka Don\u010di\u0107",
      "status": "Out",
      "note": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
@@ -806,7 +812,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-10T19:08:01+00:00"
+   "predicted_at": "2026-12-10T21:05:53+00:00"
   },
   {
    "game_id": "0022601225",
@@ -818,23 +824,23 @@
    "neutral": false,
    "home_name": "Sacramento Kings",
    "away_name": "Minnesota Timberwolves",
-   "home_win_prob": 0.2562,
-   "home_pts": 106.4,
-   "away_pts": 115.5,
+   "home_win_prob": 0.2694,
+   "home_pts": 106.8,
+   "away_pts": 115.3,
    "margin_pct": {
-    "5": -32.0,
-    "25": -18.1,
-    "50": -8.9,
-    "75": 0.3,
-    "95": 13.2
+    "5": -31.5,
+    "25": -17.6,
+    "50": -8.3,
+    "75": 0.8,
+    "95": 13.7
    },
-   "total_mean": 222.0,
+   "total_mean": 222.2,
    "total_pct": {
-    "5": 192.1,
-    "25": 209.7,
-    "50": 222.0,
-    "75": 234.2,
-    "95": 251.6
+    "5": 192.4,
+    "25": 209.9,
+    "50": 222.2,
+    "75": 234.4,
+    "95": 251.9
    },
    "rest_home": 4,
    "rest_away": 4,
@@ -855,15 +861,9 @@
    "injuries_away": [
     {
      "name": "Joan Beringer",
-     "status": "Day-To-Day",
-     "note": "Beringer (knee) is listed as questionable for Thursday's game against the Kings.",
-     "out": false
-    },
-    {
-     "name": "Terrence Shannon Jr",
-     "status": "Day-To-Day",
-     "note": "Shannon (knee) is listed as questionable for Thursday's game against the Kings.",
-     "out": false
+     "status": "Out",
+     "note": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
+     "out": true
     },
     {
      "name": "Jaylen Clark",
@@ -890,7 +890,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-10T19:08:01+00:00"
+   "predicted_at": "2026-12-10T21:05:53+00:00"
   },
   {
    "game_id": "0022601226",
@@ -943,7 +943,7 @@
     }
    ],
    "injuries_away": [],
-   "predicted_at": "2026-12-10T19:08:01+00:00"
+   "predicted_at": "2026-12-10T21:05:53+00:00"
   }
  ]
 }
