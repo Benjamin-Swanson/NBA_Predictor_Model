@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T14:20:38+00:00",
+ "generated_at": "2026-12-10T15:21:09+00:00",
  "date": "2026-12-10",
  "ratings_through": "2026-12-08",
  "unmatched_injuries": [],
@@ -574,12 +574,6 @@
      "name": "Damian Lillard",
      "status": "Out",
      "note": "Lillard (calf) is out for Thursday's game against Dallas.",
-     "out": true
-    },
-    {
-     "name": "Yang Hansen",
-     "status": "Out",
-     "note": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
      "out": true
     },
     {
