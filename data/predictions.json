@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:07:36+00:00",
+ "generated_at": "2026-12-10T19:08:01+00:00",
  "date": "2026-12-10",
  "ratings_through": "2026-12-08",
  "unmatched_injuries": [],
@@ -125,12 +125,6 @@
      "status": "Out",
      "note": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
      "out": true
-    },
-    {
-     "name": "Josh Giddey",
-     "status": "Day-To-Day",
-     "note": "Giddey (hamstring) is probable for Thursday's game against Orlando.",
-     "out": false
     }
    ]
   },
@@ -165,6 +159,12 @@
    "rest_home": 4,
    "rest_away": 3,
    "injuries_home": [
+    {
+     "name": "AJ Dybantsa",
+     "status": "Day-To-Day",
+     "note": "Dybantsa (illness) has been downgraded to questionable for Thursday's game against Indiana.",
+     "out": false
+    },
     {
      "name": "Tristan Vuk\u010devi\u0107",
      "status": "Out",
@@ -403,12 +403,6 @@
    "rest_away": 4,
    "injuries_home": [
     {
-     "name": "Klay Thompson",
-     "status": "Day-To-Day",
-     "note": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
-     "out": false
-    },
-    {
      "name": "Giannis Antetokounmpo",
      "status": "Day-To-Day",
      "note": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
@@ -417,16 +411,16 @@
    ],
    "injuries_away": [
     {
+     "name": "Meleek Thomas",
+     "status": "Day-To-Day",
+     "note": "Thomas (illness) is doubtful for Thursday's game in Miami.",
+     "out": false
+    },
+    {
      "name": "Craig Porter Jr.",
      "status": "Out",
      "note": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
      "out": true
-    },
-    {
-     "name": "Meleek Thomas",
-     "status": "Day-To-Day",
-     "note": "Thomas (illness) is questionable for Thursday's game in Miami.",
-     "out": false
     },
     {
      "name": "Evan Mobley",
