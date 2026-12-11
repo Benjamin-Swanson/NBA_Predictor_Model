@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:10:55+00:00",
+ "generated_at": "2026-12-11T23:10:08+00:00",
  "date": "2026-12-12",
  "ratings_through": "2026-12-10",
  "unmatched_injuries": [],
@@ -86,7 +86,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-11T22:10:55+00:00"
+   "predicted_at": "2026-12-11T23:10:08+00:00"
   },
   {
    "game_id": "0022600342",
@@ -152,7 +152,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-11T22:10:55+00:00"
+   "predicted_at": "2026-12-11T23:10:08+00:00"
   },
   {
    "game_id": "0022600343",
@@ -188,13 +188,13 @@
     {
      "name": "Dean Wade",
      "status": "Out",
-     "note": "Wade (hamstring/illness) completed an on-court workout Thursday, Noah Levick of NBC Sports Philadelphia reports.",
+     "note": "Wade (hamstring/illness) won't play in Saturday's game against the Magic, Kyle Neubeck of AllPHLY.com reports.",
      "out": true
     },
     {
      "name": "Jaylen Brown",
      "status": "Out",
-     "note": "Brown (hamstring) has been ruled out for Thursday's game against the Pistons, Derek Bodner of AllPHLY.com reports.",
+     "note": "Brown (hamstring) won't play Saturday against the Magic, Kyle Neubeck of AllPHLY.com reports.",
      "out": true
     },
     {
@@ -205,6 +205,12 @@
     }
    ],
    "injuries_away": [
+    {
+     "name": "Alex Morales",
+     "status": "Day-To-Day",
+     "note": "Morales is questionable for Saturday's game against the 76ers due to a sprained left thumb.",
+     "out": false
+    },
     {
      "name": "Izaiyah Nelson",
      "status": "Out",
@@ -230,7 +236,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-11T22:10:55+00:00"
+   "predicted_at": "2026-12-11T23:10:08+00:00"
   },
   {
    "game_id": "0022600344",
@@ -326,7 +332,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-11T22:10:55+00:00"
+   "predicted_at": "2026-12-11T23:10:08+00:00"
   },
   {
    "game_id": "0022600345",
@@ -370,7 +376,7 @@
     {
      "name": "Miles McBride",
      "status": "Out",
-     "note": "McBride (groin) posted 13 points (4-10 FG, 3-8 3Pt, 2-3 FT), three rebounds and one assist in 18 minutes during Sunday's 132-108 loss to the Hawks.",
+     "note": "McBride (groin) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
      "out": true
     },
     {
@@ -386,7 +392,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-11T22:10:55+00:00"
+   "predicted_at": "2026-12-11T23:10:08+00:00"
   },
   {
    "game_id": "0022600346",
@@ -464,7 +470,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-11T22:10:55+00:00"
+   "predicted_at": "2026-12-11T23:10:08+00:00"
   },
   {
    "game_id": "0022600347",
@@ -524,7 +530,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-11T22:10:55+00:00"
+   "predicted_at": "2026-12-11T23:10:08+00:00"
   },
   {
    "game_id": "0022600348",
@@ -614,7 +620,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-11T22:10:55+00:00"
+   "predicted_at": "2026-12-11T23:10:08+00:00"
   }
  ]
 }
