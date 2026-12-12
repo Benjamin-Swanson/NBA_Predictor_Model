@@ -235,14 +235,14 @@
      "counts_if_out": true
     },
     {
-     "id": 1629008,
-     "name": "Michael Porter Jr.",
+     "id": 1630530,
+     "name": "Trey Murphy III",
      "pos": "F",
-     "value": 13.83,
-     "mpg_recent": 34.7,
-     "glue": -0.312,
-     "mpg_season": 33.55,
-     "counts_if_out": true
+     "value": 13.225,
+     "mpg_recent": 34.1,
+     "glue": -0.315,
+     "mpg_season": 33.0,
+     "counts_if_out": false
     },
     {
      "id": 1630549,
@@ -263,6 +263,16 @@
      "glue": -0.407,
      "mpg_season": 23.615,
      "counts_if_out": true
+    },
+    {
+     "id": 1629673,
+     "name": "Jordan Poole",
+     "pos": "G",
+     "value": 9.245,
+     "mpg_recent": 22.4,
+     "glue": -0.563,
+     "mpg_season": 22.294,
+     "counts_if_out": false
     },
     {
      "id": 1643414,
@@ -372,16 +382,6 @@
      "mpg_recent": 17.3,
      "glue": 0.263,
      "mpg_season": 19.722,
-     "counts_if_out": true
-    },
-    {
-     "id": 1629611,
-     "name": "Terance Mann",
-     "pos": "G-F",
-     "value": 1.91,
-     "mpg_recent": 10.0,
-     "glue": -0.14,
-     "mpg_season": 11.9,
      "counts_if_out": true
     },
     {
@@ -3589,14 +3589,14 @@
      "counts_if_out": true
     },
     {
-     "id": 1630530,
-     "name": "Trey Murphy III",
+     "id": 1629008,
+     "name": "Michael Porter Jr.",
      "pos": "F",
-     "value": 13.225,
-     "mpg_recent": 34.1,
-     "glue": -0.315,
-     "mpg_season": 33.0,
-     "counts_if_out": true
+     "value": 13.83,
+     "mpg_recent": 34.7,
+     "glue": -0.312,
+     "mpg_season": 33.55,
+     "counts_if_out": false
     },
     {
      "id": 1642847,
@@ -3626,16 +3626,6 @@
      "mpg_recent": 21.8,
      "glue": 0.398,
      "mpg_season": 22.0,
-     "counts_if_out": true
-    },
-    {
-     "id": 1629673,
-     "name": "Jordan Poole",
-     "pos": "G",
-     "value": 9.245,
-     "mpg_recent": 22.4,
-     "glue": -0.563,
-     "mpg_season": 22.294,
      "counts_if_out": true
     },
     {
@@ -3737,6 +3727,16 @@
      "glue": -0.039,
      "mpg_season": 17.8,
      "counts_if_out": true
+    },
+    {
+     "id": 1629611,
+     "name": "Terance Mann",
+     "pos": "G-F",
+     "value": 1.91,
+     "mpg_recent": 10.0,
+     "glue": -0.14,
+     "mpg_season": 11.9,
+     "counts_if_out": false
     },
     {
      "id": 1642358,
@@ -5734,7 +5734,7 @@
      "id": 203076,
      "name": "Anthony Davis",
      "pos": "F-C",
-     "value": 20.865,
+     "value": 20.83,
      "mpg_recent": 35.2,
      "glue": 0.512,
      "mpg_season": 34.65,
@@ -5754,7 +5754,7 @@
      "id": 1642273,
      "name": "Kyshawn George",
      "pos": "F",
-     "value": 13.74,
+     "value": 13.775,
      "mpg_recent": 35.4,
      "glue": -0.008,
      "mpg_season": 33.826,

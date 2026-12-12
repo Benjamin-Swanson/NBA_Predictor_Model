@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T23:10:08+00:00",
+ "generated_at": "2026-12-12T18:15:34+00:00",
  "date": "2026-12-12",
  "ratings_through": "2026-12-10",
  "unmatched_injuries": [],
@@ -14,23 +14,23 @@
    "neutral": false,
    "home_name": "Memphis Grizzlies",
    "away_name": "Milwaukee Bucks",
-   "home_win_prob": 0.7062,
-   "home_pts": 114.4,
-   "away_pts": 107.1,
+   "home_win_prob": 0.7146,
+   "home_pts": 114.6,
+   "away_pts": 107.0,
    "margin_pct": {
-    "5": -15.7,
-    "25": -1.8,
-    "50": 7.5,
-    "75": 16.6,
-    "95": 29.5
+    "5": -15.3,
+    "25": -1.4,
+    "50": 7.8,
+    "75": 17.0,
+    "95": 29.9
    },
-   "total_mean": 221.7,
+   "total_mean": 221.8,
    "total_pct": {
-    "5": 191.9,
-    "25": 209.4,
-    "50": 221.7,
-    "75": 233.9,
-    "95": 251.4
+    "5": 192.0,
+    "25": 209.5,
+    "50": 221.8,
+    "75": 234.0,
+    "95": 251.5
    },
    "rest_home": 4,
    "rest_away": 2,
@@ -39,12 +39,6 @@
      "name": "Ty Jerome",
      "status": "Out",
      "note": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
-     "out": true
-    },
-    {
-     "name": "Jerami Grant",
-     "status": "Out",
-     "note": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
      "out": true
     },
     {
@@ -86,7 +80,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-11T23:10:08+00:00"
+   "predicted_at": "2026-12-12T18:15:34+00:00"
   },
   {
    "game_id": "0022600342",
@@ -120,6 +114,12 @@
    "rest_away": 2,
    "injuries_home": [
     {
+     "name": "Deandre Ayton",
+     "status": "Day-To-Day",
+     "note": "Ayton (illness) is listed as questionable for Saturday's game versus the Hornets.",
+     "out": false
+    },
+    {
      "name": "Tristan Vuk\u010devi\u0107",
      "status": "Out",
      "note": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
@@ -152,7 +152,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-11T23:10:08+00:00"
+   "predicted_at": "2026-12-12T18:15:34+00:00"
   },
   {
    "game_id": "0022600343",
@@ -236,7 +236,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-11T23:10:08+00:00"
+   "predicted_at": "2026-12-12T18:15:34+00:00"
   },
   {
    "game_id": "0022600344",
@@ -248,23 +248,23 @@
    "neutral": false,
    "home_name": "Cleveland Cavaliers",
    "away_name": "Golden State Warriors",
-   "home_win_prob": 0.6052,
-   "home_pts": 116.6,
-   "away_pts": 113.2,
+   "home_win_prob": 0.6252,
+   "home_pts": 116.7,
+   "away_pts": 112.5,
    "margin_pct": {
-    "5": -19.5,
-    "25": -5.6,
-    "50": 3.6,
-    "75": 12.8,
-    "95": 25.7
+    "5": -18.7,
+    "25": -4.9,
+    "50": 4.4,
+    "75": 13.5,
+    "95": 26.5
    },
-   "total_mean": 230.0,
+   "total_mean": 229.3,
    "total_pct": {
-    "5": 200.2,
-    "25": 217.7,
-    "50": 230.0,
-    "75": 242.2,
-    "95": 259.7
+    "5": 199.5,
+    "25": 217.0,
+    "50": 229.3,
+    "75": 241.5,
+    "95": 259.0
    },
    "rest_home": 2,
    "rest_away": 2,
@@ -298,19 +298,19 @@
     {
      "name": "De'Anthony Melton",
      "status": "Day-To-Day",
-     "note": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness.",
+     "note": "Melton (back) is listed as probable for Saturday's game versus the Cavaliers.",
      "out": false
+    },
+    {
+     "name": "Draymond Green",
+     "status": "Out",
+     "note": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
+     "out": true
     },
     {
      "name": "Charles Bassey",
      "status": "Day-To-Day",
      "note": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.",
-     "out": false
-    },
-    {
-     "name": "Draymond Green",
-     "status": "Day-To-Day",
-     "note": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
      "out": false
     },
     {
@@ -332,7 +332,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-11T23:10:08+00:00"
+   "predicted_at": "2026-12-12T18:15:34+00:00"
   },
   {
    "game_id": "0022600345",
@@ -344,32 +344,32 @@
    "neutral": false,
    "home_name": "Miami Heat",
    "away_name": "New York Knicks",
-   "home_win_prob": 0.6404,
-   "home_pts": 116.4,
-   "away_pts": 111.7,
+   "home_win_prob": 0.6079,
+   "home_pts": 115.4,
+   "away_pts": 111.9,
    "margin_pct": {
-    "5": -18.2,
-    "25": -4.4,
-    "50": 4.9,
-    "75": 14.0,
-    "95": 27.0
+    "5": -19.4,
+    "25": -5.6,
+    "50": 3.7,
+    "75": 12.8,
+    "95": 25.8
    },
-   "total_mean": 228.3,
+   "total_mean": 227.5,
    "total_pct": {
-    "5": 198.4,
-    "25": 216.0,
-    "50": 228.3,
-    "75": 240.5,
-    "95": 257.9
+    "5": 197.7,
+    "25": 215.2,
+    "50": 227.5,
+    "75": 239.7,
+    "95": 257.2
    },
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
     {
      "name": "Pelle Larsson",
-     "status": "Day-To-Day",
-     "note": "Larsson (ankle) is doubtful for Saturday's game against the Knicks.",
-     "out": false
+     "status": "Out",
+     "note": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
+     "out": true
     }
    ],
    "injuries_away": [
@@ -392,7 +392,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-11T23:10:08+00:00"
+   "predicted_at": "2026-12-12T18:15:34+00:00"
   },
   {
    "game_id": "0022600346",
@@ -428,7 +428,7 @@
     {
      "name": "Luke Kennard",
      "status": "Day-To-Day",
-     "note": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
+     "note": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota.",
      "out": false
     },
     {
@@ -440,21 +440,27 @@
    ],
    "injuries_away": [
     {
+     "name": "Terrence Shannon Jr",
+     "status": "Day-To-Day",
+     "note": "Shannon (knee) is listed as available for Thursday's game against the Kings.",
+     "out": false
+    },
+    {
      "name": "Joan Beringer",
      "status": "Day-To-Day",
-     "note": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
+     "note": "Beringer (knee) is listed as questionable for Saturday's game against the Suns.",
      "out": false
     },
     {
      "name": "Jaylen Clark",
      "status": "Out",
-     "note": "Clark (hamstring) is out for Thursday's game in Sacramento.",
+     "note": "Clark (hamstring) is listed as questionable for Saturday's game against the Suns, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
      "out": true
     },
     {
      "name": "LaMelo Ball",
      "status": "Out",
-     "note": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento.",
+     "note": "Ball (ankle) has been cleared for full-contact, 5-on-5 work, but he will remain sidelined for Saturday's game in Phoenix, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
      "out": true
     },
     {
@@ -470,7 +476,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-11T23:10:08+00:00"
+   "predicted_at": "2026-12-12T18:15:34+00:00"
   },
   {
    "game_id": "0022600347",
@@ -506,8 +512,14 @@
     {
      "name": "Svi Mykhailiuk",
      "status": "Out",
-     "note": "Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers.",
+     "note": "Mykhailiuk (calf) is listed as questionable for Saturday's game against the Nuggets.",
      "out": true
+    },
+    {
+     "name": "Jusuf Nurki\u0107",
+     "status": "Day-To-Day",
+     "note": "Nurkic is questionable for Saturday's game against the Nuggets due to an illness.",
+     "out": false
     },
     {
      "name": "Jaren Jackson Jr.",
@@ -530,7 +542,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-11T23:10:08+00:00"
+   "predicted_at": "2026-12-12T18:15:34+00:00"
   },
   {
    "game_id": "0022600348",
@@ -542,22 +554,22 @@
    "neutral": false,
    "home_name": "Portland Trail Blazers",
    "away_name": "Atlanta Hawks",
-   "home_win_prob": 0.5707,
-   "home_pts": 111.3,
-   "away_pts": 109.1,
+   "home_win_prob": 0.5359,
+   "home_pts": 110.7,
+   "away_pts": 109.7,
    "margin_pct": {
-    "5": -20.7,
-    "25": -6.9,
-    "50": 2.4,
-    "75": 11.5,
-    "95": 24.5
+    "5": -21.9,
+    "25": -8.1,
+    "50": 1.2,
+    "75": 10.3,
+    "95": 23.3
    },
    "total_mean": 220.5,
    "total_pct": {
     "5": 190.7,
-    "25": 208.3,
-    "50": 220.6,
-    "75": 232.8,
+    "25": 208.2,
+    "50": 220.5,
+    "75": 232.7,
     "95": 250.2
    },
    "rest_home": 2,
@@ -565,14 +577,14 @@
    "injuries_home": [
     {
      "name": "Jrue Holiday",
-     "status": "Day-To-Day",
-     "note": "Holiday (shoulder) is out for Thursday's game in Dallas.",
-     "out": false
+     "status": "Out",
+     "note": "Holiday (shoulder) won't play in Saturday's game against the Hawks.",
+     "out": true
     },
     {
      "name": "Damian Lillard",
      "status": "Out",
-     "note": "Lillard (calf) is out for Thursday's game against Dallas.",
+     "note": "Lillard (calf) is doubtful for Saturday's game against the Hawks.",
      "out": true
     },
     {
@@ -620,7 +632,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-11T23:10:08+00:00"
+   "predicted_at": "2026-12-12T18:15:34+00:00"
   }
  ]
 }
