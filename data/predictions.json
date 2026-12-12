@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T18:15:34+00:00",
+ "generated_at": "2026-12-12T19:24:55+00:00",
  "date": "2026-12-12",
  "ratings_through": "2026-12-10",
  "unmatched_injuries": [],
@@ -123,12 +123,6 @@
      "status": "Out",
      "note": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
      "out": true
-    },
-    {
-     "name": "Felix Okpara",
-     "status": "Suspension",
-     "note": "Okpara (illness) is available for Friday's game against Toronto.",
-     "out": false
     },
     {
      "name": "Justin Champagnie",
@@ -437,7 +431,7 @@
     {
      "name": "Terrence Shannon Jr",
      "status": "Day-To-Day",
-     "note": "Shannon (knee) is listed as available for Thursday's game against the Kings.",
+     "note": "Shannon (wrist) is listed as questionable for Saturday's game versus Phoenix.",
      "out": false
     },
     {
