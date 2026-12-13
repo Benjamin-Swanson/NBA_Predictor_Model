@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:00:08+00:00",
+ "generated_at": "2026-12-13T19:52:54+00:00",
  "date": "2026-12-13",
  "ratings_through": "2026-12-12",
  "unmatched_injuries": [],
@@ -14,23 +14,23 @@
    "neutral": false,
    "home_name": "Brooklyn Nets",
    "away_name": "Boston Celtics",
-   "home_win_prob": 0.2592,
-   "home_pts": 105.6,
-   "away_pts": 114.6,
+   "home_win_prob": 0.3274,
+   "home_pts": 107.2,
+   "away_pts": 113.5,
    "margin_pct": {
-    "5": -31.9,
-    "25": -18.0,
-    "50": -8.7,
-    "75": 0.4,
-    "95": 13.3
+    "5": -29.2,
+    "25": -15.3,
+    "50": -6.1,
+    "75": 3.1,
+    "95": 16.0
    },
-   "total_mean": 220.3,
+   "total_mean": 220.8,
    "total_pct": {
-    "5": 190.5,
-    "25": 208.0,
-    "50": 220.3,
-    "75": 232.5,
-    "95": 250.0
+    "5": 191.0,
+    "25": 208.6,
+    "50": 220.8,
+    "75": 233.1,
+    "95": 250.5
    },
    "rest_home": 3,
    "rest_away": 5,
@@ -56,25 +56,25 @@
    ],
    "injuries_away": [
     {
-     "name": "Payton Pritchard",
+     "name": "Neemias Queta",
      "status": "Out",
-     "note": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
+     "note": "Queta (rest) is listed as out for Sunday's game versus the Nets.",
      "out": true
     },
     {
      "name": "Paul George",
-     "status": "Day-To-Day",
-     "note": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
-     "out": false
+     "status": "Out",
+     "note": "George (rest) is listed as out for Sunday's game versus the Nets.",
+     "out": true
     },
     {
-     "name": "Neemias Queta",
-     "status": "Day-To-Day",
-     "note": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
-     "out": false
+     "name": "Payton Pritchard",
+     "status": "Out",
+     "note": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
+     "out": true
     }
    ],
-   "predicted_at": "2026-12-13T17:00:08+00:00"
+   "predicted_at": "2026-12-13T19:52:54+00:00"
   },
   {
    "game_id": "0022600350",
@@ -86,27 +86,33 @@
    "neutral": false,
    "home_name": "Oklahoma City Thunder",
    "away_name": "Toronto Raptors",
-   "home_win_prob": 0.6713,
-   "home_pts": 117.5,
-   "away_pts": 111.7,
+   "home_win_prob": 0.6589,
+   "home_pts": 116.5,
+   "away_pts": 111.1,
    "margin_pct": {
-    "5": -17.0,
-    "25": -3.2,
-    "50": 6.1,
-    "75": 15.2,
-    "95": 28.2
+    "5": -17.5,
+    "25": -3.7,
+    "50": 5.6,
+    "75": 14.7,
+    "95": 27.7
    },
-   "total_mean": 229.3,
+   "total_mean": 227.8,
    "total_pct": {
-    "5": 199.5,
-    "25": 217.1,
-    "50": 229.4,
-    "75": 241.6,
-    "95": 259.0
+    "5": 197.9,
+    "25": 215.5,
+    "50": 227.8,
+    "75": 240.0,
+    "95": 257.4
    },
    "rest_home": 3,
    "rest_away": 3,
    "injuries_home": [
+    {
+     "name": "Isaiah Hartenstein",
+     "status": "Out",
+     "note": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors.",
+     "out": true
+    },
     {
      "name": "Jalen Williams",
      "status": "Out",
@@ -135,9 +141,9 @@
    "injuries_away": [
     {
      "name": "Collin Murray-Boyles",
-     "status": "Day-To-Day",
-     "note": "Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, Josh Lewenberg of TSN.ca reports.",
-     "out": false
+     "status": "Out",
+     "note": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
+     "out": true
     },
     {
      "name": "Kawhi Leonard",
@@ -152,7 +158,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-13T17:00:08+00:00"
+   "predicted_at": "2026-12-13T19:52:54+00:00"
   },
   {
    "game_id": "0022600351",
@@ -242,7 +248,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-13T17:00:08+00:00"
+   "predicted_at": "2026-12-13T19:52:54+00:00"
   },
   {
    "game_id": "0022600352",
@@ -254,15 +260,15 @@
    "neutral": false,
    "home_name": "Chicago Bulls",
    "away_name": "Houston Rockets",
-   "home_win_prob": 0.2714,
-   "home_pts": 110.2,
-   "away_pts": 118.7,
+   "home_win_prob": 0.2503,
+   "home_pts": 109.8,
+   "away_pts": 119.1,
    "margin_pct": {
-    "5": -31.4,
-    "25": -17.5,
-    "50": -8.3,
-    "75": 0.9,
-    "95": 13.8
+    "5": -32.2,
+    "25": -18.4,
+    "50": -9.1,
+    "75": 0.0,
+    "95": 13.0
    },
    "total_mean": 229.1,
    "total_pct": {
@@ -277,9 +283,9 @@
    "injuries_home": [
     {
      "name": "Leonard Miller",
-     "status": "Day-To-Day",
-     "note": "Miller is questionable for Sunday's game against the Rockets due to illness.",
-     "out": false
+     "status": "Out",
+     "note": "Miller (illness) is listed as out for Sunday's game versus Houston.",
+     "out": true
     },
     {
      "name": "Norman Powell",
@@ -295,7 +301,7 @@
     }
    ],
    "injuries_away": [],
-   "predicted_at": "2026-12-13T17:00:08+00:00"
+   "predicted_at": "2026-12-13T19:52:54+00:00"
   },
   {
    "game_id": "0022600353",
@@ -385,7 +391,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-13T17:00:08+00:00"
+   "predicted_at": "2026-12-13T19:52:54+00:00"
   },
   {
    "game_id": "0022600354",
@@ -445,7 +451,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-13T17:00:08+00:00"
+   "predicted_at": "2026-12-13T19:52:54+00:00"
   }
  ]
 }
