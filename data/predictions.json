@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T21:22:22+00:00",
+ "generated_at": "2026-12-13T23:04:48+00:00",
  "date": "2026-12-13",
  "ratings_through": "2026-12-12",
  "unmatched_injuries": [],
@@ -398,32 +398,32 @@
    "neutral": false,
    "home_name": "Sacramento Kings",
    "away_name": "New Orleans Pelicans",
-   "home_win_prob": 0.503,
-   "home_pts": 113.6,
-   "away_pts": 113.7,
+   "home_win_prob": 0.4694,
+   "home_pts": 112.7,
+   "away_pts": 113.9,
    "margin_pct": {
-    "5": -23.0,
-    "25": -9.2,
-    "50": 0.1,
-    "75": 9.2,
-    "95": 22.2
+    "5": -24.1,
+    "25": -10.3,
+    "50": -1.0,
+    "75": 8.1,
+    "95": 21.1
    },
-   "total_mean": 227.5,
+   "total_mean": 226.8,
    "total_pct": {
-    "5": 197.6,
-    "25": 215.2,
-    "50": 227.5,
-    "75": 239.7,
-    "95": 257.1
+    "5": 197.0,
+    "25": 214.5,
+    "50": 226.8,
+    "75": 239.0,
+    "95": 256.5
    },
    "rest_home": 3,
    "rest_away": 3,
    "injuries_home": [
     {
      "name": "Keegan Murray",
-     "status": "Day-To-Day",
-     "note": "Murray (ankle) is listed as questionable for Sunday's game against the Pelicans.",
-     "out": false
+     "status": "Out",
+     "note": "Murray (ankle) is listed as out for Sunday's game versus New Orleans.",
+     "out": true
     },
     {
      "name": "Ben Simmons",
