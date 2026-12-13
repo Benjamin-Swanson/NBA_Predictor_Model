@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T19:52:54+00:00",
+ "generated_at": "2026-12-13T21:22:22+00:00",
  "date": "2026-12-13",
  "ratings_through": "2026-12-12",
  "unmatched_injuries": [],
@@ -168,38 +168,38 @@
    "neutral": false,
    "home_name": "Indiana Pacers",
    "away_name": "Detroit Pistons",
-   "home_win_prob": 0.3988,
-   "home_pts": 107.9,
-   "away_pts": 111.5,
+   "home_win_prob": 0.3317,
+   "home_pts": 106.1,
+   "away_pts": 112.2,
    "margin_pct": {
-    "5": -26.5,
-    "25": -12.7,
-    "50": -3.4,
-    "75": 5.7,
-    "95": 18.7
+    "5": -29.0,
+    "25": -15.1,
+    "50": -5.9,
+    "75": 3.3,
+    "95": 16.2
    },
-   "total_mean": 219.6,
+   "total_mean": 218.5,
    "total_pct": {
-    "5": 189.7,
-    "25": 207.3,
-    "50": 219.6,
-    "75": 231.8,
-    "95": 249.2
+    "5": 188.6,
+    "25": 206.2,
+    "50": 218.5,
+    "75": 230.7,
+    "95": 248.1
    },
    "rest_home": 3,
    "rest_away": 3,
    "injuries_home": [
     {
+     "name": "Tyrese Haliburton",
+     "status": "Out",
+     "note": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
+     "out": true
+    },
+    {
      "name": "Johnny Furphy",
      "status": "Out",
      "note": "Furphy (knee) is out for Sunday's game against the Pistons.",
      "out": true
-    },
-    {
-     "name": "Tyrese Haliburton",
-     "status": "Day-To-Day",
-     "note": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf.",
-     "out": false
     },
     {
      "name": "Quenton Jackson",
@@ -436,7 +436,7 @@
     {
      "name": "Karlo Matkovi\u0107",
      "status": "Out",
-     "note": "Matkovic (Achilles) is listed as questionable for Sunday's game against the Kings.",
+     "note": "Matkovic (Achilles) is listed as probable for Sunday's game against Sacramento.",
      "out": true
     },
     {
