@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T16:23:36+00:00",
+ "generated_at": "2026-12-14T18:57:03+00:00",
  "date": "2026-12-14",
  "ratings_through": "2026-12-13",
  "unmatched_injuries": [],
@@ -14,23 +14,23 @@
    "neutral": false,
    "home_name": "Charlotte Hornets",
    "away_name": "Toronto Raptors",
-   "home_win_prob": 0.5985,
-   "home_pts": 112.0,
-   "away_pts": 108.8,
+   "home_win_prob": 0.6236,
+   "home_pts": 111.5,
+   "away_pts": 107.4,
    "margin_pct": {
-    "5": -19.8,
-    "25": -5.9,
-    "50": 3.4,
-    "75": 12.5,
-    "95": 25.4
+    "5": -18.8,
+    "25": -4.9,
+    "50": 4.3,
+    "75": 13.5,
+    "95": 26.4
    },
-   "total_mean": 220.9,
+   "total_mean": 219.0,
    "total_pct": {
-    "5": 191.1,
-    "25": 208.6,
-    "50": 220.9,
-    "75": 233.1,
-    "95": 250.6
+    "5": 189.2,
+    "25": 206.8,
+    "50": 219.1,
+    "75": 231.3,
+    "95": 248.7
    },
    "rest_home": 2,
    "rest_away": 1,
@@ -46,8 +46,14 @@
     {
      "name": "Collin Murray-Boyles",
      "status": "Day-To-Day",
-     "note": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
+     "note": "Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
      "out": false
+    },
+    {
+     "name": "RJ Barrett",
+     "status": "Out",
+     "note": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
+     "out": true
     },
     {
      "name": "Trayce Jackson-Davis",
@@ -56,7 +62,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T16:23:36+00:00"
+   "predicted_at": "2026-12-14T18:57:03+00:00"
   },
   {
    "game_id": "0022600356",
@@ -68,43 +74,43 @@
    "neutral": false,
    "home_name": "Detroit Pistons",
    "away_name": "Brooklyn Nets",
-   "home_win_prob": 0.7912,
-   "home_pts": 112.3,
-   "away_pts": 101.2,
+   "home_win_prob": 0.7253,
+   "home_pts": 110.6,
+   "away_pts": 102.5,
    "margin_pct": {
-    "5": -11.8,
-    "25": 2.0,
-    "50": 11.3,
-    "75": 20.4,
-    "95": 33.4
+    "5": -14.9,
+    "25": -1.0,
+    "50": 8.3,
+    "75": 17.4,
+    "95": 30.3
    },
-   "total_mean": 213.6,
+   "total_mean": 213.2,
    "total_pct": {
-    "5": 183.8,
-    "25": 201.4,
-    "50": 213.7,
-    "75": 225.9,
-    "95": 243.3
+    "5": 183.4,
+    "25": 200.9,
+    "50": 213.2,
+    "75": 225.4,
+    "95": 242.9
    },
    "rest_home": 1,
    "rest_away": 1,
    "injuries_home": [
     {
-     "name": "Paul Reed",
-     "status": "Day-To-Day",
-     "note": "Reed (ankle) has been ruled out for Sunday's game against the Pacers.",
-     "out": false
+     "name": "Javonte Green",
+     "status": "Out",
+     "note": "Green (adductor) has been ruled out for Monday's game against the Nets.",
+     "out": true
     },
     {
-     "name": "Javonte Green",
-     "status": "Day-To-Day",
-     "note": "Green (groin) is out for Sunday's game in Indiana.",
-     "out": false
+     "name": "Paul Reed",
+     "status": "Out",
+     "note": "Reed (ankle) has been ruled out for Monday's game against the Nets.",
+     "out": true
     },
     {
      "name": "Jalen Duren",
      "status": "Out",
-     "note": "Duren (ankle) won't play Sunday against the Pacers.",
+     "note": "Duren (hamstring, ankle) is doubtful for Monday's game against the Nets.",
      "out": true
     },
     {
@@ -122,9 +128,9 @@
    ],
    "injuries_away": [
     {
-     "name": "Grant Nelson",
+     "name": "Trey Murphy III",
      "status": "Out",
-     "note": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
+     "note": "Murphy (knees) has been ruled out for Monday's game against the Pistons.",
      "out": true
     },
     {
@@ -140,7 +146,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T16:23:36+00:00"
+   "predicted_at": "2026-12-14T18:57:03+00:00"
   },
   {
    "game_id": "0022600357",
@@ -206,6 +212,12 @@
    ],
    "injuries_away": [
     {
+     "name": "Joel Embiid",
+     "status": "Day-To-Day",
+     "note": "Embiid (hip) has been downgraded to probable for Monday's game against the Magic, Austin Krell of Vertical 76 reports.",
+     "out": false
+    },
+    {
      "name": "Dominick Barlow",
      "status": "Day-To-Day",
      "note": "Barlow (knee) is listed as probable for Monday's game against the Magic.",
@@ -230,7 +242,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T16:23:36+00:00"
+   "predicted_at": "2026-12-14T18:57:03+00:00"
   },
   {
    "game_id": "0022600358",
@@ -242,44 +254,44 @@
    "neutral": false,
    "home_name": "Boston Celtics",
    "away_name": "Washington Wizards",
-   "home_win_prob": 0.8279,
-   "home_pts": 114.2,
-   "away_pts": 101.1,
+   "home_win_prob": 0.7673,
+   "home_pts": 111.6,
+   "away_pts": 101.7,
    "margin_pct": {
-    "5": -9.9,
-    "25": 4.0,
-    "50": 13.3,
-    "75": 22.4,
-    "95": 35.3
+    "5": -13.0,
+    "25": 0.8,
+    "50": 10.1,
+    "75": 19.2,
+    "95": 32.2
    },
-   "total_mean": 215.5,
+   "total_mean": 213.5,
    "total_pct": {
-    "5": 185.6,
-    "25": 203.2,
-    "50": 215.5,
-    "75": 227.7,
-    "95": 245.1
+    "5": 183.7,
+    "25": 201.2,
+    "50": 213.5,
+    "75": 225.7,
+    "95": 243.2
    },
    "rest_home": 1,
    "rest_away": 2,
    "injuries_home": [
     {
-     "name": "Neemias Queta",
-     "status": "Day-To-Day",
-     "note": "Queta (rest) is listed as out for Sunday's game versus the Nets.",
-     "out": false
+     "name": "Mitchell Robinson",
+     "status": "Out",
+     "note": "Robinson (rest) has been ruled out for Monday's game against the Wizards, per Jack Simone of CelticsBlog reports.",
+     "out": true
     },
     {
      "name": "Payton Pritchard",
-     "status": "Day-To-Day",
-     "note": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
-     "out": false
+     "status": "Out",
+     "note": "Pritchard (personal) has been ruled out for Monday's game against the Wizards, Jack Simone of CelticsBlog reports.",
+     "out": true
     },
     {
-     "name": "Paul George",
-     "status": "Day-To-Day",
-     "note": "George (rest) is listed as out for Sunday's game versus the Nets.",
-     "out": false
+     "name": "Jayson Tatum",
+     "status": "Out",
+     "note": "Tatum (rest) has been ruled out for Monday's game against the Wizards, Jack Simone of BostonSportsJournal.com reports.",
+     "out": true
     }
    ],
    "injuries_away": [
@@ -308,7 +320,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T16:23:36+00:00"
+   "predicted_at": "2026-12-14T18:57:03+00:00"
   },
   {
    "game_id": "0022600359",
@@ -344,13 +356,7 @@
     {
      "name": "Leonard Miller",
      "status": "Day-To-Day",
-     "note": "Miller (illness) is listed as out for Sunday's game versus Houston.",
-     "out": false
-    },
-    {
-     "name": "Norman Powell",
-     "status": "Day-To-Day",
-     "note": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
+     "note": "Miller (illness) is doubtful for Monday's game against the Heat.",
      "out": false
     },
     {
@@ -360,15 +366,8 @@
      "out": true
     }
    ],
-   "injuries_away": [
-    {
-     "name": "Pelle Larsson",
-     "status": "Day-To-Day",
-     "note": "Larsson (ankle) is questionable for Monday's game against the Bulls.",
-     "out": false
-    }
-   ],
-   "predicted_at": "2026-12-14T16:23:36+00:00"
+   "injuries_away": [],
+   "predicted_at": "2026-12-14T18:57:03+00:00"
   },
   {
    "game_id": "0022600360",
@@ -380,23 +379,23 @@
    "neutral": false,
    "home_name": "Dallas Mavericks",
    "away_name": "Milwaukee Bucks",
-   "home_win_prob": 0.7774,
-   "home_pts": 120.9,
-   "away_pts": 110.5,
+   "home_win_prob": 0.7725,
+   "home_pts": 120.7,
+   "away_pts": 110.6,
    "margin_pct": {
-    "5": -12.5,
-    "25": 1.4,
-    "50": 10.7,
-    "75": 19.8,
-    "95": 32.7
+    "5": -12.7,
+    "25": 1.1,
+    "50": 10.4,
+    "75": 19.5,
+    "95": 32.5
    },
-   "total_mean": 231.5,
+   "total_mean": 231.4,
    "total_pct": {
-    "5": 201.7,
-    "25": 219.3,
-    "50": 231.6,
-    "75": 243.8,
-    "95": 261.2
+    "5": 201.6,
+    "25": 219.1,
+    "50": 231.4,
+    "75": 243.6,
+    "95": 261.1
    },
    "rest_home": 4,
    "rest_away": 2,
@@ -440,12 +439,6 @@
    ],
    "injuries_away": [
     {
-     "name": "Kasparas Jaku\u010dionis",
-     "status": "Out",
-     "note": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
-     "out": true
-    },
-    {
      "name": "Gary Trent Jr.",
      "status": "Day-To-Day",
      "note": "Trent (groin) is listed as probable for Monday's game against the Mavericks.",
@@ -464,7 +457,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T16:23:36+00:00"
+   "predicted_at": "2026-12-14T18:57:03+00:00"
   },
   {
    "game_id": "0022600361",
@@ -560,7 +553,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T16:23:36+00:00"
+   "predicted_at": "2026-12-14T18:57:03+00:00"
   },
   {
    "game_id": "0022600362",
@@ -595,16 +588,22 @@
    "injuries_home": [],
    "injuries_away": [
     {
+     "name": "Miles McBride",
+     "status": "Out",
+     "note": "McBride (groin) has been ruled out for Monday's game against the Rockets.",
+     "out": true
+    },
+    {
+     "name": "Andre Drummond",
+     "status": "Day-To-Day",
+     "note": "Drummond (illness) has been downgraded to questionable for Monday's game against the Rockets.",
+     "out": false
+    },
+    {
      "name": "Jalen Brunson",
      "status": "Day-To-Day",
      "note": "Brunson is questionable for Monday's game against the Rockets due to left wrist soreness.",
      "out": false
-    },
-    {
-     "name": "Miles McBride",
-     "status": "Out",
-     "note": "McBride (groin) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
-     "out": true
     },
     {
      "name": "Jordan Clarkson",
@@ -613,7 +612,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T16:23:36+00:00"
+   "predicted_at": "2026-12-14T18:57:03+00:00"
   },
   {
    "game_id": "0022600363",
@@ -703,7 +702,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T16:23:36+00:00"
+   "predicted_at": "2026-12-14T18:57:03+00:00"
   },
   {
    "game_id": "0022600364",
@@ -715,15 +714,15 @@
    "neutral": false,
    "home_name": "Utah Jazz",
    "away_name": "Minnesota Timberwolves",
-   "home_win_prob": 0.4077,
+   "home_win_prob": 0.4057,
    "home_pts": 112.2,
-   "away_pts": 115.5,
+   "away_pts": 115.6,
    "margin_pct": {
-    "5": -26.2,
-    "25": -12.4,
-    "50": -3.1,
-    "75": 6.0,
-    "95": 19.0
+    "5": -26.3,
+    "25": -12.5,
+    "50": -3.2,
+    "75": 5.9,
+    "95": 18.9
    },
    "total_mean": 227.9,
    "total_pct": {
@@ -751,16 +750,16 @@
    ],
    "injuries_away": [
     {
+     "name": "Terrence Shannon Jr",
+     "status": "Out",
+     "note": "Shannon (wrist) has been ruled out for Monday's game against Utah.",
+     "out": true
+    },
+    {
      "name": "LaMelo Ball",
      "status": "Out",
      "note": "Ball (ankle) is trending toward playing in Monday's game against the Jazz, Jace Frederick of St. Paul Pioneer Press reports.",
      "out": true
-    },
-    {
-     "name": "Terrence Shannon Jr",
-     "status": "Day-To-Day",
-     "note": "Shannon (wrist) is listed as questionable for Monday's game against the Jazz.",
-     "out": false
     },
     {
      "name": "Joan Beringer",
@@ -787,7 +786,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T16:23:36+00:00"
+   "predicted_at": "2026-12-14T18:57:03+00:00"
   },
   {
    "game_id": "0022600365",
@@ -841,7 +840,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T16:23:36+00:00"
+   "predicted_at": "2026-12-14T18:57:03+00:00"
   }
  ]
 }
