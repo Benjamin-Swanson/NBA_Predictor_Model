@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T21:00:12+00:00",
+ "generated_at": "2026-12-14T23:19:09+00:00",
  "date": "2026-12-14",
  "ratings_through": "2026-12-13",
  "unmatched_injuries": [],
@@ -14,23 +14,23 @@
    "neutral": false,
    "home_name": "Charlotte Hornets",
    "away_name": "Toronto Raptors",
-   "home_win_prob": 0.6236,
-   "home_pts": 111.5,
-   "away_pts": 107.4,
+   "home_win_prob": 0.6425,
+   "home_pts": 112.0,
+   "away_pts": 107.2,
    "margin_pct": {
-    "5": -18.8,
-    "25": -4.9,
-    "50": 4.3,
-    "75": 13.5,
-    "95": 26.4
+    "5": -18.1,
+    "25": -4.3,
+    "50": 5.0,
+    "75": 14.1,
+    "95": 27.1
    },
-   "total_mean": 219.0,
+   "total_mean": 219.3,
    "total_pct": {
-    "5": 189.2,
-    "25": 206.8,
-    "50": 219.1,
-    "75": 231.3,
-    "95": 248.7
+    "5": 189.5,
+    "25": 207.0,
+    "50": 219.3,
+    "75": 231.5,
+    "95": 249.0
    },
    "rest_home": 2,
    "rest_away": 1,
@@ -45,9 +45,9 @@
    "injuries_away": [
     {
      "name": "Collin Murray-Boyles",
-     "status": "Day-To-Day",
-     "note": "Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
-     "out": false
+     "status": "Out",
+     "note": "Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports.",
+     "out": true
     },
     {
      "name": "RJ Barrett",
@@ -62,7 +62,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T21:00:12+00:00"
+   "predicted_at": "2026-12-14T23:19:09+00:00"
   },
   {
    "game_id": "0022600356",
@@ -96,6 +96,12 @@
    "rest_away": 1,
    "injuries_home": [
     {
+     "name": "Jalen Duren",
+     "status": "Out",
+     "note": "Duren (hamstring/ankle) is listed as out for Monday's game versus Brooklyn.",
+     "out": true
+    },
+    {
      "name": "Javonte Green",
      "status": "Out",
      "note": "Green (adductor) has been ruled out for Monday's game against the Nets.",
@@ -105,12 +111,6 @@
      "name": "Paul Reed",
      "status": "Out",
      "note": "Reed (ankle) has been ruled out for Monday's game against the Nets.",
-     "out": true
-    },
-    {
-     "name": "Jalen Duren",
-     "status": "Out",
-     "note": "Duren (hamstring, ankle) is doubtful for Monday's game against the Nets.",
      "out": true
     },
     {
@@ -146,7 +146,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T21:00:12+00:00"
+   "predicted_at": "2026-12-14T23:19:09+00:00"
   },
   {
    "game_id": "0022600357",
@@ -242,7 +242,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T21:00:12+00:00"
+   "predicted_at": "2026-12-14T23:19:09+00:00"
   },
   {
    "game_id": "0022600358",
@@ -320,7 +320,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T21:00:12+00:00"
+   "predicted_at": "2026-12-14T23:19:09+00:00"
   },
   {
    "game_id": "0022600359",
@@ -332,32 +332,32 @@
    "neutral": false,
    "home_name": "Chicago Bulls",
    "away_name": "Miami Heat",
-   "home_win_prob": 0.3711,
-   "home_pts": 112.7,
-   "away_pts": 117.3,
+   "home_win_prob": 0.3459,
+   "home_pts": 112.0,
+   "away_pts": 117.5,
    "margin_pct": {
-    "5": -27.5,
-    "25": -13.7,
-    "50": -4.4,
-    "75": 4.7,
-    "95": 17.7
+    "5": -28.5,
+    "25": -14.6,
+    "50": -5.3,
+    "75": 3.8,
+    "95": 16.7
    },
-   "total_mean": 230.2,
+   "total_mean": 229.6,
    "total_pct": {
-    "5": 200.3,
-    "25": 217.9,
-    "50": 230.2,
-    "75": 242.4,
-    "95": 259.8
+    "5": 199.8,
+    "25": 217.3,
+    "50": 229.6,
+    "75": 241.8,
+    "95": 259.3
    },
    "rest_home": 1,
    "rest_away": 2,
    "injuries_home": [
     {
      "name": "Leonard Miller",
-     "status": "Day-To-Day",
-     "note": "Miller (illness) is doubtful for Monday's game against the Heat.",
-     "out": false
+     "status": "Out",
+     "note": "Miller (illness) has been ruled out for Monday's game against the Heat.",
+     "out": true
     },
     {
      "name": "Caleb Wilson",
@@ -367,7 +367,7 @@
     }
    ],
    "injuries_away": [],
-   "predicted_at": "2026-12-14T21:00:12+00:00"
+   "predicted_at": "2026-12-14T23:19:09+00:00"
   },
   {
    "game_id": "0022600360",
@@ -379,38 +379,32 @@
    "neutral": false,
    "home_name": "Dallas Mavericks",
    "away_name": "Milwaukee Bucks",
-   "home_win_prob": 0.7823,
-   "home_pts": 120.9,
-   "away_pts": 110.2,
+   "home_win_prob": 0.7366,
+   "home_pts": 119.2,
+   "away_pts": 110.7,
    "margin_pct": {
-    "5": -12.2,
-    "25": 1.6,
-    "50": 10.9,
-    "75": 20.0,
-    "95": 33.0
+    "5": -14.4,
+    "25": -0.5,
+    "50": 8.7,
+    "75": 17.9,
+    "95": 30.8
    },
-   "total_mean": 231.2,
+   "total_mean": 230.0,
    "total_pct": {
-    "5": 201.3,
-    "25": 218.9,
-    "50": 231.2,
-    "75": 243.4,
-    "95": 260.8
+    "5": 200.1,
+    "25": 217.7,
+    "50": 230.0,
+    "75": 242.2,
+    "95": 259.6
    },
    "rest_home": 4,
    "rest_away": 2,
    "injuries_home": [
     {
      "name": "Kyrie Irving",
-     "status": "Day-To-Day",
-     "note": "Irving (thumb) is doubtful for Monday's game against the Bucks.",
-     "out": false
-    },
-    {
-     "name": "Moussa Ciss\u00e9",
-     "status": "Day-To-Day",
-     "note": "Cisse (shoulder) is questionable to play in Monday's game against the Bucks.",
-     "out": false
+     "status": "Out",
+     "note": "Irving (thumb) has been ruled out for Monday's game against Milwaukee.",
+     "out": true
     },
     {
      "name": "Sergio de Larrea",
@@ -457,7 +451,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T21:00:12+00:00"
+   "predicted_at": "2026-12-14T23:19:09+00:00"
   },
   {
    "game_id": "0022600361",
@@ -553,7 +547,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T21:00:12+00:00"
+   "predicted_at": "2026-12-14T23:19:09+00:00"
   },
   {
    "game_id": "0022600362",
@@ -625,7 +619,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T21:00:12+00:00"
+   "predicted_at": "2026-12-14T23:19:09+00:00"
   },
   {
    "game_id": "0022600363",
@@ -715,7 +709,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T21:00:12+00:00"
+   "predicted_at": "2026-12-14T23:19:09+00:00"
   },
   {
    "game_id": "0022600364",
@@ -799,7 +793,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T21:00:12+00:00"
+   "predicted_at": "2026-12-14T23:19:09+00:00"
   },
   {
    "game_id": "0022600365",
@@ -833,6 +827,12 @@
    "rest_away": 1,
    "injuries_home": [
     {
+     "name": "Bronny James",
+     "status": "Out",
+     "note": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",
+     "out": true
+    },
+    {
      "name": "Luka Don\u010di\u0107",
      "status": "Out",
      "note": "Doncic (calf) is out for Monday's game against the Pelicans.",
@@ -843,17 +843,17 @@
     {
      "name": "Bennedict Mathurin",
      "status": "Out",
-     "note": "Mathurin (foot) is out for Sunday's game against the Kings.",
+     "note": "Mathurin (foot) has been ruled out for Monday's game against the Lakers.",
      "out": true
     },
     {
      "name": "Karlo Matkovi\u0107",
      "status": "Out",
-     "note": "Matkovic (Achilles) has been ruled out for Sunday's game against the Kings.",
+     "note": "Matkovic (Achilles) has been ruled out for Monday's game against the Lakers.",
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T21:00:12+00:00"
+   "predicted_at": "2026-12-14T23:19:09+00:00"
   }
  ]
 }
