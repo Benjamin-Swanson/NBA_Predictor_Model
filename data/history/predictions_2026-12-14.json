@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T19:00:11+00:00",
+ "generated_at": "2026-12-14T21:00:12+00:00",
  "date": "2026-12-14",
  "ratings_through": "2026-12-13",
  "unmatched_injuries": [],
@@ -62,7 +62,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T19:00:11+00:00"
+   "predicted_at": "2026-12-14T21:00:12+00:00"
   },
   {
    "game_id": "0022600356",
@@ -146,7 +146,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T19:00:11+00:00"
+   "predicted_at": "2026-12-14T21:00:12+00:00"
   },
   {
    "game_id": "0022600357",
@@ -212,6 +212,12 @@
    ],
    "injuries_away": [
     {
+     "name": "Jaylen Brown",
+     "status": "Out",
+     "note": "Brown (hamstring) is targeting Thursday's game against Dallas for his return to game action, Shams Charania of ESPN reports.",
+     "out": true
+    },
+    {
      "name": "Joel Embiid",
      "status": "Day-To-Day",
      "note": "Embiid (hip) has been downgraded to probable for Monday's game against the Magic, Austin Krell of Vertical 76 reports.",
@@ -222,12 +228,6 @@
      "status": "Day-To-Day",
      "note": "Barlow (knee) is listed as probable for Monday's game against the Magic.",
      "out": false
-    },
-    {
-     "name": "Jaylen Brown",
-     "status": "Out",
-     "note": "Brown (hamstring) is listed as out for Monday's game versus Orlando.",
-     "out": true
     },
     {
      "name": "Dean Wade",
@@ -242,7 +242,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T19:00:11+00:00"
+   "predicted_at": "2026-12-14T21:00:12+00:00"
   },
   {
    "game_id": "0022600358",
@@ -320,7 +320,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T19:00:11+00:00"
+   "predicted_at": "2026-12-14T21:00:12+00:00"
   },
   {
    "game_id": "0022600359",
@@ -367,7 +367,7 @@
     }
    ],
    "injuries_away": [],
-   "predicted_at": "2026-12-14T19:00:11+00:00"
+   "predicted_at": "2026-12-14T21:00:12+00:00"
   },
   {
    "game_id": "0022600360",
@@ -379,23 +379,23 @@
    "neutral": false,
    "home_name": "Dallas Mavericks",
    "away_name": "Milwaukee Bucks",
-   "home_win_prob": 0.7725,
-   "home_pts": 120.7,
-   "away_pts": 110.6,
+   "home_win_prob": 0.7823,
+   "home_pts": 120.9,
+   "away_pts": 110.2,
    "margin_pct": {
-    "5": -12.7,
-    "25": 1.1,
-    "50": 10.4,
-    "75": 19.5,
-    "95": 32.5
+    "5": -12.2,
+    "25": 1.6,
+    "50": 10.9,
+    "75": 20.0,
+    "95": 33.0
    },
-   "total_mean": 231.4,
+   "total_mean": 231.2,
    "total_pct": {
-    "5": 201.6,
-    "25": 219.1,
-    "50": 231.4,
-    "75": 243.6,
-    "95": 261.1
+    "5": 201.3,
+    "25": 218.9,
+    "50": 231.2,
+    "75": 243.4,
+    "95": 260.8
    },
    "rest_home": 4,
    "rest_away": 2,
@@ -439,16 +439,16 @@
    ],
    "injuries_away": [
     {
-     "name": "Gary Trent Jr.",
-     "status": "Day-To-Day",
-     "note": "Trent (groin) is listed as probable for Monday's game against the Mavericks.",
-     "out": false
+     "name": "Kyle Kuzma",
+     "status": "Out",
+     "note": "Kuzma (adductor) has been ruled out for Monday's game at Dallas.",
+     "out": true
     },
     {
-     "name": "Kyle Kuzma",
-     "status": "Day-To-Day",
-     "note": "Kuzma (groin) is listed as questionable for Monday's game against the Mavericks.",
-     "out": false
+     "name": "Jaime Jaquez Jr.",
+     "status": "Out",
+     "note": "Jaquez (ankle) has been ruled out for Monday's game against the Mavericks.",
+     "out": true
     },
     {
      "name": "Myles Turner",
@@ -457,7 +457,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T19:00:11+00:00"
+   "predicted_at": "2026-12-14T21:00:12+00:00"
   },
   {
    "game_id": "0022600361",
@@ -553,7 +553,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T19:00:11+00:00"
+   "predicted_at": "2026-12-14T21:00:12+00:00"
   },
   {
    "game_id": "0022600362",
@@ -565,27 +565,40 @@
    "neutral": false,
    "home_name": "Houston Rockets",
    "away_name": "New York Knicks",
-   "home_win_prob": 0.6982,
-   "home_pts": 116.3,
-   "away_pts": 109.3,
+   "home_win_prob": 0.6701,
+   "home_pts": 115.3,
+   "away_pts": 109.4,
    "margin_pct": {
-    "5": -16.0,
-    "25": -2.1,
-    "50": 7.2,
-    "75": 16.3,
-    "95": 29.2
+    "5": -17.1,
+    "25": -3.2,
+    "50": 6.1,
+    "75": 15.2,
+    "95": 28.1
    },
-   "total_mean": 225.8,
+   "total_mean": 224.8,
    "total_pct": {
-    "5": 196.0,
-    "25": 213.5,
-    "50": 225.8,
-    "75": 238.0,
-    "95": 255.5
+    "5": 194.9,
+    "25": 212.5,
+    "50": 224.8,
+    "75": 237.0,
+    "95": 254.4
    },
    "rest_home": 1,
    "rest_away": 2,
-   "injuries_home": [],
+   "injuries_home": [
+    {
+     "name": "Fred VanVleet",
+     "status": "Out",
+     "note": "VanVleet (knee) has been ruled out for Monday's game against the Knicks.",
+     "out": true
+    },
+    {
+     "name": "Alperen Sengun",
+     "status": "Day-To-Day",
+     "note": "Sengun (illness) is listed as questionable for Monday's game against New York.",
+     "out": false
+    }
+   ],
    "injuries_away": [
     {
      "name": "Miles McBride",
@@ -612,7 +625,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T19:00:11+00:00"
+   "predicted_at": "2026-12-14T21:00:12+00:00"
   },
   {
    "game_id": "0022600363",
@@ -702,7 +715,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T19:00:11+00:00"
+   "predicted_at": "2026-12-14T21:00:12+00:00"
   },
   {
    "game_id": "0022600364",
@@ -750,6 +763,12 @@
    ],
    "injuries_away": [
     {
+     "name": "Jaylen Clark",
+     "status": "Out",
+     "note": "Clark (hamstring) has been ruled out for Monday's game against Utah.",
+     "out": true
+    },
+    {
      "name": "Terrence Shannon Jr",
      "status": "Out",
      "note": "Shannon (wrist) has been ruled out for Monday's game against Utah.",
@@ -768,12 +787,6 @@
      "out": false
     },
     {
-     "name": "Jaylen Clark",
-     "status": "Out",
-     "note": "Clark (hamstring) is listed as questionable for Monday's game against the Jazz.",
-     "out": true
-    },
-    {
      "name": "Donte DiVincenzo",
      "status": "Out",
      "note": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
@@ -786,7 +799,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T19:00:11+00:00"
+   "predicted_at": "2026-12-14T21:00:12+00:00"
   },
   {
    "game_id": "0022600365",
@@ -840,7 +853,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-14T19:00:11+00:00"
+   "predicted_at": "2026-12-14T21:00:12+00:00"
   }
  ]
 }
