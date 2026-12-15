@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T19:00:11+00:00",
+ "generated_at": "2026-12-15T21:02:16+00:00",
  "date": "2026-12-15",
  "ratings_through": "2026-12-14",
  "unmatched_injuries": [
@@ -115,6 +115,12 @@
    "rest_away": 3,
    "injuries_home": [
     {
+     "name": "Damian Lillard",
+     "status": "Out",
+     "note": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",
+     "out": true
+    },
+    {
      "name": "Yang Hansen",
      "status": "Out",
      "note": "Hansen (ankle) has been ruled out for Tuesday's game against Denver.",
@@ -124,12 +130,6 @@
      "name": "Jrue Holiday",
      "status": "Out",
      "note": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
-     "out": true
-    },
-    {
-     "name": "Damian Lillard",
-     "status": "Out",
-     "note": "Lillard (calf) is listed as doubtful for Tuesday's game versus Denver.",
      "out": true
     },
     {
