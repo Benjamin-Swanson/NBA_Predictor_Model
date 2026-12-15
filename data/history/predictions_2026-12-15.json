@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T17:11:29+00:00",
+ "generated_at": "2026-12-15T19:00:11+00:00",
  "date": "2026-12-15",
  "ratings_through": "2026-12-14",
  "unmatched_injuries": [
@@ -37,6 +37,12 @@
    "rest_home": 3,
    "rest_away": 2,
    "injuries_home": [
+    {
+     "name": "Evan Mobley",
+     "status": "Day-To-Day",
+     "note": "Mobley (illness) has been downgraded to questionable for Tuesday's game against the Spurs.",
+     "out": false
+    },
     {
      "name": "Nae'Qwan Tomlin",
      "status": "Out",
@@ -76,7 +82,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-15T17:11:29+00:00"
+   "predicted_at": "2026-12-15T19:00:11+00:00"
   },
   {
    "game_id": "0022600367",
@@ -154,7 +160,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-15T17:11:29+00:00"
+   "predicted_at": "2026-12-15T19:00:11+00:00"
   }
  ]
 }
