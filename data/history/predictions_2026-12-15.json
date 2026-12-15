@@ -1,0 +1,158 @@
+{
+ "generated_at": "2026-12-15T15:13:36+00:00",
+ "date": "2026-12-15",
+ "ratings_through": "2026-12-14",
+ "unmatched_injuries": [],
+ "games": [
+  {
+   "game_id": "0022600366",
+   "tip_utc": "2026-12-16T01:00:00Z",
+   "tip_et": "8:00 pm ET",
+   "arena": "Rocket Arena, Cleveland",
+   "home": "CLE",
+   "away": "SAS",
+   "neutral": false,
+   "home_name": "Cleveland Cavaliers",
+   "away_name": "San Antonio Spurs",
+   "home_win_prob": 0.3702,
+   "home_pts": 111.9,
+   "away_pts": 116.5,
+   "margin_pct": {
+    "5": -27.6,
+    "25": -13.7,
+    "50": -4.4,
+    "75": 4.7,
+    "95": 17.6
+   },
+   "total_mean": 228.5,
+   "total_pct": {
+    "5": 198.7,
+    "25": 216.2,
+    "50": 228.5,
+    "75": 240.7,
+    "95": 258.2
+   },
+   "rest_home": 3,
+   "rest_away": 2,
+   "injuries_home": [
+    {
+     "name": "Nae'Qwan Tomlin",
+     "status": "Out",
+     "note": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
+     "out": true
+    }
+   ],
+   "injuries_away": [
+    {
+     "name": "Dylan Harper",
+     "status": "Day-To-Day",
+     "note": "Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports.",
+     "out": false
+    },
+    {
+     "name": "Luke Kornet",
+     "status": "Out",
+     "note": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+     "out": true
+    },
+    {
+     "name": "Jayden Quaintance",
+     "status": "Out",
+     "note": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+     "out": true
+    },
+    {
+     "name": "De'Aaron Fox",
+     "status": "Out",
+     "note": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+     "out": true
+    },
+    {
+     "name": "Keldon Johnson",
+     "status": "Out",
+     "note": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+     "out": true
+    }
+   ],
+   "predicted_at": "2026-12-15T15:13:36+00:00"
+  },
+  {
+   "game_id": "0022600367",
+   "tip_utc": "2026-12-16T04:00:00Z",
+   "tip_et": "11:00 pm ET",
+   "arena": "Moda Center, Portland",
+   "home": "POR",
+   "away": "DEN",
+   "neutral": false,
+   "home_name": "Portland Trail Blazers",
+   "away_name": "Denver Nuggets",
+   "home_win_prob": 0.5098,
+   "home_pts": 114.6,
+   "away_pts": 114.5,
+   "margin_pct": {
+    "5": -22.8,
+    "25": -8.9,
+    "50": 0.4,
+    "75": 9.5,
+    "95": 22.4
+   },
+   "total_mean": 229.2,
+   "total_pct": {
+    "5": 199.4,
+    "25": 217.0,
+    "50": 229.3,
+    "75": 241.5,
+    "95": 258.9
+   },
+   "rest_home": 3,
+   "rest_away": 3,
+   "injuries_home": [
+    {
+     "name": "Yang Hansen",
+     "status": "Out",
+     "note": "Hansen (ankle) has been ruled out for Tuesday's game against Denver.",
+     "out": true
+    },
+    {
+     "name": "Jrue Holiday",
+     "status": "Out",
+     "note": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
+     "out": true
+    },
+    {
+     "name": "Damian Lillard",
+     "status": "Out",
+     "note": "Lillard (calf) is listed as doubtful for Tuesday's game versus Denver.",
+     "out": true
+    },
+    {
+     "name": "Toumani Camara",
+     "status": "Day-To-Day",
+     "note": "Camara (illness) is listed as questionable for Tuesday's game against the Nuggets.",
+     "out": false
+    },
+    {
+     "name": "V\u00edt Krej\u010d\u00ed",
+     "status": "Out",
+     "note": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",
+     "out": true
+    },
+    {
+     "name": "Shaedon Sharpe",
+     "status": "Out",
+     "note": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
+     "out": true
+    }
+   ],
+   "injuries_away": [
+    {
+     "name": "Spencer Jones",
+     "status": "Out",
+     "note": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
+     "out": true
+    }
+   ],
+   "predicted_at": "2026-12-15T15:13:36+00:00"
+  }
+ ]
+}
