@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T23:20:26+00:00",
+ "generated_at": "2026-12-16T02:19:54+00:00",
  "date": "2026-12-15",
  "ratings_through": "2026-12-14",
  "unmatched_injuries": [
@@ -16,33 +16,27 @@
    "neutral": false,
    "home_name": "Cleveland Cavaliers",
    "away_name": "San Antonio Spurs",
-   "home_win_prob": 0.3702,
-   "home_pts": 111.9,
-   "away_pts": 116.5,
+   "home_win_prob": 0.3974,
+   "home_pts": 112.2,
+   "away_pts": 115.9,
    "margin_pct": {
-    "5": -27.6,
-    "25": -13.7,
-    "50": -4.4,
-    "75": 4.7,
-    "95": 17.6
+    "5": -26.6,
+    "25": -12.7,
+    "50": -3.5,
+    "75": 5.7,
+    "95": 18.6
    },
-   "total_mean": 228.5,
+   "total_mean": 228.2,
    "total_pct": {
-    "5": 198.7,
-    "25": 216.2,
-    "50": 228.5,
-    "75": 240.7,
-    "95": 258.2
+    "5": 198.3,
+    "25": 215.9,
+    "50": 228.2,
+    "75": 240.4,
+    "95": 257.8
    },
    "rest_home": 3,
    "rest_away": 2,
    "injuries_home": [
-    {
-     "name": "Evan Mobley",
-     "status": "Day-To-Day",
-     "note": "Mobley (illness) has been downgraded to questionable for Tuesday's game against the Spurs.",
-     "out": false
-    },
     {
      "name": "Nae'Qwan Tomlin",
      "status": "Out",
@@ -53,9 +47,9 @@
    "injuries_away": [
     {
      "name": "Dylan Harper",
-     "status": "Day-To-Day",
-     "note": "Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports.",
-     "out": false
+     "status": "Out",
+     "note": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+     "out": true
     },
     {
      "name": "Luke Kornet",
