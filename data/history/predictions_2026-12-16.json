@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:53:06+00:00",
+ "generated_at": "2026-12-16T17:05:04+00:00",
  "date": "2026-12-16",
  "ratings_through": "2026-12-15",
  "unmatched_injuries": [
@@ -76,7 +76,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-16T16:53:06+00:00"
+   "predicted_at": "2026-12-16T17:05:04+00:00"
   },
   {
    "game_id": "0022600369",
@@ -136,7 +136,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-16T16:53:06+00:00"
+   "predicted_at": "2026-12-16T17:05:04+00:00"
   },
   {
    "game_id": "0022600370",
@@ -226,7 +226,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-16T16:53:06+00:00"
+   "predicted_at": "2026-12-16T17:05:04+00:00"
   },
   {
    "game_id": "0022600371",
@@ -316,7 +316,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-16T16:53:06+00:00"
+   "predicted_at": "2026-12-16T17:05:04+00:00"
   },
   {
    "game_id": "0022600372",
@@ -388,7 +388,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-16T16:53:06+00:00"
+   "predicted_at": "2026-12-16T17:05:04+00:00"
   },
   {
    "game_id": "0022600373",
@@ -478,7 +478,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-16T16:53:06+00:00"
+   "predicted_at": "2026-12-16T17:05:04+00:00"
   },
   {
    "game_id": "0022600374",
@@ -562,7 +562,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-16T16:53:06+00:00"
+   "predicted_at": "2026-12-16T17:05:04+00:00"
   },
   {
    "game_id": "0022600375",
@@ -622,7 +622,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-16T16:53:06+00:00"
+   "predicted_at": "2026-12-16T17:05:04+00:00"
   },
   {
    "game_id": "0022600376",
@@ -686,15 +686,8 @@
      "out": true
     }
    ],
-   "injuries_away": [
-    {
-     "name": "Nikola Jovi\u0107",
-     "status": "Day-To-Day",
-     "note": "Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.",
-     "out": false
-    }
-   ],
-   "predicted_at": "2026-12-16T16:53:06+00:00"
+   "injuries_away": [],
+   "predicted_at": "2026-12-16T17:05:04+00:00"
   },
   {
    "game_id": "0022600377",
@@ -760,7 +753,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-16T16:53:06+00:00"
+   "predicted_at": "2026-12-16T17:05:04+00:00"
   },
   {
    "game_id": "0022600378",
@@ -838,7 +831,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-16T16:53:06+00:00"
+   "predicted_at": "2026-12-16T17:05:04+00:00"
   },
   {
    "game_id": "0022600379",
@@ -910,7 +903,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-16T16:53:06+00:00"
+   "predicted_at": "2026-12-16T17:05:04+00:00"
   },
   {
    "game_id": "0022600380",
@@ -988,7 +981,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-16T16:53:06+00:00"
+   "predicted_at": "2026-12-16T17:05:04+00:00"
   }
  ]
 }

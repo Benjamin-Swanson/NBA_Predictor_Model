@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:53:06+00:00",
+ "generated_at": "2026-12-16T17:05:04+00:00",
  "date": "2026-12-16",
  "ratings_through": "2026-12-15",
  "unmatched_injuries": [
@@ -678,14 +678,7 @@
      "out": true
     }
    ],
-   "injuries_away": [
-    {
-     "name": "Nikola Jovi\u0107",
-     "status": "Day-To-Day",
-     "note": "Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.",
-     "out": false
-    }
-   ]
+   "injuries_away": []
   },
   {
    "game_id": "0022600377",
