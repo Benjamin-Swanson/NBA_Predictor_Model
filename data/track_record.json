@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-16T02:19:54+00:00",
- "n": 380,
- "accuracy": 0.6132,
- "log_loss": 0.6374,
- "brier": 0.2242,
- "margin_mae": 11.43,
- "band_coverage": 0.8816,
+ "updated": "2026-12-16T16:53:06+00:00",
+ "n": 382,
+ "accuracy": 0.6126,
+ "log_loss": 0.6372,
+ "brier": 0.224,
+ "margin_mae": 11.4,
+ "band_coverage": 0.8822,
  "buckets": [
   {
    "bucket": "50-60%",
-   "games": 107,
+   "games": 108,
    "predicted": 0.547,
-   "actual": 0.467
+   "actual": 0.463
   },
   {
    "bucket": "60-70%",
-   "games": 130,
+   "games": 131,
    "predicted": 0.65,
-   "actual": 0.577
+   "actual": 0.58
   },
   {
    "bucket": "70-80%",
@@ -33,6 +33,36 @@
   }
  ],
  "games": [
+  {
+   "date": "2026-12-15",
+   "game_id": "0022600367",
+   "away": "DEN",
+   "home": "POR",
+   "home_win_prob": 0.51,
+   "home_won": 0,
+   "pick": "POR",
+   "confidence": 0.51,
+   "correct": 0,
+   "proj": "114-115",
+   "final": "120-111",
+   "margin_err": -9.1,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-15",
+   "game_id": "0022600366",
+   "away": "SAS",
+   "home": "CLE",
+   "home_win_prob": 0.37,
+   "home_won": 0,
+   "pick": "SAS",
+   "confidence": 0.63,
+   "correct": 1,
+   "proj": "116-112",
+   "final": "117-113",
+   "margin_err": 0.6,
+   "in_band": 1
+  },
   {
    "date": "2026-12-14",
    "game_id": "0022600365",
