@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:05:04+00:00",
+ "generated_at": "2026-12-17T01:01:56+00:00",
  "date": "2026-12-16",
  "ratings_through": "2026-12-15",
  "unmatched_injuries": [
@@ -16,47 +16,47 @@
    "neutral": false,
    "home_name": "Boston Celtics",
    "away_name": "Washington Wizards",
-   "home_win_prob": 0.8628,
-   "home_pts": 117.2,
-   "away_pts": 101.9,
+   "home_win_prob": 0.8056,
+   "home_pts": 114.9,
+   "away_pts": 103.1,
    "margin_pct": {
-    "5": -7.7,
-    "25": 6.2,
-    "50": 15.5,
-    "75": 24.6,
-    "95": 37.5
+    "5": -11.1,
+    "25": 2.8,
+    "50": 12.0,
+    "75": 21.2,
+    "95": 34.1
    },
-   "total_mean": 219.2,
+   "total_mean": 218.1,
    "total_pct": {
-    "5": 189.4,
-    "25": 207.0,
-    "50": 219.3,
-    "75": 231.5,
-    "95": 248.9
+    "5": 188.3,
+    "25": 205.8,
+    "50": 218.1,
+    "75": 230.3,
+    "95": 247.8
    },
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
     {
      "name": "Payton Pritchard",
-     "status": "Day-To-Day",
-     "note": "Pritchard (personal) is listed as probable for Wednesday's game against Washington, per Zack Cox of the Boston Herald.",
-     "out": false
+     "status": "Out",
+     "note": "Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports.",
+     "out": true
+    },
+    {
+     "name": "Paul George",
+     "status": "Out",
+     "note": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",
+     "out": true
     },
     {
      "name": "Derrick White",
-     "status": "Day-To-Day",
-     "note": "White (rest) is listed as doubtful for Wednesday's game against Washington, per Justin Turpin of WEEI.com.",
-     "out": false
+     "status": "Out",
+     "note": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
+     "out": true
     }
    ],
    "injuries_away": [
-    {
-     "name": "Alex Sarr",
-     "status": "Day-To-Day",
-     "note": "Sarr (foot) is questionable for Wednesday's game against the Celtics.",
-     "out": false
-    },
     {
      "name": "Tristan Vuk\u010devi\u0107",
      "status": "Out",
@@ -146,27 +146,33 @@
    "neutral": false,
    "home_name": "Detroit Pistons",
    "away_name": "Phoenix Suns",
-   "home_win_prob": 0.6631,
-   "home_pts": 111.1,
-   "away_pts": 105.6,
+   "home_win_prob": 0.6517,
+   "home_pts": 110.9,
+   "away_pts": 105.7,
    "margin_pct": {
-    "5": -17.4,
-    "25": -3.5,
-    "50": 5.8,
-    "75": 14.9,
-    "95": 27.8
+    "5": -17.8,
+    "25": -3.9,
+    "50": 5.3,
+    "75": 14.5,
+    "95": 27.4
    },
-   "total_mean": 216.9,
+   "total_mean": 216.7,
    "total_pct": {
-    "5": 187.0,
-    "25": 204.6,
-    "50": 216.9,
-    "75": 229.1,
-    "95": 246.5
+    "5": 186.9,
+    "25": 204.4,
+    "50": 216.7,
+    "75": 228.9,
+    "95": 246.4
    },
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
+    {
+     "name": "Isaiah Joe",
+     "status": "Out",
+     "note": "Joe (illness) has been ruled out for Wednesday's game against the Suns.",
+     "out": true
+    },
     {
      "name": "Paul Reed",
      "status": "Out",
@@ -177,12 +183,6 @@
      "name": "Javonte Green",
      "status": "Out",
      "note": "Green (adductor) is out for Wednesday's game versus the Suns.",
-     "out": true
-    },
-    {
-     "name": "Jalen Duren",
-     "status": "Out",
-     "note": "Duren (ankle/hamstring) is listed as questionable for Wednesday's game against the Suns.",
      "out": true
     },
     {
@@ -202,7 +202,7 @@
     {
      "name": "Luke Kennard",
      "status": "Out",
-     "note": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
+     "note": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
      "out": true
     },
     {
@@ -235,23 +235,23 @@
    "neutral": false,
    "home_name": "Indiana Pacers",
    "away_name": "Golden State Warriors",
-   "home_win_prob": 0.5298,
-   "home_pts": 115.7,
-   "away_pts": 115.0,
+   "home_win_prob": 0.6117,
+   "home_pts": 116.0,
+   "away_pts": 112.3,
    "margin_pct": {
-    "5": -22.2,
-    "25": -8.3,
-    "50": 1.0,
-    "75": 10.1,
-    "95": 23.0
+    "5": -19.2,
+    "25": -5.4,
+    "50": 3.9,
+    "75": 13.0,
+    "95": 26.0
    },
-   "total_mean": 230.8,
+   "total_mean": 228.5,
    "total_pct": {
-    "5": 201.0,
-    "25": 218.5,
-    "50": 230.8,
-    "75": 243.0,
-    "95": 260.5
+    "5": 198.7,
+    "25": 216.2,
+    "50": 228.5,
+    "75": 240.7,
+    "95": 258.2
    },
    "rest_home": 3,
    "rest_away": 2,
@@ -261,12 +261,6 @@
      "status": "Out",
      "note": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
      "out": true
-    },
-    {
-     "name": "Tyrese Haliburton",
-     "status": "Day-To-Day",
-     "note": "Haliburton (calf) is questionable for Wednesday's game against the Warriors.",
-     "out": false
     },
     {
      "name": "Quenton Jackson",
@@ -283,16 +277,16 @@
    ],
    "injuries_away": [
     {
-     "name": "Stephen Curry",
-     "status": "Day-To-Day",
-     "note": "Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.",
-     "out": false
+     "name": "De'Anthony Melton",
+     "status": "Out",
+     "note": "Melton (knee) has been ruled out for Wednesday's game at Indiana.",
+     "out": true
     },
     {
-     "name": "Draymond Green",
-     "status": "Day-To-Day",
-     "note": "Green (shoulder) is listed as questionable for Wednesday's game against the Pacers.",
-     "out": false
+     "name": "Stephen Curry",
+     "status": "Out",
+     "note": "Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",
+     "out": true
     },
     {
      "name": "Moses Moody",
@@ -395,37 +389,31 @@
    "neutral": false,
    "home_name": "Brooklyn Nets",
    "away_name": "Dallas Mavericks",
-   "home_win_prob": 0.45,
-   "home_pts": 111.3,
-   "away_pts": 113.2,
+   "home_win_prob": 0.4958,
+   "home_pts": 111.5,
+   "away_pts": 111.9,
    "margin_pct": {
-    "5": -24.8,
-    "25": -10.9,
-    "50": -1.7,
-    "75": 7.5,
-    "95": 20.4
+    "5": -23.3,
+    "25": -9.4,
+    "50": -0.1,
+    "75": 9.0,
+    "95": 21.9
    },
-   "total_mean": 224.6,
+   "total_mean": 223.5,
    "total_pct": {
-    "5": 194.8,
-    "25": 212.4,
-    "50": 224.7,
-    "75": 236.9,
-    "95": 254.3
+    "5": 193.7,
+    "25": 211.3,
+    "50": 223.6,
+    "75": 235.8,
+    "95": 253.2
    },
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
     {
-     "name": "Day'Ron Sharpe",
-     "status": "Day-To-Day",
-     "note": "Sharpe is probable to play Wednesday against the Mavs due to soreness in his left knee, Erik Slater of ClutchPoints.com reports.",
-     "out": false
-    },
-    {
      "name": "Moritz Wagner",
      "status": "Out",
-     "note": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans.",
+     "note": "Wagner (knee) took contact in Wednesday's practice, Erik Slater of ClutchPoints.com reports.",
      "out": true
     },
     {
@@ -437,28 +425,28 @@
    ],
    "injuries_away": [
     {
-     "name": "Sergio de Larrea",
+     "name": "P.J. Washington",
      "status": "Out",
-     "note": "De Larrea (knee) is doubtful to play Wednesday in Brooklyn.",
+     "note": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
      "out": true
     },
     {
-     "name": "P.J. Washington",
-     "status": "Day-To-Day",
-     "note": "Washington (finger) is doubtful for Wednesday's game against the Nets.",
-     "out": false
-    },
-    {
-     "name": "Kyrie Irving",
-     "status": "Day-To-Day",
-     "note": "Irving (thumb) is questionable for Wednesday's game against the Nets.",
-     "out": false
+     "name": "Tobi Lawal",
+     "status": "Out",
+     "note": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets.",
+     "out": true
     },
     {
      "name": "Jett Howard",
-     "status": "Day-To-Day",
+     "status": "Out",
      "note": "Howard (calf) is available for Saturday's game against the Spurs.",
-     "out": false
+     "out": true
+    },
+    {
+     "name": "Sergio de Larrea",
+     "status": "Out",
+     "note": "De Larrea (knee) has been ruled out for Wednesday's game against the Nets.",
+     "out": true
     },
     {
      "name": "Dereck Lively II",
@@ -484,32 +472,38 @@
    "neutral": false,
    "home_name": "Toronto Raptors",
    "away_name": "San Antonio Spurs",
-   "home_win_prob": 0.5128,
-   "home_pts": 111.8,
-   "away_pts": 111.6,
+   "home_win_prob": 0.4663,
+   "home_pts": 110.8,
+   "away_pts": 112.1,
    "margin_pct": {
-    "5": -22.7,
-    "25": -8.8,
-    "50": 0.4,
-    "75": 9.6,
-    "95": 22.5
+    "5": -24.2,
+    "25": -10.4,
+    "50": -1.1,
+    "75": 8.0,
+    "95": 21.0
    },
-   "total_mean": 223.5,
+   "total_mean": 223.0,
    "total_pct": {
-    "5": 193.7,
-    "25": 211.2,
-    "50": 223.5,
-    "75": 235.7,
-    "95": 253.2
+    "5": 193.1,
+    "25": 210.7,
+    "50": 223.0,
+    "75": 235.2,
+    "95": 252.6
    },
    "rest_home": 2,
    "rest_away": 1,
    "injuries_home": [
     {
+     "name": "Jamison Battle",
+     "status": "Out",
+     "note": "Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports.",
+     "out": true
+    },
+    {
      "name": "Collin Murray-Boyles",
-     "status": "Day-To-Day",
-     "note": "Murray-Boyles (leg) is questionable for Wednesday against the Spurs, per Vivek Jacob of the Raptors' official site.",
-     "out": false
+     "status": "Out",
+     "note": "Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports.",
+     "out": true
     },
     {
      "name": "Kawhi Leonard",
@@ -527,15 +521,15 @@
    "injuries_away": [
     {
      "name": "Luke Kornet",
-     "status": "Day-To-Day",
-     "note": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-     "out": false
+     "status": "Out",
+     "note": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
+     "out": true
     },
     {
-     "name": "Dylan Harper",
-     "status": "Day-To-Day",
-     "note": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-     "out": false
+     "name": "Tobias Harris",
+     "status": "Out",
+     "note": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
+     "out": true
     },
     {
      "name": "Jayden Quaintance",
@@ -567,37 +561,31 @@
    "neutral": false,
    "home_name": "Chicago Bulls",
    "away_name": "Utah Jazz",
-   "home_win_prob": 0.6083,
-   "home_pts": 117.8,
-   "away_pts": 114.3,
+   "home_win_prob": 0.6336,
+   "home_pts": 118.5,
+   "away_pts": 114.1,
    "margin_pct": {
-    "5": -19.4,
-    "25": -5.5,
-    "50": 3.7,
-    "75": 12.9,
-    "95": 25.8
+    "5": -18.5,
+    "25": -4.6,
+    "50": 4.7,
+    "75": 13.8,
+    "95": 26.7
    },
-   "total_mean": 232.2,
+   "total_mean": 232.8,
    "total_pct": {
-    "5": 202.3,
-    "25": 219.9,
-    "50": 232.2,
-    "75": 244.4,
-    "95": 261.8
+    "5": 202.9,
+    "25": 220.5,
+    "50": 232.8,
+    "75": 245.0,
+    "95": 262.4
    },
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
     {
-     "name": "Leonard Miller",
-     "status": "Out",
-     "note": "Miller (illness) is questionable for Wednesday's game against the Jazz.",
-     "out": true
-    },
-    {
      "name": "Caleb Wilson",
      "status": "Out",
-     "note": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
+     "note": "Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports.",
      "out": true
     }
    ],
@@ -647,6 +635,12 @@
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
+    {
+     "name": "Quinten Post",
+     "status": "Out",
+     "note": "Post (ankle) has been ruled out for Wednesday's game against the Heat.",
+     "out": true
+    },
     {
      "name": "Karim L\u00f3pez",
      "status": "Out",
@@ -712,6 +706,12 @@
    "rest_away": 2,
    "injuries_home": [
     {
+     "name": "AJ Johnson",
+     "status": "Day-To-Day",
+     "note": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
+     "out": false
+    },
+    {
      "name": "Karlo Matkovi\u0107",
      "status": "Out",
      "note": "Matkovic (Achilles) won't play in Wednesday's game against the Knicks.",
@@ -726,15 +726,15 @@
    ],
    "injuries_away": [
     {
-     "name": "Mohamed Diawara",
+     "name": "Jordan Clarkson",
      "status": "Out",
-     "note": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
+     "note": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
      "out": true
     },
     {
-     "name": "Jordan Clarkson",
+     "name": "Mohamed Diawara",
      "status": "Out",
-     "note": "Clarkson (right plantar fasciitis) is out for Wednesday's game against the Pelicans.",
+     "note": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
      "out": true
     },
     {
@@ -755,32 +755,32 @@
    "neutral": false,
    "home_name": "Oklahoma City Thunder",
    "away_name": "Sacramento Kings",
-   "home_win_prob": 0.8552,
-   "home_pts": 122.9,
-   "away_pts": 108.1,
+   "home_win_prob": 0.8256,
+   "home_pts": 121.6,
+   "away_pts": 108.7,
    "margin_pct": {
-    "5": -8.1,
-    "25": 5.7,
-    "50": 15.0,
-    "75": 24.1,
-    "95": 37.1
+    "5": -10.0,
+    "25": 3.9,
+    "50": 13.1,
+    "75": 22.3,
+    "95": 35.2
    },
-   "total_mean": 231.1,
+   "total_mean": 230.4,
    "total_pct": {
-    "5": 201.3,
-    "25": 218.9,
-    "50": 231.2,
-    "75": 243.4,
-    "95": 260.8
+    "5": 200.6,
+    "25": 218.1,
+    "50": 230.4,
+    "75": 242.6,
+    "95": 260.1
    },
    "rest_home": 3,
    "rest_away": 3,
    "injuries_home": [
     {
      "name": "Isaiah Hartenstein",
-     "status": "Day-To-Day",
-     "note": "Hartenstein (back) is listed as questionable for Wednesday's game against the Kings.",
-     "out": false
+     "status": "Out",
+     "note": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
+     "out": true
     },
     {
      "name": "Jalen Williams",
@@ -809,12 +809,6 @@
    ],
    "injuries_away": [
     {
-     "name": "Keegan Murray",
-     "status": "Day-To-Day",
-     "note": "Murray (ankle) is listed as questionable for Wednesday's game against the Thunder.",
-     "out": false
-    },
-    {
      "name": "Ben Simmons",
      "status": "Out",
      "note": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
@@ -832,35 +826,40 @@
    "neutral": false,
    "home_name": "Houston Rockets",
    "away_name": "Milwaukee Bucks",
-   "home_win_prob": 0.8944,
-   "home_pts": 124.3,
-   "away_pts": 106.9,
+   "home_win_prob": 0.8976,
+   "home_pts": 124.6,
+   "away_pts": 106.8,
    "margin_pct": {
-    "5": -5.4,
-    "25": 8.4,
-    "50": 17.7,
-    "75": 26.8,
-    "95": 39.8
+    "5": -5.2,
+    "25": 8.7,
+    "50": 18.0,
+    "75": 27.1,
+    "95": 40.0
    },
-   "total_mean": 231.3,
+   "total_mean": 231.5,
    "total_pct": {
-    "5": 201.5,
-    "25": 219.1,
-    "50": 231.4,
-    "75": 243.6,
-    "95": 261.0
+    "5": 201.7,
+    "25": 219.2,
+    "50": 231.5,
+    "75": 243.7,
+    "95": 261.2
    },
    "rest_home": 2,
    "rest_away": 2,
-   "injuries_home": [
-    {
-     "name": "Alperen Sengun",
-     "status": "Day-To-Day",
-     "note": "Sengun (illness) is questionable to play in Wednesday's game against the Bucks.",
-     "out": false
-    }
-   ],
+   "injuries_home": [],
    "injuries_away": [
+    {
+     "name": "Kyle Kuzma",
+     "status": "Out",
+     "note": "Kuzma (groin) has been ruled out for Wednesday's game against the Rockets.",
+     "out": true
+    },
+    {
+     "name": "Nate Ament",
+     "status": "Out",
+     "note": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
+     "out": true
+    },
     {
      "name": "Kasparas Jaku\u010dionis",
      "status": "Out",
@@ -868,22 +867,10 @@
      "out": true
     },
     {
-     "name": "Nate Ament",
-     "status": "Day-To-Day",
-     "note": "Ament (back) is listed as questionable for Wednesday's game against the Rockets.",
-     "out": false
-    },
-    {
      "name": "Jaime Jaquez Jr.",
      "status": "Out",
      "note": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
      "out": true
-    },
-    {
-     "name": "Kyle Kuzma",
-     "status": "Day-To-Day",
-     "note": "Kuzma (right adductor injury management) is probable for Wednesday's game against the Rockets.",
-     "out": false
     },
     {
      "name": "Myles Turner",
@@ -903,44 +890,44 @@
    "neutral": false,
    "home_name": "Minnesota Timberwolves",
    "away_name": "Los Angeles Lakers",
-   "home_win_prob": 0.6038,
-   "home_pts": 114.0,
-   "away_pts": 110.7,
+   "home_win_prob": 0.5641,
+   "home_pts": 112.8,
+   "away_pts": 110.9,
    "margin_pct": {
-    "5": -19.6,
-    "25": -5.7,
-    "50": 3.6,
-    "75": 12.7,
-    "95": 25.6
+    "5": -20.9,
+    "25": -7.1,
+    "50": 2.2,
+    "75": 11.3,
+    "95": 24.3
    },
-   "total_mean": 224.8,
+   "total_mean": 223.8,
    "total_pct": {
-    "5": 195.0,
-    "25": 212.5,
-    "50": 224.8,
-    "75": 237.0,
-    "95": 254.5
+    "5": 194.0,
+    "25": 211.5,
+    "50": 223.8,
+    "75": 236.0,
+    "95": 253.5
    },
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
     {
      "name": "Terrence Shannon Jr",
-     "status": "Day-To-Day",
-     "note": "Shannon (wrist) is questionable for Wednesday's meeting with the Lakers.",
-     "out": false
-    },
-    {
-     "name": "Jaylen Clark",
      "status": "Out",
-     "note": "Clark (hamstring) is questionable to play Wednesday against the Lakers.",
+     "note": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.",
      "out": true
     },
     {
-     "name": "Joan Beringer",
+     "name": "Bones Hyland",
      "status": "Day-To-Day",
-     "note": "Beringer (knee) is questionable to play Wednesday against the Lakers.",
+     "note": "Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.",
      "out": false
+    },
+    {
+     "name": "Joan Beringer",
+     "status": "Out",
+     "note": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
+     "out": true
     },
     {
      "name": "Donte DiVincenzo",
@@ -957,16 +944,16 @@
    ],
    "injuries_away": [
     {
+     "name": "Cameron Carr",
+     "status": "Out",
+     "note": "Carr (illness) has been downgraded to questionable for Wednesday's game against Minnesota.",
+     "out": true
+    },
+    {
      "name": "Bronny James",
      "status": "Out",
      "note": "James (illness) is out for Wednesday's game in Minnesota.",
      "out": true
-    },
-    {
-     "name": "Luka Don\u010di\u0107",
-     "status": "Day-To-Day",
-     "note": "Doncic (calf) is questionable for Wednesday's game in Minnesota.",
-     "out": false
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:05:04+00:00",
+ "generated_at": "2026-12-17T01:01:56+00:00",
  "date": "2026-12-16",
  "ratings_through": "2026-12-15",
  "unmatched_injuries": [
@@ -843,46 +843,45 @@
    "neutral": false,
    "home_name": "Houston Rockets",
    "away_name": "Milwaukee Bucks",
-   "home_win_prob": 0.8944,
-   "home_pts": 124.3,
-   "away_pts": 106.9,
+   "home_win_prob": 0.8976,
+   "home_pts": 124.6,
+   "away_pts": 106.8,
    "margin_pct": {
-    "5": -5.4,
-    "25": 8.4,
-    "50": 17.7,
-    "75": 26.8,
-    "95": 39.8
+    "5": -5.2,
+    "25": 8.7,
+    "50": 18.0,
+    "75": 27.1,
+    "95": 40.0
    },
-   "total_mean": 231.3,
+   "total_mean": 231.5,
    "total_pct": {
-    "5": 201.5,
-    "25": 219.1,
-    "50": 231.4,
-    "75": 243.6,
-    "95": 261.0
+    "5": 201.7,
+    "25": 219.2,
+    "50": 231.5,
+    "75": 243.7,
+    "95": 261.2
    },
    "rest_home": 2,
    "rest_away": 2,
-   "injuries_home": [
-    {
-     "name": "Alperen Sengun",
-     "status": "Day-To-Day",
-     "note": "Sengun (illness) is questionable to play in Wednesday's game against the Bucks.",
-     "out": false
-    }
-   ],
+   "injuries_home": [],
    "injuries_away": [
+    {
+     "name": "Kyle Kuzma",
+     "status": "Out",
+     "note": "Kuzma (groin) has been ruled out for Wednesday's game against the Rockets.",
+     "out": true
+    },
+    {
+     "name": "Nate Ament",
+     "status": "Out",
+     "note": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
+     "out": true
+    },
     {
      "name": "Kasparas Jaku\u010dionis",
      "status": "Out",
      "note": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
      "out": true
-    },
-    {
-     "name": "Nate Ament",
-     "status": "Day-To-Day",
-     "note": "Ament (back) is listed as questionable for Wednesday's game against the Rockets.",
-     "out": false
     },
     {
      "name": "Jaime Jaquez Jr.",
@@ -891,19 +890,13 @@
      "out": true
     },
     {
-     "name": "Kyle Kuzma",
-     "status": "Day-To-Day",
-     "note": "Kuzma (right adductor injury management) is probable for Wednesday's game against the Rockets.",
-     "out": false
-    },
-    {
      "name": "Myles Turner",
      "status": "Out",
      "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
      "out": true
     }
    ],
-   "predicted_at": "2026-12-16T17:05:04+00:00"
+   "predicted_at": "2026-12-17T01:01:56+00:00"
   },
   {
    "game_id": "0022600380",
@@ -915,44 +908,44 @@
    "neutral": false,
    "home_name": "Minnesota Timberwolves",
    "away_name": "Los Angeles Lakers",
-   "home_win_prob": 0.6038,
-   "home_pts": 114.0,
-   "away_pts": 110.7,
+   "home_win_prob": 0.5641,
+   "home_pts": 112.8,
+   "away_pts": 110.9,
    "margin_pct": {
-    "5": -19.6,
-    "25": -5.7,
-    "50": 3.6,
-    "75": 12.7,
-    "95": 25.6
+    "5": -20.9,
+    "25": -7.1,
+    "50": 2.2,
+    "75": 11.3,
+    "95": 24.3
    },
-   "total_mean": 224.8,
+   "total_mean": 223.8,
    "total_pct": {
-    "5": 195.0,
-    "25": 212.5,
-    "50": 224.8,
-    "75": 237.0,
-    "95": 254.5
+    "5": 194.0,
+    "25": 211.5,
+    "50": 223.8,
+    "75": 236.0,
+    "95": 253.5
    },
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
     {
      "name": "Terrence Shannon Jr",
-     "status": "Day-To-Day",
-     "note": "Shannon (wrist) is questionable for Wednesday's meeting with the Lakers.",
-     "out": false
-    },
-    {
-     "name": "Jaylen Clark",
      "status": "Out",
-     "note": "Clark (hamstring) is questionable to play Wednesday against the Lakers.",
+     "note": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.",
      "out": true
     },
     {
-     "name": "Joan Beringer",
+     "name": "Bones Hyland",
      "status": "Day-To-Day",
-     "note": "Beringer (knee) is questionable to play Wednesday against the Lakers.",
+     "note": "Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.",
      "out": false
+    },
+    {
+     "name": "Joan Beringer",
+     "status": "Out",
+     "note": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
+     "out": true
     },
     {
      "name": "Donte DiVincenzo",
@@ -969,19 +962,19 @@
    ],
    "injuries_away": [
     {
+     "name": "Cameron Carr",
+     "status": "Out",
+     "note": "Carr (illness) has been downgraded to questionable for Wednesday's game against Minnesota.",
+     "out": true
+    },
+    {
      "name": "Bronny James",
      "status": "Out",
      "note": "James (illness) is out for Wednesday's game in Minnesota.",
      "out": true
-    },
-    {
-     "name": "Luka Don\u010di\u0107",
-     "status": "Day-To-Day",
-     "note": "Doncic (calf) is questionable for Wednesday's game in Minnesota.",
-     "out": false
     }
    ],
-   "predicted_at": "2026-12-16T17:05:04+00:00"
+   "predicted_at": "2026-12-17T01:01:56+00:00"
   }
  ]
 }
