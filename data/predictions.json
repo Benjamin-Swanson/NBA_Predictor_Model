@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:24:28+00:00",
+ "generated_at": "2026-12-18T23:31:43+00:00",
  "date": "2026-12-18",
  "ratings_through": "2026-12-17",
  "unmatched_injuries": [
@@ -40,7 +40,7 @@
     {
      "name": "Coby White",
      "status": "Out",
-     "note": "White (left calf) is out for Friday's game against the Thunder.",
+     "note": "Head coach Charles Lee said that White (calf injury management), who has been ruled out for Friday's game against the Thunder, will play Saturday against Portland, Will Palaszczuk of Sports Radio WFNZ reports.",
      "out": true
     },
     {
@@ -93,32 +93,32 @@
    "neutral": false,
    "home_name": "Washington Wizards",
    "away_name": "New York Knicks",
-   "home_win_prob": 0.3715,
-   "home_pts": 110.2,
-   "away_pts": 114.8,
+   "home_win_prob": 0.2919,
+   "home_pts": 107.6,
+   "away_pts": 115.2,
    "margin_pct": {
-    "5": -27.5,
-    "25": -13.7,
-    "50": -4.4,
-    "75": 4.7,
-    "95": 17.7
+    "5": -30.5,
+    "25": -16.7,
+    "50": -7.4,
+    "75": 1.7,
+    "95": 14.7
    },
-   "total_mean": 225.2,
+   "total_mean": 222.8,
    "total_pct": {
-    "5": 195.3,
-    "25": 212.9,
-    "50": 225.2,
-    "75": 237.4,
-    "95": 254.8
+    "5": 193.0,
+    "25": 210.6,
+    "50": 222.9,
+    "75": 235.1,
+    "95": 252.5
    },
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
     {
-     "name": "Alex Sarr",
-     "status": "Day-To-Day",
-     "note": "Sarr (illness) has been downgraded to questionable for Friday's game against the Knicks.",
-     "out": false
+     "name": "Anthony Davis",
+     "status": "Out",
+     "note": "Davis (back) has been ruled out for Friday's game against the Knicks.",
+     "out": true
     },
     {
      "name": "Tristan Vuk\u010devi\u0107",
@@ -143,7 +143,13 @@
     {
      "name": "Mohamed Diawara",
      "status": "Out",
-     "note": "Diawara (calf) has been ruled out for Friday's game against the Wizards.",
+     "note": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
+     "out": true
+    },
+    {
+     "name": "Landry Shamet",
+     "status": "Out",
+     "note": "Shamet won't play Friday against the Wizards due to a right calf injury.",
      "out": true
     },
     {
@@ -170,38 +176,32 @@
    "neutral": false,
    "home_name": "Toronto Raptors",
    "away_name": "Golden State Warriors",
-   "home_win_prob": 0.5572,
-   "home_pts": 112.6,
-   "away_pts": 110.9,
+   "home_win_prob": 0.6009,
+   "home_pts": 113.2,
+   "away_pts": 110.0,
    "margin_pct": {
-    "5": -21.2,
-    "25": -7.3,
-    "50": 1.9,
-    "75": 11.1,
-    "95": 24.0
+    "5": -19.6,
+    "25": -5.8,
+    "50": 3.5,
+    "75": 12.6,
+    "95": 25.5
    },
-   "total_mean": 223.6,
+   "total_mean": 223.3,
    "total_pct": {
-    "5": 193.8,
-    "25": 211.3,
-    "50": 223.6,
-    "75": 235.8,
-    "95": 253.3
+    "5": 193.5,
+    "25": 211.1,
+    "50": 223.4,
+    "75": 235.6,
+    "95": 253.0
    },
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
     {
-     "name": "Collin Murray-Boyles",
-     "status": "Out",
-     "note": "Murray-Boyles (shin) is questionable for Friday's game against the Warriors.",
-     "out": true
-    },
-    {
      "name": "Jamison Battle",
-     "status": "Day-To-Day",
-     "note": "Battle (back) is questionable for Friday's game against the Warriors.",
-     "out": false
+     "status": "Out",
+     "note": "Battle (back) won't play in Friday's game against the Warriors, Blake Murphy of Sportsnet.ca reports.",
+     "out": true
     },
     {
      "name": "Scottie Barnes",
@@ -230,16 +230,16 @@
    ],
    "injuries_away": [
     {
+     "name": "De'Anthony Melton",
+     "status": "Out",
+     "note": "Melton (knee) has been ruled out for Friday's game at Toronto.",
+     "out": true
+    },
+    {
      "name": "Draymond Green",
      "status": "Out",
      "note": "Green (abdomen) has been ruled out for Friday's game against the Raptors.",
      "out": true
-    },
-    {
-     "name": "De'Anthony Melton",
-     "status": "Day-To-Day",
-     "note": "Melton (left knee soreness) is questionable for Friday's game against Toronto, Luca Evans of the San Francisco Chronicle reports.",
-     "out": false
     },
     {
      "name": "Stephen Curry",
@@ -336,32 +336,32 @@
    "neutral": false,
    "home_name": "Brooklyn Nets",
    "away_name": "Orlando Magic",
-   "home_win_prob": 0.5141,
-   "home_pts": 107.8,
-   "away_pts": 107.6,
+   "home_win_prob": 0.5274,
+   "home_pts": 107.9,
+   "away_pts": 107.2,
    "margin_pct": {
-    "5": -22.7,
-    "25": -8.8,
-    "50": 0.5,
-    "75": 9.6,
-    "95": 22.5
+    "5": -22.2,
+    "25": -8.4,
+    "50": 0.9,
+    "75": 10.0,
+    "95": 23.0
    },
-   "total_mean": 215.5,
+   "total_mean": 215.3,
    "total_pct": {
-    "5": 185.7,
-    "25": 203.2,
-    "50": 215.5,
-    "75": 227.7,
-    "95": 245.2
+    "5": 185.5,
+    "25": 203.0,
+    "50": 215.3,
+    "75": 227.5,
+    "95": 245.0
    },
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
     {
      "name": "Egor D\u00ebmin",
-     "status": "Day-To-Day",
-     "note": "Demin (illness) has been downgraded to questionable for Friday's game against the Magic, Sharif Phillips-Keaton of USA Today reports.",
-     "out": false
+     "status": "Out",
+     "note": "Demin won't play in Friday's game against the Magic due to an illness, Erik Slater of ClutchPoints.com reports.",
+     "out": true
     },
     {
      "name": "Nolan Traore",
@@ -373,9 +373,9 @@
    "injuries_away": [
     {
      "name": "Wendell Carter Jr.",
-     "status": "Day-To-Day",
-     "note": "Carter accumulated 11 points (4-6 FG, 3-4 3Pt) and eight rebounds across 21 minutes during Wednesday's 130-112 loss to Cleveland.",
-     "out": false
+     "status": "Out",
+     "note": "Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.",
+     "out": true
     },
     {
      "name": "Noah Penda",
@@ -490,51 +490,51 @@
    "neutral": false,
    "home_name": "Miami Heat",
    "away_name": "Los Angeles Clippers",
-   "home_win_prob": 0.7297,
-   "home_pts": 115.6,
-   "away_pts": 107.3,
+   "home_win_prob": 0.6851,
+   "home_pts": 114.3,
+   "away_pts": 107.9,
    "margin_pct": {
-    "5": -14.7,
-    "25": -0.8,
-    "50": 8.4,
-    "75": 17.6,
-    "95": 30.5
+    "5": -16.5,
+    "25": -2.7,
+    "50": 6.6,
+    "75": 15.7,
+    "95": 28.7
    },
-   "total_mean": 223.0,
+   "total_mean": 222.3,
    "total_pct": {
-    "5": 193.2,
-    "25": 210.8,
-    "50": 223.1,
-    "75": 235.3,
-    "95": 252.7
+    "5": 192.4,
+    "25": 210.0,
+    "50": 222.3,
+    "75": 234.5,
+    "95": 251.9
    },
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
     {
+     "name": "Davion Mitchell",
+     "status": "Out",
+     "note": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",
+     "out": true
+    },
+    {
      "name": "Andrew Wiggins",
      "status": "Out",
      "note": "Wiggins (personal) is out for Friday's game against the Clippers.",
      "out": true
-    },
-    {
-     "name": "Davion Mitchell",
-     "status": "Day-To-Day",
-     "note": "Mitchell (bilateral hamstring soreness) is doubtful for Friday's game against the Clippers.",
-     "out": false
     }
    ],
    "injuries_away": [
     {
-     "name": "Zeke Nnaji",
+     "name": "Aaron Gordon",
      "status": "Out",
-     "note": "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
+     "note": "Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly of ClutchPoints.com reports.",
      "out": true
     },
     {
-     "name": "Aaron Gordon",
+     "name": "Zeke Nnaji",
      "status": "Out",
-     "note": "Gordon is out for Friday's game against Miami, per Tomer Azarly of ClutchPoints.com.",
+     "note": "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
      "out": true
     },
     {
@@ -913,7 +913,7 @@
     {
      "name": "Noa Essengue",
      "status": "Day-To-Day",
-     "note": "Essengue (neck) is probable to play Friday against the Spurs.",
+     "note": "Essengue (neck) is questionable to play Friday against the Spurs.",
      "out": false
     },
     {
