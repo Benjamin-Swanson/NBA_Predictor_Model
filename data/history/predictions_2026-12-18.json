@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:03:44+00:00",
+ "generated_at": "2026-12-18T19:24:28+00:00",
  "date": "2026-12-18",
  "ratings_through": "2026-12-17",
  "unmatched_injuries": [
@@ -82,7 +82,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-18T17:03:44+00:00"
+   "predicted_at": "2026-12-18T19:24:28+00:00"
   },
   {
    "game_id": "0022600386",
@@ -115,6 +115,12 @@
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
+    {
+     "name": "Alex Sarr",
+     "status": "Day-To-Day",
+     "note": "Sarr (illness) has been downgraded to questionable for Friday's game against the Knicks.",
+     "out": false
+    },
     {
      "name": "Tristan Vuk\u010devi\u0107",
      "status": "Out",
@@ -154,7 +160,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-18T17:03:44+00:00"
+   "predicted_at": "2026-12-18T19:24:28+00:00"
   },
   {
    "game_id": "0022600390",
@@ -166,23 +172,23 @@
    "neutral": false,
    "home_name": "Toronto Raptors",
    "away_name": "Golden State Warriors",
-   "home_win_prob": 0.5332,
-   "home_pts": 112.5,
-   "away_pts": 111.6,
+   "home_win_prob": 0.5572,
+   "home_pts": 112.6,
+   "away_pts": 110.9,
    "margin_pct": {
-    "5": -22.0,
-    "25": -8.2,
-    "50": 1.1,
-    "75": 10.2,
-    "95": 23.2
+    "5": -21.2,
+    "25": -7.3,
+    "50": 1.9,
+    "75": 11.1,
+    "95": 24.0
    },
-   "total_mean": 224.2,
+   "total_mean": 223.6,
    "total_pct": {
-    "5": 194.4,
-    "25": 212.0,
-    "50": 224.3,
-    "75": 236.5,
-    "95": 253.9
+    "5": 193.8,
+    "25": 211.3,
+    "50": 223.6,
+    "75": 235.8,
+    "95": 253.3
    },
    "rest_home": 2,
    "rest_away": 2,
@@ -227,9 +233,9 @@
    "injuries_away": [
     {
      "name": "Draymond Green",
-     "status": "Day-To-Day",
-     "note": "Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
-     "out": false
+     "status": "Out",
+     "note": "Green (abdomen) has been ruled out for Friday's game against the Raptors.",
+     "out": true
     },
     {
      "name": "De'Anthony Melton",
@@ -262,7 +268,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-18T17:03:44+00:00"
+   "predicted_at": "2026-12-18T19:24:28+00:00"
   },
   {
    "game_id": "0022600387",
@@ -322,7 +328,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-18T17:03:44+00:00"
+   "predicted_at": "2026-12-18T19:24:28+00:00"
   },
   {
    "game_id": "0022600388",
@@ -370,6 +376,12 @@
    ],
    "injuries_away": [
     {
+     "name": "Wendell Carter Jr.",
+     "status": "Day-To-Day",
+     "note": "Carter accumulated 11 points (4-6 FG, 3-4 3Pt) and eight rebounds across 21 minutes during Wednesday's 130-112 loss to Cleveland.",
+     "out": false
+    },
+    {
      "name": "Noah Penda",
      "status": "Out",
      "note": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
@@ -400,7 +412,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-18T17:03:44+00:00"
+   "predicted_at": "2026-12-18T19:24:28+00:00"
   },
   {
    "game_id": "0022600389",
@@ -434,9 +446,15 @@
    "rest_away": 2,
    "injuries_home": [
     {
+     "name": "Javonte Green",
+     "status": "Out",
+     "note": "Green (adductor) has been ruled out for Friday's game against the Cavaliers.",
+     "out": true
+    },
+    {
      "name": "Paul Reed",
      "status": "Out",
-     "note": "Reed (right ankle sprain) is doubtful for Friday's matchup against the Cavaliers, per Hunter Patterson of The Athletic.",
+     "note": "Reed (ankle) has been ruled out for Friday's game against the Cavaliers.",
      "out": true
     },
     {
@@ -444,12 +462,6 @@
      "status": "Day-To-Day",
      "note": "Joe (illness) is listed as questionable for Friday's game against the Cavaliers.",
      "out": false
-    },
-    {
-     "name": "Javonte Green",
-     "status": "Out",
-     "note": "Green (adductor) is listed as doubtful for Friday's game against Cleveland.",
-     "out": true
     },
     {
      "name": "Cade Cunningham",
@@ -472,7 +484,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-18T17:03:44+00:00"
+   "predicted_at": "2026-12-18T19:24:28+00:00"
   },
   {
    "game_id": "0022600385",
@@ -484,27 +496,40 @@
    "neutral": false,
    "home_name": "Miami Heat",
    "away_name": "Los Angeles Clippers",
-   "home_win_prob": 0.743,
-   "home_pts": 116.1,
+   "home_win_prob": 0.7297,
+   "home_pts": 115.6,
    "away_pts": 107.3,
    "margin_pct": {
-    "5": -14.2,
-    "25": -0.3,
-    "50": 9.0,
-    "75": 18.1,
-    "95": 31.0
+    "5": -14.7,
+    "25": -0.8,
+    "50": 8.4,
+    "75": 17.6,
+    "95": 30.5
    },
-   "total_mean": 223.6,
+   "total_mean": 223.0,
    "total_pct": {
-    "5": 193.7,
-    "25": 211.3,
-    "50": 223.6,
-    "75": 235.8,
-    "95": 253.2
+    "5": 193.2,
+    "25": 210.8,
+    "50": 223.1,
+    "75": 235.3,
+    "95": 252.7
    },
    "rest_home": 2,
    "rest_away": 2,
-   "injuries_home": [],
+   "injuries_home": [
+    {
+     "name": "Andrew Wiggins",
+     "status": "Out",
+     "note": "Wiggins (personal) is out for Friday's game against the Clippers.",
+     "out": true
+    },
+    {
+     "name": "Davion Mitchell",
+     "status": "Day-To-Day",
+     "note": "Mitchell (bilateral hamstring soreness) is doubtful for Friday's game against the Clippers.",
+     "out": false
+    }
+   ],
    "injuries_away": [
     {
      "name": "Zeke Nnaji",
@@ -531,7 +556,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-18T17:03:44+00:00"
+   "predicted_at": "2026-12-18T19:24:28+00:00"
   },
   {
    "game_id": "0022600391",
@@ -609,7 +634,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-18T17:03:44+00:00"
+   "predicted_at": "2026-12-18T19:24:28+00:00"
   },
   {
    "game_id": "0022600392",
@@ -621,27 +646,39 @@
    "neutral": false,
    "home_name": "Milwaukee Bucks",
    "away_name": "Phoenix Suns",
-   "home_win_prob": 0.3605,
-   "home_pts": 112.0,
+   "home_win_prob": 0.3626,
+   "home_pts": 112.1,
    "away_pts": 117.0,
    "margin_pct": {
-    "5": -27.9,
-    "25": -14.1,
-    "50": -4.8,
-    "75": 4.3,
-    "95": 17.3
+    "5": -27.8,
+    "25": -14.0,
+    "50": -4.7,
+    "75": 4.4,
+    "95": 17.4
    },
-   "total_mean": 229.1,
+   "total_mean": 229.2,
    "total_pct": {
-    "5": 199.3,
+    "5": 199.4,
     "25": 216.9,
     "50": 229.2,
     "75": 241.4,
-    "95": 258.8
+    "95": 258.9
    },
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
+    {
+     "name": "Nate Ament",
+     "status": "Out",
+     "note": "Ament (back) is listed as out for Friday's game against the Suns.",
+     "out": true
+    },
+    {
+     "name": "Caris LeVert",
+     "status": "Day-To-Day",
+     "note": "LeVert (left knee soreness) is questionable for Friday's game against Phoenix.",
+     "out": false
+    },
     {
      "name": "Tyler Herro",
      "status": "Day-To-Day",
@@ -649,22 +686,10 @@
      "out": false
     },
     {
-     "name": "Kyle Kuzma",
-     "status": "Out",
-     "note": "Kuzma (groin) is listed as probable for Friday's game against the Suns.",
-     "out": true
-    },
-    {
      "name": "Jaime Jaquez Jr.",
      "status": "Out",
      "note": "Jaquez (ankle) is listed as out for Friday's game versus Phoenix.",
      "out": true
-    },
-    {
-     "name": "Nate Ament",
-     "status": "Day-To-Day",
-     "note": "Ament (back) is listed as doubtful for Friday's game against the Suns.",
-     "out": false
     },
     {
      "name": "Myles Turner",
@@ -699,7 +724,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-18T17:03:44+00:00"
+   "predicted_at": "2026-12-18T19:24:28+00:00"
   },
   {
    "game_id": "0022600393",
@@ -735,20 +760,8 @@
     {
      "name": "Terrence Shannon Jr",
      "status": "Out",
-     "note": "Shannon (wrist) is listed as questionable for Friday's game against the Lakers.",
+     "note": "Shannon (wrist) has been ruled out for Friday's game against the Lakers.",
      "out": true
-    },
-    {
-     "name": "Jonathan Kuminga",
-     "status": "Day-To-Day",
-     "note": "Kuminga (foot) is listed as questionable for Friday's game against the Lakers.",
-     "out": false
-    },
-    {
-     "name": "Bones Hyland",
-     "status": "Day-To-Day",
-     "note": "Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-     "out": false
     },
     {
      "name": "Joan Beringer",
@@ -783,7 +796,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-18T17:03:44+00:00"
+   "predicted_at": "2026-12-18T19:24:28+00:00"
   },
   {
    "game_id": "0022600394",
@@ -795,27 +808,33 @@
    "neutral": false,
    "home_name": "New Orleans Pelicans",
    "away_name": "Sacramento Kings",
-   "home_win_prob": 0.6844,
-   "home_pts": 116.7,
-   "away_pts": 110.3,
+   "home_win_prob": 0.6646,
+   "home_pts": 116.3,
+   "away_pts": 110.6,
    "margin_pct": {
-    "5": -16.5,
-    "25": -2.7,
-    "50": 6.6,
-    "75": 15.7,
-    "95": 28.7
+    "5": -17.3,
+    "25": -3.4,
+    "50": 5.8,
+    "75": 15.0,
+    "95": 27.9
    },
-   "total_mean": 227.1,
+   "total_mean": 227.0,
    "total_pct": {
-    "5": 197.3,
-    "25": 214.8,
-    "50": 227.1,
-    "75": 239.3,
-    "95": 256.8
+    "5": 197.2,
+    "25": 214.7,
+    "50": 227.0,
+    "75": 239.2,
+    "95": 256.7
    },
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
+    {
+     "name": "Bryce McGowens",
+     "status": "Out",
+     "note": "McGowens (illness) is out for Friday's game against the Kings.",
+     "out": true
+    },
     {
      "name": "Bennedict Mathurin",
      "status": "Out",
@@ -827,12 +846,6 @@
      "status": "Out",
      "note": "Matkovic (Achilles) has been ruled out for Friday's game against the Kings.",
      "out": true
-    },
-    {
-     "name": "Bryce McGowens",
-     "status": "Day-To-Day",
-     "note": "McGowens (illness) is questionable for Friday's game against the Kings.",
-     "out": false
     },
     {
      "name": "AJ Johnson",
@@ -855,7 +868,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-18T17:03:44+00:00"
+   "predicted_at": "2026-12-18T19:24:28+00:00"
   },
   {
    "game_id": "0022600395",
@@ -921,7 +934,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-18T17:03:44+00:00"
+   "predicted_at": "2026-12-18T19:24:28+00:00"
   }
  ]
 }
