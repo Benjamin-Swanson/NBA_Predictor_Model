@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T02:16:56+00:00",
- "n": 397,
- "accuracy": 0.6171,
- "log_loss": 0.6347,
- "brier": 0.223,
- "margin_mae": 11.42,
- "band_coverage": 0.8816,
+ "updated": "2026-12-18T16:12:40+00:00",
+ "n": 398,
+ "accuracy": 0.6156,
+ "log_loss": 0.6354,
+ "brier": 0.2234,
+ "margin_mae": 11.41,
+ "band_coverage": 0.8819,
  "buckets": [
   {
    "bucket": "50-60%",
@@ -15,9 +15,9 @@
   },
   {
    "bucket": "60-70%",
-   "games": 136,
+   "games": 137,
    "predicted": 0.649,
-   "actual": 0.588
+   "actual": 0.584
   },
   {
    "bucket": "70-80%",
@@ -35,6 +35,21 @@
  "games": [
   {
    "date": "2026-12-17",
+   "game_id": "0022600383",
+   "away": "ATL",
+   "home": "DEN",
+   "home_win_prob": 0.606,
+   "home_won": 0,
+   "pick": "DEN",
+   "confidence": 0.606,
+   "correct": 0,
+   "proj": "112-115",
+   "final": "122-115",
+   "margin_err": -10.4,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-17",
    "game_id": "0022600382",
    "away": "DAL",
    "home": "PHI",
@@ -44,8 +59,8 @@
    "confidence": 0.666,
    "correct": 1,
    "proj": "108-114",
-   "final": "55-59",
-   "margin_err": -1.6,
+   "final": "108-111",
+   "margin_err": -2.6,
    "in_band": 1
   },
   {
@@ -59,8 +74,8 @@
    "confidence": 0.572,
    "correct": 1,
    "proj": "114-112",
-   "final": "62-47",
-   "margin_err": -12.5,
+   "final": "108-100",
+   "margin_err": -5.5,
    "in_band": 1
   },
   {
