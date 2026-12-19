@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:44:51+00:00",
+ "generated_at": "2026-12-19T19:53:02+00:00",
  "date": "2026-12-19",
  "ratings_through": "2026-12-18",
  "unmatched_injuries": [
@@ -40,7 +40,7 @@
     {
      "name": "Brandon Miller",
      "status": "Day-To-Day",
-     "note": "Miller exited Friday's 121-109 win over the Thunder at halftime due to concussion-like symptoms, ending the game with seven points (2-9 FG, 1-6 3Pt, 2-2 FT), five rebounds and four assists across 16 minutes.",
+     "note": "Miller (concussion-like symptoms) is listed as probable for Saturday's game against the Trail Blazers.",
      "out": false
     },
     {
@@ -155,7 +155,7 @@
     {
      "name": "Wendell Carter Jr.",
      "status": "Day-To-Day",
-     "note": "Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.",
+     "note": "Carter (ankle) is listed as questionable for Saturday's game in Atlanta.",
      "out": false
     },
     {
@@ -222,21 +222,21 @@
    "rest_away": 1,
    "injuries_home": [
     {
-     "name": "Jett Howard",
-     "status": "Out",
-     "note": "Howard (knee) has been ruled out for Saturday's game against the Bulls.",
-     "out": true
-    },
-    {
      "name": "Sergio de Larrea",
      "status": "Out",
-     "note": "De Larrea (knee) is listed as questionable for Saturday's game against the Bulls.",
+     "note": "De Larrea (knee) is listed as doubtful for Saturday's game against the Bulls.",
      "out": true
     },
     {
      "name": "Tarik Biberovi\u0107",
      "status": "Out",
-     "note": "Biberovic (heel) is doubtful to play Saturday against the Bulls.",
+     "note": "Biberovic (heel) has been ruled out for Saturday's game against Chicago.",
+     "out": true
+    },
+    {
+     "name": "Jett Howard",
+     "status": "Out",
+     "note": "Howard (knee) has been ruled out for Saturday's game against the Bulls.",
      "out": true
     },
     {
@@ -260,9 +260,39 @@
    ],
    "injuries_away": [
     {
+     "name": "Norman Powell",
+     "status": "Day-To-Day",
+     "note": "Powell ended Friday's 111-107 win over the Spurs with 24 points (6-16 FG, 4-8 3Pt, 8-10 FT), one rebound, one assist and one steal across 31 minutes.",
+     "out": false
+    },
+    {
+     "name": "Patrick Williams",
+     "status": "Day-To-Day",
+     "note": "Williams (hamstring) is listed as probable for Saturday's game against the Mavericks.",
+     "out": false
+    },
+    {
+     "name": "Jalen Smith",
+     "status": "Day-To-Day",
+     "note": "Smith (calf) is listed as doubtful for Saturday's game versus Dallas.",
+     "out": false
+    },
+    {
+     "name": "Tre Jones",
+     "status": "Day-To-Day",
+     "note": "Jones is questionable for Saturday's game against Dallas due to an illness.",
+     "out": false
+    },
+    {
      "name": "Noa Essengue",
      "status": "Day-To-Day",
-     "note": "Essengue (neck) is out for Friday's game against the Spurs.",
+     "note": "Essengue is listed as questionable for Saturday's game against the Mavericks due to a left pelvic contusion.",
+     "out": false
+    },
+    {
+     "name": "Josh Giddey",
+     "status": "Day-To-Day",
+     "note": "Giddey (shoulder) is listed as probable for Saturday's game in Dallas.",
      "out": false
     },
     {
@@ -305,28 +335,10 @@
    "rest_away": 1,
    "injuries_home": [
     {
-     "name": "Derrick Jones Jr.",
-     "status": "Day-To-Day",
-     "note": "Jones (trade pending) is listed as questionable for Saturday's game against the Lakers.",
-     "out": false
-    },
-    {
-     "name": "Rui Hachimura",
-     "status": "Day-To-Day",
-     "note": "Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.",
-     "out": false
-    },
-    {
      "name": "Trevon Brazile",
      "status": "Out",
      "note": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
      "out": true
-    },
-    {
-     "name": "Kris Dunn",
-     "status": "Day-To-Day",
-     "note": "Dunn (trade) is questionable for Saturday's game against the Lakers.",
-     "out": false
     }
    ],
    "injuries_away": [
