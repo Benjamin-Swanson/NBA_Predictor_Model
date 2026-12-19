@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:06:58+00:00",
+ "generated_at": "2026-12-19T23:06:49+00:00",
  "date": "2026-12-19",
  "ratings_through": "2026-12-18",
  "unmatched_injuries": [
@@ -118,7 +118,7 @@
     {
      "name": "Aaron Wiggins",
      "status": "Out",
-     "note": "Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports.",
+     "note": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.",
      "out": true
     },
     {
@@ -154,12 +154,6 @@
    ],
    "injuries_away": [
     {
-     "name": "Wendell Carter Jr.",
-     "status": "Day-To-Day",
-     "note": "Carter (ankle) is listed as questionable for Saturday's game in Atlanta.",
-     "out": false
-    },
-    {
      "name": "Noah Penda",
      "status": "Out",
      "note": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
@@ -190,7 +184,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-19T21:06:58+00:00"
+   "predicted_at": "2026-12-19T23:06:49+00:00"
   },
   {
    "game_id": "0022600398",
@@ -304,7 +298,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-19T21:06:58+00:00"
+   "predicted_at": "2026-12-19T23:06:49+00:00"
   },
   {
    "game_id": "0022600399",
@@ -370,7 +364,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-19T21:06:58+00:00"
+   "predicted_at": "2026-12-19T23:06:49+00:00"
   }
  ]
 }

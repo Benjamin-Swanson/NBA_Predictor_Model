@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:06:58+00:00",
+ "generated_at": "2026-12-19T23:06:49+00:00",
  "date": "2026-12-19",
  "ratings_through": "2026-12-18",
  "unmatched_injuries": [
@@ -16,33 +16,27 @@
    "neutral": false,
    "home_name": "Charlotte Hornets",
    "away_name": "Portland Trail Blazers",
-   "home_win_prob": 0.5993,
-   "home_pts": 111.5,
-   "away_pts": 108.3,
+   "home_win_prob": 0.5847,
+   "home_pts": 111.1,
+   "away_pts": 108.4,
    "margin_pct": {
-    "5": -19.7,
-    "25": -5.9,
-    "50": 3.4,
-    "75": 12.5,
-    "95": 25.5
+    "5": -20.2,
+    "25": -6.4,
+    "50": 2.9,
+    "75": 12.0,
+    "95": 25.0
    },
-   "total_mean": 219.9,
+   "total_mean": 219.6,
    "total_pct": {
-    "5": 190.1,
-    "25": 207.6,
-    "50": 219.9,
-    "75": 232.1,
-    "95": 249.6
+    "5": 189.8,
+    "25": 207.4,
+    "50": 219.7,
+    "75": 231.9,
+    "95": 249.3
    },
    "rest_home": 1,
    "rest_away": 2,
    "injuries_home": [
-    {
-     "name": "Brandon Miller",
-     "status": "Day-To-Day",
-     "note": "Miller (concussion-like symptoms) is listed as probable for Saturday's game against the Trail Blazers.",
-     "out": false
-    },
     {
      "name": "Kon Knueppel",
      "status": "Out",
@@ -51,18 +45,6 @@
     }
    ],
    "injuries_away": [
-    {
-     "name": "Yang Hansen",
-     "status": "Out",
-     "note": "Hansen (ankle) is questionable for Saturday's game against Charlotte.",
-     "out": true
-    },
-    {
-     "name": "Jrue Holiday",
-     "status": "Out",
-     "note": "Holiday (shoulder) is questionable for Saturday's game in Charlotte.",
-     "out": true
-    },
     {
      "name": "Damian Lillard",
      "status": "Out",
@@ -117,7 +99,7 @@
     {
      "name": "Aaron Wiggins",
      "status": "Out",
-     "note": "Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports.",
+     "note": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.",
      "out": true
     },
     {
@@ -152,12 +134,6 @@
     }
    ],
    "injuries_away": [
-    {
-     "name": "Wendell Carter Jr.",
-     "status": "Day-To-Day",
-     "note": "Carter (ankle) is listed as questionable for Saturday's game in Atlanta.",
-     "out": false
-    },
     {
      "name": "Noah Penda",
      "status": "Out",
