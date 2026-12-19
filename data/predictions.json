@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T19:53:02+00:00",
+ "generated_at": "2026-12-19T21:06:58+00:00",
  "date": "2026-12-19",
  "ratings_through": "2026-12-18",
  "unmatched_injuries": [
@@ -262,7 +262,7 @@
     {
      "name": "Norman Powell",
      "status": "Day-To-Day",
-     "note": "Powell ended Friday's 111-107 win over the Spurs with 24 points (6-16 FG, 4-8 3Pt, 8-10 FT), one rebound, one assist and one steal across 31 minutes.",
+     "note": "Powell (illness) is listed as questionable ahead of Saturday's game against the Mavericks.",
      "out": false
     },
     {
@@ -313,23 +313,23 @@
    "neutral": false,
    "home_name": "Denver Nuggets",
    "away_name": "Los Angeles Lakers",
-   "home_win_prob": 0.5137,
-   "home_pts": 115.7,
-   "away_pts": 115.4,
+   "home_win_prob": 0.6199,
+   "home_pts": 116.1,
+   "away_pts": 112.1,
    "margin_pct": {
-    "5": -22.7,
-    "25": -8.8,
-    "50": 0.5,
-    "75": 9.6,
-    "95": 22.5
+    "5": -18.9,
+    "25": -5.1,
+    "50": 4.2,
+    "75": 13.3,
+    "95": 26.3
    },
-   "total_mean": 231.2,
+   "total_mean": 228.3,
    "total_pct": {
-    "5": 201.4,
-    "25": 218.9,
-    "50": 231.2,
-    "75": 243.4,
-    "95": 260.9
+    "5": 198.4,
+    "25": 216.0,
+    "50": 228.3,
+    "75": 240.5,
+    "95": 257.9
    },
    "rest_home": 2,
    "rest_away": 1,
@@ -343,15 +343,27 @@
    ],
    "injuries_away": [
     {
+     "name": "Adou Thiero",
+     "status": "Day-To-Day",
+     "note": "Thiero is questionable to play Saturday in Denver due to a left orbital contusion, Dave McMenamin of ESPN.com reports.",
+     "out": false
+    },
+    {
      "name": "Matisse Thybulle",
      "status": "Day-To-Day",
-     "note": "Thybulle (knee) will not return to Friday's game at Minnesota, Thuc Nhi Nguyen of the Los Angeles Times reports. He'll finish with two steals in six minutes.",
+     "note": "Thybulle (knee) is questionable for Saturday's game against Denver, Dave McMenamin of ESPN.com reports.",
      "out": false
     },
     {
      "name": "Bronny James",
      "status": "Out",
-     "note": "James (illness) is listed as out for Friday's game in Minnesota.",
+     "note": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",
+     "out": true
+    },
+    {
+     "name": "Luka Don\u010di\u0107",
+     "status": "Out",
+     "note": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
      "out": true
     }
    ]
