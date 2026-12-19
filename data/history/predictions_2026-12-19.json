@@ -1,0 +1,352 @@
+{
+ "generated_at": "2026-12-19T17:44:51+00:00",
+ "date": "2026-12-19",
+ "ratings_through": "2026-12-18",
+ "unmatched_injuries": [
+  "Lawson Lovering (Memphis Grizzlies)"
+ ],
+ "games": [
+  {
+   "game_id": "0022600396",
+   "tip_utc": "2026-12-19T23:00:00Z",
+   "tip_et": "6:00 pm ET",
+   "arena": "Spectrum Center, Charlotte",
+   "home": "CHA",
+   "away": "POR",
+   "neutral": false,
+   "home_name": "Charlotte Hornets",
+   "away_name": "Portland Trail Blazers",
+   "home_win_prob": 0.5993,
+   "home_pts": 111.5,
+   "away_pts": 108.3,
+   "margin_pct": {
+    "5": -19.7,
+    "25": -5.9,
+    "50": 3.4,
+    "75": 12.5,
+    "95": 25.5
+   },
+   "total_mean": 219.9,
+   "total_pct": {
+    "5": 190.1,
+    "25": 207.6,
+    "50": 219.9,
+    "75": 232.1,
+    "95": 249.6
+   },
+   "rest_home": 1,
+   "rest_away": 2,
+   "injuries_home": [
+    {
+     "name": "Brandon Miller",
+     "status": "Day-To-Day",
+     "note": "Miller exited Friday's 121-109 win over the Thunder at halftime due to concussion-like symptoms, ending the game with seven points (2-9 FG, 1-6 3Pt, 2-2 FT), five rebounds and four assists across 16 minutes.",
+     "out": false
+    },
+    {
+     "name": "Kon Knueppel",
+     "status": "Out",
+     "note": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
+     "out": true
+    }
+   ],
+   "injuries_away": [
+    {
+     "name": "Yang Hansen",
+     "status": "Out",
+     "note": "Hansen (ankle) is questionable for Saturday's game against Charlotte.",
+     "out": true
+    },
+    {
+     "name": "Jrue Holiday",
+     "status": "Out",
+     "note": "Holiday (shoulder) is questionable for Saturday's game in Charlotte.",
+     "out": true
+    },
+    {
+     "name": "Damian Lillard",
+     "status": "Out",
+     "note": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",
+     "out": true
+    },
+    {
+     "name": "V\u00edt Krej\u010d\u00ed",
+     "status": "Out",
+     "note": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",
+     "out": true
+    },
+    {
+     "name": "Shaedon Sharpe",
+     "status": "Out",
+     "note": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
+     "out": true
+    }
+   ],
+   "predicted_at": "2026-12-19T17:44:51+00:00"
+  },
+  {
+   "game_id": "0022600397",
+   "tip_utc": "2026-12-20T00:00:00Z",
+   "tip_et": "7:00 pm ET",
+   "arena": "State Farm Arena, Atlanta",
+   "home": "ATL",
+   "away": "ORL",
+   "neutral": false,
+   "home_name": "Atlanta Hawks",
+   "away_name": "Orlando Magic",
+   "home_win_prob": 0.7011,
+   "home_pts": 111.3,
+   "away_pts": 104.2,
+   "margin_pct": {
+    "5": -15.9,
+    "25": -2.0,
+    "50": 7.3,
+    "75": 16.4,
+    "95": 29.3
+   },
+   "total_mean": 215.6,
+   "total_pct": {
+    "5": 185.8,
+    "25": 203.3,
+    "50": 215.6,
+    "75": 227.8,
+    "95": 245.3
+   },
+   "rest_home": 2,
+   "rest_away": 1,
+   "injuries_home": [
+    {
+     "name": "Aaron Wiggins",
+     "status": "Out",
+     "note": "Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports.",
+     "out": true
+    },
+    {
+     "name": "Mouhamed Gueye",
+     "status": "Out",
+     "note": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.",
+     "out": true
+    },
+    {
+     "name": "CJ McCollum",
+     "status": "Out",
+     "note": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days.",
+     "out": true
+    },
+    {
+     "name": "Jalen Johnson",
+     "status": "Out",
+     "note": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
+     "out": true
+    },
+    {
+     "name": "Asa Newell",
+     "status": "Out",
+     "note": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",
+     "out": true
+    },
+    {
+     "name": "Henri Veesaar",
+     "status": "Out",
+     "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
+     "out": true
+    }
+   ],
+   "injuries_away": [
+    {
+     "name": "Wendell Carter Jr.",
+     "status": "Day-To-Day",
+     "note": "Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.",
+     "out": false
+    },
+    {
+     "name": "Noah Penda",
+     "status": "Out",
+     "note": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
+     "out": true
+    },
+    {
+     "name": "Jonathan Isaac",
+     "status": "Out",
+     "note": "Isaac (knee) won't play Wednesday versus the Cavs.",
+     "out": true
+    },
+    {
+     "name": "Paolo Banchero",
+     "status": "Out",
+     "note": "Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.",
+     "out": true
+    },
+    {
+     "name": "Franz Wagner",
+     "status": "Out",
+     "note": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
+     "out": true
+    },
+    {
+     "name": "Izaiyah Nelson",
+     "status": "Out",
+     "note": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
+     "out": true
+    }
+   ],
+   "predicted_at": "2026-12-19T17:44:51+00:00"
+  },
+  {
+   "game_id": "0022600398",
+   "tip_utc": "2026-12-20T01:00:00Z",
+   "tip_et": "8:00 pm ET",
+   "arena": "American Airlines Center, Dallas",
+   "home": "DAL",
+   "away": "CHI",
+   "neutral": false,
+   "home_name": "Dallas Mavericks",
+   "away_name": "Chicago Bulls",
+   "home_win_prob": 0.6547,
+   "home_pts": 115.9,
+   "away_pts": 110.7,
+   "margin_pct": {
+    "5": -17.7,
+    "25": -3.8,
+    "50": 5.4,
+    "75": 14.6,
+    "95": 27.5
+   },
+   "total_mean": 226.8,
+   "total_pct": {
+    "5": 196.9,
+    "25": 214.5,
+    "50": 226.8,
+    "75": 239.0,
+    "95": 256.4
+   },
+   "rest_home": 2,
+   "rest_away": 1,
+   "injuries_home": [
+    {
+     "name": "Jett Howard",
+     "status": "Out",
+     "note": "Howard (knee) has been ruled out for Saturday's game against the Bulls.",
+     "out": true
+    },
+    {
+     "name": "Sergio de Larrea",
+     "status": "Out",
+     "note": "De Larrea (knee) is listed as questionable for Saturday's game against the Bulls.",
+     "out": true
+    },
+    {
+     "name": "Tarik Biberovi\u0107",
+     "status": "Out",
+     "note": "Biberovic (heel) is doubtful to play Saturday against the Bulls.",
+     "out": true
+    },
+    {
+     "name": "Kyrie Irving",
+     "status": "Out",
+     "note": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
+     "out": true
+    },
+    {
+     "name": "P.J. Washington",
+     "status": "Out",
+     "note": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
+     "out": true
+    },
+    {
+     "name": "Dereck Lively II",
+     "status": "Out",
+     "note": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
+     "out": true
+    }
+   ],
+   "injuries_away": [
+    {
+     "name": "Noa Essengue",
+     "status": "Day-To-Day",
+     "note": "Essengue (neck) is out for Friday's game against the Spurs.",
+     "out": false
+    },
+    {
+     "name": "Caleb Wilson",
+     "status": "Out",
+     "note": "Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports.",
+     "out": true
+    }
+   ],
+   "predicted_at": "2026-12-19T17:44:51+00:00"
+  },
+  {
+   "game_id": "0022600399",
+   "tip_utc": "2026-12-20T02:00:00Z",
+   "tip_et": "9:00 pm ET",
+   "arena": "Ball Arena, Denver",
+   "home": "DEN",
+   "away": "LAL",
+   "neutral": false,
+   "home_name": "Denver Nuggets",
+   "away_name": "Los Angeles Lakers",
+   "home_win_prob": 0.5137,
+   "home_pts": 115.7,
+   "away_pts": 115.4,
+   "margin_pct": {
+    "5": -22.7,
+    "25": -8.8,
+    "50": 0.5,
+    "75": 9.6,
+    "95": 22.5
+   },
+   "total_mean": 231.2,
+   "total_pct": {
+    "5": 201.4,
+    "25": 218.9,
+    "50": 231.2,
+    "75": 243.4,
+    "95": 260.9
+   },
+   "rest_home": 2,
+   "rest_away": 1,
+   "injuries_home": [
+    {
+     "name": "Derrick Jones Jr.",
+     "status": "Day-To-Day",
+     "note": "Jones (trade pending) is listed as questionable for Saturday's game against the Lakers.",
+     "out": false
+    },
+    {
+     "name": "Rui Hachimura",
+     "status": "Day-To-Day",
+     "note": "Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.",
+     "out": false
+    },
+    {
+     "name": "Trevon Brazile",
+     "status": "Out",
+     "note": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
+     "out": true
+    },
+    {
+     "name": "Kris Dunn",
+     "status": "Day-To-Day",
+     "note": "Dunn (trade) is questionable for Saturday's game against the Lakers.",
+     "out": false
+    }
+   ],
+   "injuries_away": [
+    {
+     "name": "Matisse Thybulle",
+     "status": "Day-To-Day",
+     "note": "Thybulle (knee) will not return to Friday's game at Minnesota, Thuc Nhi Nguyen of the Los Angeles Times reports. He'll finish with two steals in six minutes.",
+     "out": false
+    },
+    {
+     "name": "Bronny James",
+     "status": "Out",
+     "note": "James (illness) is listed as out for Friday's game in Minnesota.",
+     "out": true
+    }
+   ],
+   "predicted_at": "2026-12-19T17:44:51+00:00"
+  }
+ ]
+}
