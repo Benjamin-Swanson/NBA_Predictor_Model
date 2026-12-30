@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:04:23+00:00",
+ "generated_at": "2026-12-30T19:06:49+00:00",
  "date": "2026-12-30",
  "ratings_through": "2026-12-29",
  "unmatched_injuries": [
@@ -20,23 +20,23 @@
    "neutral": false,
    "home_name": "Detroit Pistons",
    "away_name": "New Orleans Pelicans",
-   "home_win_prob": 0.7823,
-   "home_pts": 114.8,
-   "away_pts": 104.1,
+   "home_win_prob": 0.804,
+   "home_pts": 114.7,
+   "away_pts": 103.0,
    "margin_pct": {
-    "5": -12.2,
-    "25": 1.6,
-    "50": 10.9,
-    "75": 20.0,
-    "95": 33.0
+    "5": -11.2,
+    "25": 2.6,
+    "50": 11.9,
+    "75": 21.0,
+    "95": 34.0
    },
-   "total_mean": 219.1,
+   "total_mean": 217.8,
    "total_pct": {
-    "5": 189.3,
-    "25": 206.8,
-    "50": 219.1,
-    "75": 231.3,
-    "95": 248.8
+    "5": 188.0,
+    "25": 205.6,
+    "50": 217.9,
+    "75": 230.1,
+    "95": 247.5
    },
    "rest_home": 3,
    "rest_away": 2,
@@ -81,8 +81,14 @@
    "injuries_away": [
     {
      "name": "Saddiq Bey",
+     "status": "Out",
+     "note": "Bey (illness) has been ruled out for Wednesday's game against Detroit.",
+     "out": true
+    },
+    {
+     "name": "Michael Porter Jr.",
      "status": "Day-To-Day",
-     "note": "Bey (illness) is questionable for Wednesday's game against the Pistons.",
+     "note": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit.",
      "out": false
     }
    ]
@@ -97,23 +103,23 @@
    "neutral": false,
    "home_name": "Toronto Raptors",
    "away_name": "Washington Wizards",
-   "home_win_prob": 0.6194,
+   "home_win_prob": 0.6608,
    "home_pts": 111.4,
-   "away_pts": 107.4,
+   "away_pts": 105.9,
    "margin_pct": {
-    "5": -19.0,
-    "25": -5.1,
-    "50": 4.2,
-    "75": 13.3,
-    "95": 26.2
+    "5": -17.4,
+    "25": -3.6,
+    "50": 5.7,
+    "75": 14.8,
+    "95": 27.7
    },
-   "total_mean": 218.9,
+   "total_mean": 217.5,
    "total_pct": {
-    "5": 189.1,
-    "25": 206.6,
-    "50": 218.9,
-    "75": 231.1,
-    "95": 248.6
+    "5": 187.7,
+    "25": 205.2,
+    "50": 217.5,
+    "75": 229.7,
+    "95": 247.2
    },
    "rest_home": 2,
    "rest_away": 3,
@@ -151,21 +157,21 @@
    ],
    "injuries_away": [
     {
-     "name": "Felix Okpara",
-     "status": "Day-To-Day",
-     "note": "Okpara (illness) is available for Friday's game against Toronto.",
-     "out": false
+     "name": "Will Riley",
+     "status": "Out",
+     "note": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
+     "out": true
     },
     {
      "name": "Kyshawn George",
-     "status": "Day-To-Day",
-     "note": "George (groin) is questionable for Wednesday's game against Toronto.",
-     "out": false
+     "status": "Out",
+     "note": "George (groin) has been ruled out for Wednesday's game against Toronto.",
+     "out": true
     },
     {
-     "name": "Will Riley",
+     "name": "Felix Okpara",
      "status": "Day-To-Day",
-     "note": "Riley (migraine) is listed as questionable for Wednesday's game at Toronto.",
+     "note": "Okpara (illness) is available for Friday's game against Toronto.",
      "out": false
     },
     {
@@ -198,27 +204,39 @@
    "neutral": false,
    "home_name": "Chicago Bulls",
    "away_name": "Boston Celtics",
-   "home_win_prob": 0.2346,
+   "home_win_prob": 0.2592,
    "home_pts": 111.1,
-   "away_pts": 121.0,
+   "away_pts": 120.1,
    "margin_pct": {
-    "5": -32.9,
-    "25": -19.0,
-    "50": -9.7,
-    "75": -0.6,
-    "95": 12.3
+    "5": -31.9,
+    "25": -18.0,
+    "50": -8.7,
+    "75": 0.4,
+    "95": 13.3
    },
-   "total_mean": 232.3,
+   "total_mean": 231.4,
    "total_pct": {
-    "5": 202.5,
-    "25": 220.0,
-    "50": 232.3,
-    "75": 244.5,
-    "95": 262.0
+    "5": 201.5,
+    "25": 219.1,
+    "50": 231.4,
+    "75": 243.6,
+    "95": 261.0
    },
    "rest_home": 1,
    "rest_away": 2,
    "injuries_home": [
+    {
+     "name": "Zach Collins",
+     "status": "Day-To-Day",
+     "note": "Collins (illness) is probable for Wednesday's game against the Celtics.",
+     "out": false
+    },
+    {
+     "name": "Nic Claxton",
+     "status": "Day-To-Day",
+     "note": "Claxton (left midfoot sprain) is probable for Wednesday's game against the Celtics.",
+     "out": false
+    },
     {
      "name": "Jalen Smith",
      "status": "Out",
@@ -229,9 +247,9 @@
    "injuries_away": [
     {
      "name": "Devin Carter",
-     "status": "Day-To-Day",
-     "note": "Carter (right wrist sprain) is questionable for Wednesday's game against Chicago, per Taylor Snow of the Celtics' official site.",
-     "out": false
+     "status": "Out",
+     "note": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports.",
+     "out": true
     }
    ]
   },
@@ -332,6 +350,12 @@
    "rest_away": 3,
    "injuries_home": [
     {
+     "name": "Jaxson Hayes",
+     "status": "Day-To-Day",
+     "note": "Hayes (left knee tendinitis) is questionable for Wednesday's game against the Knicks.",
+     "out": false
+    },
+    {
      "name": "Jusuf Nurki\u0107",
      "status": "Out",
      "note": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks.",
@@ -351,12 +375,6 @@
     }
    ],
    "injuries_away": [
-    {
-     "name": "Landry Shamet",
-     "status": "Day-To-Day",
-     "note": "Shamet (calf) is listed as probable for Wednesday's game against the Jazz.",
-     "out": false
-    },
     {
      "name": "Miles McBride",
      "status": "Out",
@@ -434,6 +452,12 @@
     }
    ],
    "injuries_away": [
+    {
+     "name": "Julian Phillips",
+     "status": "Day-To-Day",
+     "note": "Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",
+     "out": false
+    },
     {
      "name": "Tari Eason",
      "status": "Day-To-Day",
