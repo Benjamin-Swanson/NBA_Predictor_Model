@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:00:44+00:00",
+ "generated_at": "2026-12-30T17:04:23+00:00",
  "date": "2026-12-30",
  "ratings_through": "2026-12-29",
  "unmatched_injuries": [
@@ -41,6 +41,12 @@
    "rest_home": 3,
    "rest_away": 2,
    "injuries_home": [
+    {
+     "name": "Ugonna Onyenso",
+     "status": "Day-To-Day",
+     "note": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
+     "out": false
+    },
     {
      "name": "Tolu Smith",
      "status": "Day-To-Day",
@@ -144,6 +150,12 @@
     }
    ],
    "injuries_away": [
+    {
+     "name": "Felix Okpara",
+     "status": "Day-To-Day",
+     "note": "Okpara (illness) is available for Friday's game against Toronto.",
+     "out": false
+    },
     {
      "name": "Kyshawn George",
      "status": "Day-To-Day",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:00:44+00:00",
+ "generated_at": "2026-12-30T17:04:23+00:00",
  "date": "2026-12-30",
  "ratings_through": "2026-12-29",
  "unmatched_injuries": [
@@ -42,6 +42,12 @@
    "rest_away": 2,
    "injuries_home": [
     {
+     "name": "Ugonna Onyenso",
+     "status": "Day-To-Day",
+     "note": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
+     "out": false
+    },
+    {
      "name": "Tolu Smith",
      "status": "Day-To-Day",
      "note": "Smith (knee) is questionable for Wednesday's game against the Pelicans.",
@@ -80,7 +86,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-30T15:00:44+00:00"
+   "predicted_at": "2026-12-30T17:04:23+00:00"
   },
   {
    "game_id": "0022600472",
@@ -146,6 +152,12 @@
    ],
    "injuries_away": [
     {
+     "name": "Felix Okpara",
+     "status": "Day-To-Day",
+     "note": "Okpara (illness) is available for Friday's game against Toronto.",
+     "out": false
+    },
+    {
      "name": "Kyshawn George",
      "status": "Day-To-Day",
      "note": "George (groin) is questionable for Wednesday's game against Toronto.",
@@ -176,7 +188,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-30T15:00:44+00:00"
+   "predicted_at": "2026-12-30T17:04:23+00:00"
   },
   {
    "game_id": "0022600473",
@@ -224,7 +236,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-30T15:00:44+00:00"
+   "predicted_at": "2026-12-30T17:04:23+00:00"
   },
   {
    "game_id": "0022600474",
@@ -290,7 +302,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-30T15:00:44+00:00"
+   "predicted_at": "2026-12-30T17:04:23+00:00"
   },
   {
    "game_id": "0022600475",
@@ -368,7 +380,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-30T15:00:44+00:00"
+   "predicted_at": "2026-12-30T17:04:23+00:00"
   },
   {
    "game_id": "0022600476",
@@ -434,7 +446,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-30T15:00:44+00:00"
+   "predicted_at": "2026-12-30T17:04:23+00:00"
   }
  ]
 }
