@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30T11:26:24+00:00",
+ "generated_at": "2026-12-30T13:12:37+00:00",
  "date": "2026-12-30",
- "ratings_through": "2026-12-28",
+ "ratings_through": "2026-12-29",
  "unmatched_injuries": [
   "Anthony Davis (Golden State Warriors)",
   "Lawson Lovering (Memphis Grizzlies)",
@@ -186,23 +186,23 @@
    "neutral": false,
    "home_name": "Chicago Bulls",
    "away_name": "Boston Celtics",
-   "home_win_prob": 0.2366,
-   "home_pts": 110.3,
-   "away_pts": 120.2,
+   "home_win_prob": 0.2346,
+   "home_pts": 111.1,
+   "away_pts": 121.0,
    "margin_pct": {
-    "5": -32.8,
-    "25": -18.9,
+    "5": -32.9,
+    "25": -19.0,
     "50": -9.7,
-    "75": -0.5,
-    "95": 12.4
+    "75": -0.6,
+    "95": 12.3
    },
-   "total_mean": 230.6,
+   "total_mean": 232.3,
    "total_pct": {
-    "5": 200.8,
-    "25": 218.4,
-    "50": 230.7,
-    "75": 242.9,
-    "95": 260.3
+    "5": 202.5,
+    "25": 220.0,
+    "50": 232.3,
+    "75": 244.5,
+    "95": 262.0
    },
    "rest_home": 1,
    "rest_away": 2,
@@ -233,23 +233,23 @@
    "neutral": false,
    "home_name": "Phoenix Suns",
    "away_name": "Philadelphia 76ers",
-   "home_win_prob": 0.6233,
-   "home_pts": 112.9,
-   "away_pts": 108.8,
+   "home_win_prob": 0.6135,
+   "home_pts": 113.1,
+   "away_pts": 109.4,
    "margin_pct": {
-    "5": -18.8,
-    "25": -5.0,
-    "50": 4.3,
-    "75": 13.4,
-    "95": 26.4
+    "5": -19.1,
+    "25": -5.3,
+    "50": 4.0,
+    "75": 13.1,
+    "95": 26.1
    },
-   "total_mean": 221.9,
+   "total_mean": 222.6,
    "total_pct": {
-    "5": 192.0,
-    "25": 209.6,
-    "50": 221.9,
-    "75": 234.1,
-    "95": 251.5
+    "5": 192.8,
+    "25": 210.3,
+    "50": 222.6,
+    "75": 234.8,
+    "95": 252.3
    },
    "rest_home": 2,
    "rest_away": 1,
@@ -375,23 +375,23 @@
    "neutral": false,
    "home_name": "Golden State Warriors",
    "away_name": "Houston Rockets",
-   "home_win_prob": 0.3691,
-   "home_pts": 112.1,
+   "home_win_prob": 0.3741,
+   "home_pts": 112.2,
    "away_pts": 116.8,
    "margin_pct": {
-    "5": -27.6,
-    "25": -13.7,
-    "50": -4.5,
-    "75": 4.7,
-    "95": 17.6
+    "5": -27.4,
+    "25": -13.6,
+    "50": -4.3,
+    "75": 4.8,
+    "95": 17.8
    },
-   "total_mean": 229.0,
+   "total_mean": 229.1,
    "total_pct": {
-    "5": 199.2,
-    "25": 216.7,
-    "50": 229.0,
-    "75": 241.2,
-    "95": 258.7
+    "5": 199.3,
+    "25": 216.8,
+    "50": 229.1,
+    "75": 241.3,
+    "95": 258.8
    },
    "rest_home": 2,
    "rest_away": 1,
