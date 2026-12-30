@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-30T19:06:49+00:00",
+ "generated_at": "2026-12-30T21:07:42+00:00",
  "date": "2026-12-30",
  "ratings_through": "2026-12-29",
  "unmatched_injuries": [
   "Anthony Davis (Golden State Warriors)",
   "Lawson Lovering (Memphis Grizzlies)",
+  "Draymond Green (Washington Wizards)",
   "Kristaps Porzingis (Washington Wizards)",
-  "Moses Moody (Washington Wizards)",
-  "Draymond Green (Washington Wizards)"
+  "Moses Moody (Washington Wizards)"
  ],
  "games": [
   {
@@ -92,7 +92,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-30T19:06:49+00:00"
+   "predicted_at": "2026-12-30T21:07:42+00:00"
   },
   {
    "game_id": "0022600472",
@@ -194,7 +194,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-30T19:06:49+00:00"
+   "predicted_at": "2026-12-30T21:07:42+00:00"
   },
   {
    "game_id": "0022600473",
@@ -254,7 +254,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-30T19:06:49+00:00"
+   "predicted_at": "2026-12-30T21:07:42+00:00"
   },
   {
    "game_id": "0022600474",
@@ -266,23 +266,23 @@
    "neutral": false,
    "home_name": "Phoenix Suns",
    "away_name": "Philadelphia 76ers",
-   "home_win_prob": 0.6135,
-   "home_pts": 113.1,
-   "away_pts": 109.4,
+   "home_win_prob": 0.6815,
+   "home_pts": 113.5,
+   "away_pts": 107.3,
    "margin_pct": {
-    "5": -19.1,
-    "25": -5.3,
-    "50": 4.0,
-    "75": 13.1,
-    "95": 26.1
+    "5": -16.7,
+    "25": -2.8,
+    "50": 6.5,
+    "75": 15.6,
+    "95": 28.5
    },
-   "total_mean": 222.6,
+   "total_mean": 220.9,
    "total_pct": {
-    "5": 192.8,
-    "25": 210.3,
-    "50": 222.6,
-    "75": 234.8,
-    "95": 252.3
+    "5": 191.1,
+    "25": 208.6,
+    "50": 220.9,
+    "75": 233.1,
+    "95": 250.6
    },
    "rest_home": 2,
    "rest_away": 1,
@@ -308,10 +308,16 @@
    ],
    "injuries_away": [
     {
-     "name": "Jaylen Brown",
-     "status": "Day-To-Day",
-     "note": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
-     "out": false
+     "name": "Joel Embiid",
+     "status": "Out",
+     "note": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
+     "out": true
+    },
+    {
+     "name": "LeBron James",
+     "status": "Out",
+     "note": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
+     "out": true
     },
     {
      "name": "Ariel Hukporti",
@@ -320,7 +326,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-30T19:06:49+00:00"
+   "predicted_at": "2026-12-30T21:07:42+00:00"
   },
   {
    "game_id": "0022600475",
@@ -398,7 +404,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-30T19:06:49+00:00"
+   "predicted_at": "2026-12-30T21:07:42+00:00"
   },
   {
    "game_id": "0022600476",
@@ -431,6 +437,12 @@
    "rest_home": 2,
    "rest_away": 1,
    "injuries_home": [
+    {
+     "name": "Gary Payton II",
+     "status": "Day-To-Day",
+     "note": "Payton (knee) is questionable for Wednesday's game against Houston.",
+     "out": false
+    },
     {
      "name": "Will Richard",
      "status": "Day-To-Day",
@@ -470,7 +482,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-30T19:06:49+00:00"
+   "predicted_at": "2026-12-30T21:07:42+00:00"
   }
  ]
 }
