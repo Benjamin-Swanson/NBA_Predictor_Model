@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:07:42+00:00",
+ "generated_at": "2026-12-30T23:09:26+00:00",
  "date": "2026-12-30",
  "ratings_through": "2026-12-29",
  "unmatched_injuries": [
@@ -20,23 +20,23 @@
    "neutral": false,
    "home_name": "Detroit Pistons",
    "away_name": "New Orleans Pelicans",
-   "home_win_prob": 0.804,
-   "home_pts": 114.7,
-   "away_pts": 103.0,
+   "home_win_prob": 0.853,
+   "home_pts": 116.5,
+   "away_pts": 101.8,
    "margin_pct": {
-    "5": -11.2,
-    "25": 2.6,
-    "50": 11.9,
-    "75": 21.0,
-    "95": 34.0
+    "5": -8.3,
+    "25": 5.6,
+    "50": 14.8,
+    "75": 24.0,
+    "95": 36.9
    },
-   "total_mean": 217.8,
+   "total_mean": 218.4,
    "total_pct": {
-    "5": 188.0,
-    "25": 205.6,
-    "50": 217.9,
-    "75": 230.1,
-    "95": 247.5
+    "5": 188.6,
+    "25": 206.1,
+    "50": 218.4,
+    "75": 230.6,
+    "95": 248.1
    },
    "rest_home": 3,
    "rest_away": 2,
@@ -52,12 +52,6 @@
      "status": "Day-To-Day",
      "note": "Smith (knee) is questionable for Wednesday's game against the Pelicans.",
      "out": false
-    },
-    {
-     "name": "Jalen Duren",
-     "status": "Out",
-     "note": "Duren (hamstring) is questionable for Wednesday's game against the Pelicans.",
-     "out": true
     },
     {
      "name": "John Collins",
@@ -80,16 +74,16 @@
    ],
    "injuries_away": [
     {
+     "name": "Michael Porter Jr.",
+     "status": "Out",
+     "note": "Porter (illness) has been ruled out for Wednesday's game against the Pistons.",
+     "out": true
+    },
+    {
      "name": "Saddiq Bey",
      "status": "Out",
      "note": "Bey (illness) has been ruled out for Wednesday's game against Detroit.",
      "out": true
-    },
-    {
-     "name": "Michael Porter Jr.",
-     "status": "Day-To-Day",
-     "note": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit.",
-     "out": false
     }
    ]
   },
@@ -103,38 +97,32 @@
    "neutral": false,
    "home_name": "Toronto Raptors",
    "away_name": "Washington Wizards",
-   "home_win_prob": 0.6608,
-   "home_pts": 111.4,
-   "away_pts": 105.9,
+   "home_win_prob": 0.6256,
+   "home_pts": 110.7,
+   "away_pts": 106.5,
    "margin_pct": {
-    "5": -17.4,
-    "25": -3.6,
-    "50": 5.7,
-    "75": 14.8,
-    "95": 27.7
+    "5": -18.7,
+    "25": -4.8,
+    "50": 4.4,
+    "75": 13.6,
+    "95": 26.5
    },
-   "total_mean": 217.5,
+   "total_mean": 217.4,
    "total_pct": {
-    "5": 187.7,
-    "25": 205.2,
-    "50": 217.5,
-    "75": 229.7,
-    "95": 247.2
+    "5": 187.6,
+    "25": 205.1,
+    "50": 217.4,
+    "75": 229.6,
+    "95": 247.1
    },
    "rest_home": 2,
    "rest_away": 3,
    "injuries_home": [
     {
-     "name": "Nate Bittle",
-     "status": "Day-To-Day",
-     "note": "Bittle (shin) is listed as questionable for Wednesday's game against the Wizards.",
-     "out": false
-    },
-    {
      "name": "Immanuel Quickley",
-     "status": "Day-To-Day",
+     "status": "Out",
      "note": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca.",
-     "out": false
+     "out": true
     },
     {
      "name": "Scottie Barnes",
@@ -411,23 +399,23 @@
    "neutral": false,
    "home_name": "Golden State Warriors",
    "away_name": "Houston Rockets",
-   "home_win_prob": 0.3741,
-   "home_pts": 112.2,
-   "away_pts": 116.8,
+   "home_win_prob": 0.4167,
+   "home_pts": 112.0,
+   "away_pts": 115.0,
    "margin_pct": {
-    "5": -27.4,
-    "25": -13.6,
-    "50": -4.3,
-    "75": 4.8,
-    "95": 17.8
+    "5": -25.9,
+    "25": -12.0,
+    "50": -2.8,
+    "75": 6.4,
+    "95": 19.3
    },
-   "total_mean": 229.1,
+   "total_mean": 227.1,
    "total_pct": {
-    "5": 199.3,
-    "25": 216.8,
-    "50": 229.1,
-    "75": 241.3,
-    "95": 258.8
+    "5": 197.3,
+    "25": 214.8,
+    "50": 227.1,
+    "75": 239.3,
+    "95": 256.8
    },
    "rest_home": 2,
    "rest_away": 1,
@@ -465,15 +453,33 @@
    ],
    "injuries_away": [
     {
-     "name": "Julian Phillips",
+     "name": "Tari Eason",
      "status": "Day-To-Day",
-     "note": "Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",
+     "note": "Eason (thigh) is questionable to play Wednesday against the Warriors.",
      "out": false
     },
     {
-     "name": "Tari Eason",
+     "name": "Fred VanVleet",
+     "status": "Out",
+     "note": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.",
+     "out": true
+    },
+    {
+     "name": "Alperen Sengun",
      "status": "Day-To-Day",
-     "note": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
+     "note": "Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors.",
+     "out": false
+    },
+    {
+     "name": "Kevin Durant",
+     "status": "Out",
+     "note": "Durant (rest) is out for Wednesday's game against the Warriors.",
+     "out": true
+    },
+    {
+     "name": "Julian Phillips",
+     "status": "Day-To-Day",
+     "note": "Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",
      "out": false
     }
    ]
