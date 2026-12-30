@@ -1,25 +1,25 @@
 {
- "as_of": "2026-12-19",
+ "as_of": "2026-12-28",
  "season": "2026-27",
  "teams": {
   "ATL": {
    "id": 1610612737,
    "name": "Atlanta Hawks",
-   "elo": 1589.4,
+   "elo": 1572.8,
    "recent": {
-    "ORTG": 108.3744,
-    "DRTG": 107.1912,
-    "NET": 1.1832,
-    "PACE": 100.464,
-    "MARGIN": 1.1,
-    "EFG": 0.5139,
-    "TOV_PCT": 0.1428,
-    "ORB_PCT": 0.2828,
-    "FT_RATE": 0.245,
-    "OPP_EFG": 0.5291,
-    "OPP_TOV_PCT": 0.1576,
-    "DRB_PCT": 0.7482,
-    "OPP_FT_RATE": 0.2551
+    "ORTG": 110.308,
+    "DRTG": 112.7226,
+    "NET": -2.4146,
+    "PACE": 99.154,
+    "MARGIN": -2.4,
+    "EFG": 0.5173,
+    "TOV_PCT": 0.1254,
+    "ORB_PCT": 0.2735,
+    "FT_RATE": 0.2485,
+    "OPP_EFG": 0.5462,
+    "OPP_TOV_PCT": 0.138,
+    "DRB_PCT": 0.7509,
+    "OPP_FT_RATE": 0.2471
    },
    "players": [
     {
@@ -207,21 +207,21 @@
   "BKN": {
    "id": 1610612751,
    "name": "Brooklyn Nets",
-   "elo": 1370.3,
+   "elo": 1392.9,
    "recent": {
-    "ORTG": 112.8658,
-    "DRTG": 113.8892,
-    "NET": -1.0234,
-    "PACE": 96.9316,
-    "MARGIN": -0.8,
-    "EFG": 0.5538,
-    "TOV_PCT": 0.1747,
-    "ORB_PCT": 0.2928,
-    "FT_RATE": 0.2599,
-    "OPP_EFG": 0.5392,
-    "OPP_TOV_PCT": 0.1374,
-    "DRB_PCT": 0.7234,
-    "OPP_FT_RATE": 0.3139
+    "ORTG": 108.9456,
+    "DRTG": 109.4042,
+    "NET": -0.4586,
+    "PACE": 97.6976,
+    "MARGIN": -0.3,
+    "EFG": 0.5213,
+    "TOV_PCT": 0.1749,
+    "ORB_PCT": 0.3012,
+    "FT_RATE": 0.2779,
+    "OPP_EFG": 0.5242,
+    "OPP_TOV_PCT": 0.1341,
+    "DRB_PCT": 0.7554,
+    "OPP_FT_RATE": 0.3659
    },
    "players": [
     {
@@ -292,7 +292,7 @@
      "mpg_recent": 23.5,
      "glue": -0.057,
      "mpg_season": 9.0,
-     "counts_if_out": true
+     "counts_if_out": false
     },
     {
      "id": 1642856,
@@ -409,21 +409,21 @@
   "BOS": {
    "id": 1610612738,
    "name": "Boston Celtics",
-   "elo": 1693.8,
+   "elo": 1713.9,
    "recent": {
-    "ORTG": 115.6702,
-    "DRTG": 105.8934,
-    "NET": 9.7768,
-    "PACE": 100.29,
-    "MARGIN": 9.7,
-    "EFG": 0.5789,
-    "TOV_PCT": 0.1643,
-    "ORB_PCT": 0.2739,
-    "FT_RATE": 0.2544,
-    "OPP_EFG": 0.5212,
-    "OPP_TOV_PCT": 0.1609,
-    "DRB_PCT": 0.7474,
-    "OPP_FT_RATE": 0.279
+    "ORTG": 120.4263,
+    "DRTG": 105.0526,
+    "NET": 15.3737,
+    "PACE": 101.3074,
+    "MARGIN": 15.5,
+    "EFG": 0.5826,
+    "TOV_PCT": 0.1476,
+    "ORB_PCT": 0.3117,
+    "FT_RATE": 0.2647,
+    "OPP_EFG": 0.5164,
+    "OPP_TOV_PCT": 0.153,
+    "DRB_PCT": 0.7668,
+    "OPP_FT_RATE": 0.2847
    },
    "players": [
     {
@@ -601,21 +601,21 @@
   "CHA": {
    "id": 1610612766,
    "name": "Charlotte Hornets",
-   "elo": 1473.1,
+   "elo": 1523.0,
    "recent": {
-    "ORTG": 114.3446,
-    "DRTG": 111.1744,
-    "NET": 3.1701,
-    "PACE": 94.3488,
-    "MARGIN": 2.8,
-    "EFG": 0.5394,
-    "TOV_PCT": 0.1589,
-    "ORB_PCT": 0.3292,
-    "FT_RATE": 0.2615,
-    "OPP_EFG": 0.5341,
-    "OPP_TOV_PCT": 0.1414,
-    "DRB_PCT": 0.7298,
-    "OPP_FT_RATE": 0.2734
+    "ORTG": 118.8118,
+    "DRTG": 111.7133,
+    "NET": 7.0985,
+    "PACE": 93.6548,
+    "MARGIN": 6.6,
+    "EFG": 0.583,
+    "TOV_PCT": 0.1603,
+    "ORB_PCT": 0.2927,
+    "FT_RATE": 0.2552,
+    "OPP_EFG": 0.523,
+    "OPP_TOV_PCT": 0.1164,
+    "DRB_PCT": 0.7441,
+    "OPP_FT_RATE": 0.2858
    },
    "players": [
     {
@@ -803,21 +803,21 @@
   "CHI": {
    "id": 1610612741,
    "name": "Chicago Bulls",
-   "elo": 1434.2,
+   "elo": 1466.8,
    "recent": {
-    "ORTG": 110.3654,
-    "DRTG": 111.1385,
-    "NET": -0.7731,
-    "PACE": 101.026,
-    "MARGIN": -0.6,
-    "EFG": 0.5528,
-    "TOV_PCT": 0.1574,
-    "ORB_PCT": 0.2418,
-    "FT_RATE": 0.2478,
-    "OPP_EFG": 0.5316,
-    "OPP_TOV_PCT": 0.1488,
-    "DRB_PCT": 0.7243,
-    "OPP_FT_RATE": 0.2508
+    "ORTG": 112.9879,
+    "DRTG": 111.6265,
+    "NET": 1.3615,
+    "PACE": 101.762,
+    "MARGIN": 1.7,
+    "EFG": 0.5653,
+    "TOV_PCT": 0.1518,
+    "ORB_PCT": 0.2656,
+    "FT_RATE": 0.2605,
+    "OPP_EFG": 0.5403,
+    "OPP_TOV_PCT": 0.1475,
+    "DRB_PCT": 0.7356,
+    "OPP_FT_RATE": 0.282
    },
    "players": [
     {
@@ -995,21 +995,21 @@
   "CLE": {
    "id": 1610612739,
    "name": "Cleveland Cavaliers",
-   "elo": 1483.1,
+   "elo": 1505.9,
    "recent": {
-    "ORTG": 109.0412,
-    "DRTG": 118.6983,
-    "NET": -9.6571,
-    "PACE": 100.56,
-    "MARGIN": -9.7,
-    "EFG": 0.53,
-    "TOV_PCT": 0.156,
-    "ORB_PCT": 0.2682,
-    "FT_RATE": 0.2954,
-    "OPP_EFG": 0.5876,
-    "OPP_TOV_PCT": 0.1467,
-    "DRB_PCT": 0.7261,
-    "OPP_FT_RATE": 0.3038
+    "ORTG": 113.8762,
+    "DRTG": 116.3339,
+    "NET": -2.4578,
+    "PACE": 100.264,
+    "MARGIN": -2.6,
+    "EFG": 0.567,
+    "TOV_PCT": 0.1474,
+    "ORB_PCT": 0.2503,
+    "FT_RATE": 0.3128,
+    "OPP_EFG": 0.5744,
+    "OPP_TOV_PCT": 0.1475,
+    "DRB_PCT": 0.7512,
+    "OPP_FT_RATE": 0.2657
    },
    "players": [
     {
@@ -1170,7 +1170,7 @@
      "mpg_recent": 1.0,
      "glue": 0.0,
      "mpg_season": 1.0,
-     "counts_if_out": true
+     "counts_if_out": false
     },
     {
      "id": 1631215,
@@ -1187,21 +1187,21 @@
   "DAL": {
    "id": 1610612742,
    "name": "Dallas Mavericks",
-   "elo": 1516.0,
+   "elo": 1537.8,
    "recent": {
-    "ORTG": 116.1117,
-    "DRTG": 110.5865,
-    "NET": 5.5252,
-    "PACE": 99.93,
-    "MARGIN": 5.7,
-    "EFG": 0.5447,
-    "TOV_PCT": 0.1421,
-    "ORB_PCT": 0.3148,
-    "FT_RATE": 0.2936,
-    "OPP_EFG": 0.5416,
-    "OPP_TOV_PCT": 0.1655,
-    "DRB_PCT": 0.7206,
-    "OPP_FT_RATE": 0.2504
+    "ORTG": 120.9235,
+    "DRTG": 112.79,
+    "NET": 8.1334,
+    "PACE": 98.278,
+    "MARGIN": 8.2,
+    "EFG": 0.5716,
+    "TOV_PCT": 0.1511,
+    "ORB_PCT": 0.3557,
+    "FT_RATE": 0.3395,
+    "OPP_EFG": 0.5405,
+    "OPP_TOV_PCT": 0.1518,
+    "DRB_PCT": 0.7166,
+    "OPP_FT_RATE": 0.225
    },
    "players": [
     {
@@ -1332,7 +1332,7 @@
      "mpg_recent": 4.6,
      "glue": -0.583,
      "mpg_season": 4.2,
-     "counts_if_out": true
+     "counts_if_out": false
     },
     {
      "id": 1643547,
@@ -1389,21 +1389,21 @@
   "DEN": {
    "id": 1610612743,
    "name": "Denver Nuggets",
-   "elo": 1536.5,
+   "elo": 1585.5,
    "recent": {
-    "ORTG": 111.0573,
-    "DRTG": 114.3232,
-    "NET": -3.2659,
-    "PACE": 102.316,
-    "MARGIN": -3.3,
-    "EFG": 0.5448,
-    "TOV_PCT": 0.1337,
-    "ORB_PCT": 0.1957,
-    "FT_RATE": 0.2881,
-    "OPP_EFG": 0.5579,
-    "OPP_TOV_PCT": 0.1521,
-    "DRB_PCT": 0.7253,
-    "OPP_FT_RATE": 0.2717
+    "ORTG": 115.1819,
+    "DRTG": 109.2043,
+    "NET": 5.9776,
+    "PACE": 103.766,
+    "MARGIN": 6.2,
+    "EFG": 0.5612,
+    "TOV_PCT": 0.1274,
+    "ORB_PCT": 0.218,
+    "FT_RATE": 0.299,
+    "OPP_EFG": 0.5363,
+    "OPP_TOV_PCT": 0.1795,
+    "DRB_PCT": 0.7055,
+    "OPP_FT_RATE": 0.2815
    },
    "players": [
     {
@@ -1581,21 +1581,21 @@
   "DET": {
    "id": 1610612765,
    "name": "Detroit Pistons",
-   "elo": 1600.3,
+   "elo": 1603.2,
    "recent": {
-    "ORTG": 110.3444,
-    "DRTG": 109.1327,
-    "NET": 1.2117,
-    "PACE": 97.516,
-    "MARGIN": 1.3,
-    "EFG": 0.5394,
-    "TOV_PCT": 0.1467,
-    "ORB_PCT": 0.2412,
-    "FT_RATE": 0.277,
-    "OPP_EFG": 0.5269,
-    "OPP_TOV_PCT": 0.1746,
-    "DRB_PCT": 0.6784,
-    "OPP_FT_RATE": 0.3082
+    "ORTG": 113.5794,
+    "DRTG": 114.0971,
+    "NET": -0.5177,
+    "PACE": 98.136,
+    "MARGIN": -0.6,
+    "EFG": 0.5483,
+    "TOV_PCT": 0.1399,
+    "ORB_PCT": 0.2497,
+    "FT_RATE": 0.2705,
+    "OPP_EFG": 0.5558,
+    "OPP_TOV_PCT": 0.1589,
+    "DRB_PCT": 0.7062,
+    "OPP_FT_RATE": 0.3549
    },
    "players": [
     {
@@ -1783,21 +1783,21 @@
   "GSW": {
    "id": 1610612744,
    "name": "Golden State Warriors",
-   "elo": 1473.4,
+   "elo": 1457.7,
    "recent": {
-    "ORTG": 113.9512,
-    "DRTG": 114.0692,
-    "NET": -0.1181,
-    "PACE": 102.108,
-    "MARGIN": -0.1,
-    "EFG": 0.5712,
-    "TOV_PCT": 0.1717,
-    "ORB_PCT": 0.2833,
-    "FT_RATE": 0.2584,
-    "OPP_EFG": 0.5682,
-    "OPP_TOV_PCT": 0.1455,
-    "DRB_PCT": 0.7573,
-    "OPP_FT_RATE": 0.2803
+    "ORTG": 112.1058,
+    "DRTG": 115.3242,
+    "NET": -3.2184,
+    "PACE": 100.516,
+    "MARGIN": -3.2,
+    "EFG": 0.5428,
+    "TOV_PCT": 0.1622,
+    "ORB_PCT": 0.2935,
+    "FT_RATE": 0.2654,
+    "OPP_EFG": 0.5656,
+    "OPP_TOV_PCT": 0.147,
+    "DRB_PCT": 0.7042,
+    "OPP_FT_RATE": 0.2574
    },
    "players": [
     {
@@ -1985,21 +1985,21 @@
   "HOU": {
    "id": 1610612745,
    "name": "Houston Rockets",
-   "elo": 1656.5,
+   "elo": 1640.9,
    "recent": {
-    "ORTG": 119.0225,
-    "DRTG": 107.937,
-    "NET": 11.0856,
-    "PACE": 100.222,
-    "MARGIN": 10.9,
-    "EFG": 0.5807,
-    "TOV_PCT": 0.1385,
-    "ORB_PCT": 0.2889,
-    "FT_RATE": 0.314,
-    "OPP_EFG": 0.5139,
-    "OPP_TOV_PCT": 0.1478,
-    "DRB_PCT": 0.7343,
-    "OPP_FT_RATE": 0.2436
+    "ORTG": 115.1478,
+    "DRTG": 109.0077,
+    "NET": 6.14,
+    "PACE": 101.314,
+    "MARGIN": 6.2,
+    "EFG": 0.5513,
+    "TOV_PCT": 0.1511,
+    "ORB_PCT": 0.3053,
+    "FT_RATE": 0.3411,
+    "OPP_EFG": 0.5256,
+    "OPP_TOV_PCT": 0.1474,
+    "DRB_PCT": 0.7508,
+    "OPP_FT_RATE": 0.2613
    },
    "players": [
     {
@@ -2177,21 +2177,21 @@
   "IND": {
    "id": 1610612754,
    "name": "Indiana Pacers",
-   "elo": 1459.9,
+   "elo": 1496.0,
    "recent": {
-    "ORTG": 115.7657,
-    "DRTG": 109.7364,
-    "NET": 6.0292,
-    "PACE": 100.522,
-    "MARGIN": 6.1,
-    "EFG": 0.5612,
-    "TOV_PCT": 0.1341,
-    "ORB_PCT": 0.2657,
-    "FT_RATE": 0.2633,
-    "OPP_EFG": 0.5353,
-    "OPP_TOV_PCT": 0.1484,
-    "DRB_PCT": 0.7501,
-    "OPP_FT_RATE": 0.2593
+    "ORTG": 116.7283,
+    "DRTG": 109.4063,
+    "NET": 7.3221,
+    "PACE": 99.754,
+    "MARGIN": 7.3,
+    "EFG": 0.5777,
+    "TOV_PCT": 0.1443,
+    "ORB_PCT": 0.2606,
+    "FT_RATE": 0.2691,
+    "OPP_EFG": 0.5231,
+    "OPP_TOV_PCT": 0.1447,
+    "DRB_PCT": 0.7384,
+    "OPP_FT_RATE": 0.2653
    },
    "players": [
     {
@@ -2282,7 +2282,7 @@
      "mpg_recent": 20.2,
      "glue": 0.19,
      "mpg_season": 21.048,
-     "counts_if_out": true
+     "counts_if_out": false
     },
     {
      "id": 1641738,
@@ -2379,21 +2379,21 @@
   "LAC": {
    "id": 1610612746,
    "name": "Los Angeles Clippers",
-   "elo": 1407.4,
+   "elo": 1371.0,
    "recent": {
-    "ORTG": 103.6871,
-    "DRTG": 110.3575,
-    "NET": -6.6705,
-    "PACE": 99.7393,
-    "MARGIN": -6.7,
-    "EFG": 0.5109,
-    "TOV_PCT": 0.1523,
-    "ORB_PCT": 0.2149,
-    "FT_RATE": 0.2596,
-    "OPP_EFG": 0.5365,
-    "OPP_TOV_PCT": 0.152,
-    "DRB_PCT": 0.7195,
-    "OPP_FT_RATE": 0.2707
+    "ORTG": 103.1194,
+    "DRTG": 114.7058,
+    "NET": -11.5864,
+    "PACE": 101.6813,
+    "MARGIN": -11.9,
+    "EFG": 0.5066,
+    "TOV_PCT": 0.1524,
+    "ORB_PCT": 0.2168,
+    "FT_RATE": 0.2823,
+    "OPP_EFG": 0.5535,
+    "OPP_TOV_PCT": 0.1364,
+    "DRB_PCT": 0.739,
+    "OPP_FT_RATE": 0.2837
    },
    "players": [
     {
@@ -2571,21 +2571,21 @@
   "LAL": {
    "id": 1610612747,
    "name": "Los Angeles Lakers",
-   "elo": 1649.4,
+   "elo": 1598.9,
    "recent": {
-    "ORTG": 113.7686,
-    "DRTG": 109.4741,
-    "NET": 4.2945,
-    "PACE": 100.696,
-    "MARGIN": 4.3,
-    "EFG": 0.5555,
-    "TOV_PCT": 0.157,
-    "ORB_PCT": 0.2827,
-    "FT_RATE": 0.3072,
-    "OPP_EFG": 0.5379,
-    "OPP_TOV_PCT": 0.1603,
-    "DRB_PCT": 0.6999,
-    "OPP_FT_RATE": 0.2371
+    "ORTG": 113.7374,
+    "DRTG": 112.9775,
+    "NET": 0.7599,
+    "PACE": 100.83,
+    "MARGIN": 0.6,
+    "EFG": 0.5553,
+    "TOV_PCT": 0.1586,
+    "ORB_PCT": 0.2856,
+    "FT_RATE": 0.3298,
+    "OPP_EFG": 0.5485,
+    "OPP_TOV_PCT": 0.1483,
+    "DRB_PCT": 0.709,
+    "OPP_FT_RATE": 0.2413
    },
    "players": [
     {
@@ -2773,21 +2773,21 @@
   "MEM": {
    "id": 1610612763,
    "name": "Memphis Grizzlies",
-   "elo": 1517.4,
+   "elo": 1536.4,
    "recent": {
-    "ORTG": 108.9899,
-    "DRTG": 109.396,
-    "NET": -0.406,
-    "PACE": 98.54,
-    "MARGIN": -0.2,
-    "EFG": 0.5196,
-    "TOV_PCT": 0.1665,
-    "ORB_PCT": 0.3147,
-    "FT_RATE": 0.2516,
-    "OPP_EFG": 0.5359,
-    "OPP_TOV_PCT": 0.142,
-    "DRB_PCT": 0.7417,
-    "OPP_FT_RATE": 0.2772
+    "ORTG": 113.6136,
+    "DRTG": 108.8213,
+    "NET": 4.7923,
+    "PACE": 100.132,
+    "MARGIN": 5.1,
+    "EFG": 0.5528,
+    "TOV_PCT": 0.169,
+    "ORB_PCT": 0.2991,
+    "FT_RATE": 0.2914,
+    "OPP_EFG": 0.5268,
+    "OPP_TOV_PCT": 0.1515,
+    "DRB_PCT": 0.7247,
+    "OPP_FT_RATE": 0.2809
    },
    "players": [
     {
@@ -2808,7 +2808,7 @@
      "mpg_recent": 27.8,
      "glue": -0.225,
      "mpg_season": 29.158,
-     "counts_if_out": true
+     "counts_if_out": false
     },
     {
      "id": 1642907,
@@ -2975,21 +2975,21 @@
   "MIA": {
    "id": 1610612748,
    "name": "Miami Heat",
-   "elo": 1577.2,
+   "elo": 1517.9,
    "recent": {
-    "ORTG": 112.4845,
-    "DRTG": 107.3139,
-    "NET": 5.1706,
-    "PACE": 103.394,
-    "MARGIN": 5.4,
-    "EFG": 0.5569,
-    "TOV_PCT": 0.1481,
-    "ORB_PCT": 0.2715,
-    "FT_RATE": 0.3107,
-    "OPP_EFG": 0.5316,
-    "OPP_TOV_PCT": 0.1654,
-    "DRB_PCT": 0.7379,
-    "OPP_FT_RATE": 0.2367
+    "ORTG": 112.4463,
+    "DRTG": 112.6614,
+    "NET": -0.2151,
+    "PACE": 102.944,
+    "MARGIN": -0.2,
+    "EFG": 0.5509,
+    "TOV_PCT": 0.1402,
+    "ORB_PCT": 0.2548,
+    "FT_RATE": 0.3183,
+    "OPP_EFG": 0.5392,
+    "OPP_TOV_PCT": 0.144,
+    "DRB_PCT": 0.7122,
+    "OPP_FT_RATE": 0.2186
    },
    "players": [
     {
@@ -3167,21 +3167,21 @@
   "MIL": {
    "id": 1610612749,
    "name": "Milwaukee Bucks",
-   "elo": 1322.9,
+   "elo": 1304.1,
    "recent": {
-    "ORTG": 110.573,
-    "DRTG": 119.5219,
-    "NET": -8.9489,
-    "PACE": 101.544,
-    "MARGIN": -9.2,
-    "EFG": 0.5507,
-    "TOV_PCT": 0.1518,
+    "ORTG": 104.1169,
+    "DRTG": 120.1818,
+    "NET": -16.0649,
+    "PACE": 100.91,
+    "MARGIN": -16.2,
+    "EFG": 0.5071,
+    "TOV_PCT": 0.152,
     "ORB_PCT": 0.2534,
-    "FT_RATE": 0.2207,
-    "OPP_EFG": 0.5745,
-    "OPP_TOV_PCT": 0.1266,
-    "DRB_PCT": 0.7213,
-    "OPP_FT_RATE": 0.2609
+    "FT_RATE": 0.2301,
+    "OPP_EFG": 0.5812,
+    "OPP_TOV_PCT": 0.1475,
+    "DRB_PCT": 0.679,
+    "OPP_FT_RATE": 0.2911
    },
    "players": [
     {
@@ -3262,7 +3262,7 @@
      "mpg_recent": 25.0,
      "glue": 0.149,
      "mpg_season": 26.211,
-     "counts_if_out": true
+     "counts_if_out": false
     },
     {
      "id": 1642857,
@@ -3359,21 +3359,21 @@
   "MIN": {
    "id": 1610612750,
    "name": "Minnesota Timberwolves",
-   "elo": 1602.0,
+   "elo": 1592.8,
    "recent": {
-    "ORTG": 114.3324,
-    "DRTG": 112.4123,
-    "NET": 1.9202,
-    "PACE": 101.256,
-    "MARGIN": 2.0,
-    "EFG": 0.5623,
-    "TOV_PCT": 0.1472,
-    "ORB_PCT": 0.3134,
-    "FT_RATE": 0.2782,
-    "OPP_EFG": 0.5348,
-    "OPP_TOV_PCT": 0.154,
-    "DRB_PCT": 0.7334,
-    "OPP_FT_RATE": 0.2958
+    "ORTG": 111.2684,
+    "DRTG": 111.2139,
+    "NET": 0.0545,
+    "PACE": 101.762,
+    "MARGIN": 0.1,
+    "EFG": 0.5509,
+    "TOV_PCT": 0.1587,
+    "ORB_PCT": 0.3124,
+    "FT_RATE": 0.2633,
+    "OPP_EFG": 0.5233,
+    "OPP_TOV_PCT": 0.1345,
+    "DRB_PCT": 0.7392,
+    "OPP_FT_RATE": 0.2715
    },
    "players": [
     {
@@ -3551,21 +3551,21 @@
   "NOP": {
    "id": 1610612740,
    "name": "New Orleans Pelicans",
-   "elo": 1351.8,
+   "elo": 1326.8,
    "recent": {
-    "ORTG": 110.054,
-    "DRTG": 111.4347,
-    "NET": -1.3807,
-    "PACE": 102.1396,
-    "MARGIN": -1.4,
-    "EFG": 0.5049,
-    "TOV_PCT": 0.1351,
-    "ORB_PCT": 0.2695,
-    "FT_RATE": 0.3628,
-    "OPP_EFG": 0.5327,
-    "OPP_TOV_PCT": 0.1588,
-    "DRB_PCT": 0.6884,
-    "OPP_FT_RATE": 0.3058
+    "ORTG": 104.7257,
+    "DRTG": 111.2029,
+    "NET": -6.4771,
+    "PACE": 99.7796,
+    "MARGIN": -6.4,
+    "EFG": 0.4931,
+    "TOV_PCT": 0.1426,
+    "ORB_PCT": 0.2484,
+    "FT_RATE": 0.3189,
+    "OPP_EFG": 0.5431,
+    "OPP_TOV_PCT": 0.169,
+    "DRB_PCT": 0.698,
+    "OPP_FT_RATE": 0.2747
    },
    "players": [
     {
@@ -3753,21 +3753,21 @@
   "NYK": {
    "id": 1610612752,
    "name": "New York Knicks",
-   "elo": 1561.6,
+   "elo": 1528.7,
    "recent": {
-    "ORTG": 109.6999,
-    "DRTG": 113.3925,
-    "NET": -3.6927,
-    "PACE": 99.406,
-    "MARGIN": -3.8,
-    "EFG": 0.5364,
-    "TOV_PCT": 0.1258,
-    "ORB_PCT": 0.2082,
-    "FT_RATE": 0.2453,
-    "OPP_EFG": 0.537,
-    "OPP_TOV_PCT": 0.1334,
-    "DRB_PCT": 0.7262,
-    "OPP_FT_RATE": 0.3089
+    "ORTG": 110.1843,
+    "DRTG": 110.8467,
+    "NET": -0.6624,
+    "PACE": 97.744,
+    "MARGIN": -0.7,
+    "EFG": 0.5332,
+    "TOV_PCT": 0.13,
+    "ORB_PCT": 0.2369,
+    "FT_RATE": 0.2384,
+    "OPP_EFG": 0.5235,
+    "OPP_TOV_PCT": 0.1426,
+    "DRB_PCT": 0.742,
+    "OPP_FT_RATE": 0.3309
    },
    "players": [
     {
@@ -3945,21 +3945,21 @@
   "OKC": {
    "id": 1610612760,
    "name": "Oklahoma City Thunder",
-   "elo": 1558.3,
+   "elo": 1600.4,
    "recent": {
-    "ORTG": 115.0508,
-    "DRTG": 115.0133,
-    "NET": 0.0376,
-    "PACE": 98.462,
-    "MARGIN": 0.0,
-    "EFG": 0.5244,
-    "TOV_PCT": 0.1058,
-    "ORB_PCT": 0.2947,
-    "FT_RATE": 0.2376,
-    "OPP_EFG": 0.5461,
-    "OPP_TOV_PCT": 0.143,
-    "DRB_PCT": 0.6909,
-    "OPP_FT_RATE": 0.2327
+    "ORTG": 118.0879,
+    "DRTG": 112.6793,
+    "NET": 5.4086,
+    "PACE": 97.686,
+    "MARGIN": 5.4,
+    "EFG": 0.5573,
+    "TOV_PCT": 0.1373,
+    "ORB_PCT": 0.3058,
+    "FT_RATE": 0.2612,
+    "OPP_EFG": 0.5332,
+    "OPP_TOV_PCT": 0.1474,
+    "DRB_PCT": 0.6851,
+    "OPP_FT_RATE": 0.2436
    },
    "players": [
     {
@@ -4147,21 +4147,21 @@
   "ORL": {
    "id": 1610612753,
    "name": "Orlando Magic",
-   "elo": 1530.0,
+   "elo": 1528.0,
    "recent": {
-    "ORTG": 114.375,
-    "DRTG": 106.4502,
-    "NET": 7.9248,
-    "PACE": 96.404,
-    "MARGIN": 7.6,
-    "EFG": 0.5415,
-    "TOV_PCT": 0.1593,
-    "ORB_PCT": 0.3527,
-    "FT_RATE": 0.2698,
-    "OPP_EFG": 0.5007,
-    "OPP_TOV_PCT": 0.1303,
-    "DRB_PCT": 0.7624,
-    "OPP_FT_RATE": 0.2734
+    "ORTG": 113.6103,
+    "DRTG": 106.548,
+    "NET": 7.0623,
+    "PACE": 97.932,
+    "MARGIN": 7.2,
+    "EFG": 0.5431,
+    "TOV_PCT": 0.1587,
+    "ORB_PCT": 0.3157,
+    "FT_RATE": 0.2874,
+    "OPP_EFG": 0.5058,
+    "OPP_TOV_PCT": 0.1373,
+    "DRB_PCT": 0.7469,
+    "OPP_FT_RATE": 0.2841
    },
    "players": [
     {
@@ -4349,21 +4349,21 @@
   "PHI": {
    "id": 1610612755,
    "name": "Philadelphia 76ers",
-   "elo": 1516.3,
+   "elo": 1525.9,
    "recent": {
-    "ORTG": 106.5997,
-    "DRTG": 112.8183,
-    "NET": -6.2186,
-    "PACE": 97.532,
-    "MARGIN": -5.8,
-    "EFG": 0.5066,
-    "TOV_PCT": 0.1279,
-    "ORB_PCT": 0.2234,
-    "FT_RATE": 0.2528,
-    "OPP_EFG": 0.547,
-    "OPP_TOV_PCT": 0.1546,
-    "DRB_PCT": 0.7053,
-    "OPP_FT_RATE": 0.2261
+    "ORTG": 108.1854,
+    "DRTG": 115.5825,
+    "NET": -7.3971,
+    "PACE": 97.906,
+    "MARGIN": -7.1,
+    "EFG": 0.5132,
+    "TOV_PCT": 0.1234,
+    "ORB_PCT": 0.2179,
+    "FT_RATE": 0.2829,
+    "OPP_EFG": 0.5655,
+    "OPP_TOV_PCT": 0.17,
+    "DRB_PCT": 0.6727,
+    "OPP_FT_RATE": 0.2498
    },
    "players": [
     {
@@ -4541,21 +4541,21 @@
   "PHX": {
    "id": 1610612756,
    "name": "Phoenix Suns",
-   "elo": 1522.2,
+   "elo": 1509.6,
    "recent": {
-    "ORTG": 113.2036,
-    "DRTG": 114.6948,
-    "NET": -1.4912,
-    "PACE": 98.872,
-    "MARGIN": -1.2,
-    "EFG": 0.5483,
-    "TOV_PCT": 0.1521,
-    "ORB_PCT": 0.2932,
-    "FT_RATE": 0.257,
-    "OPP_EFG": 0.5526,
-    "OPP_TOV_PCT": 0.1405,
-    "DRB_PCT": 0.7104,
-    "OPP_FT_RATE": 0.2342
+    "ORTG": 113.2024,
+    "DRTG": 114.9405,
+    "NET": -1.7381,
+    "PACE": 98.086,
+    "MARGIN": -1.4,
+    "EFG": 0.5331,
+    "TOV_PCT": 0.1332,
+    "ORB_PCT": 0.2846,
+    "FT_RATE": 0.2695,
+    "OPP_EFG": 0.5536,
+    "OPP_TOV_PCT": 0.1585,
+    "DRB_PCT": 0.6846,
+    "OPP_FT_RATE": 0.2758
    },
    "players": [
     {
@@ -4733,21 +4733,21 @@
   "POR": {
    "id": 1610612757,
    "name": "Portland Trail Blazers",
-   "elo": 1551.4,
+   "elo": 1507.8,
    "recent": {
-    "ORTG": 106.0201,
-    "DRTG": 107.9759,
-    "NET": -1.9558,
-    "PACE": 101.3348,
-    "MARGIN": -2.0,
-    "EFG": 0.5054,
-    "TOV_PCT": 0.1723,
-    "ORB_PCT": 0.3335,
-    "FT_RATE": 0.2534,
-    "OPP_EFG": 0.506,
-    "OPP_TOV_PCT": 0.1327,
-    "DRB_PCT": 0.7523,
-    "OPP_FT_RATE": 0.326
+    "ORTG": 100.9909,
+    "DRTG": 108.8254,
+    "NET": -7.8345,
+    "PACE": 101.4361,
+    "MARGIN": -8.2,
+    "EFG": 0.4921,
+    "TOV_PCT": 0.1748,
+    "ORB_PCT": 0.305,
+    "FT_RATE": 0.2413,
+    "OPP_EFG": 0.5205,
+    "OPP_TOV_PCT": 0.1473,
+    "DRB_PCT": 0.7435,
+    "OPP_FT_RATE": 0.3131
    },
    "players": [
     {
@@ -4935,21 +4935,21 @@
   "SAC": {
    "id": 1610612758,
    "name": "Sacramento Kings",
-   "elo": 1303.1,
+   "elo": 1284.5,
    "recent": {
-    "ORTG": 105.4704,
-    "DRTG": 115.1395,
-    "NET": -9.6691,
-    "PACE": 101.282,
-    "MARGIN": -9.8,
-    "EFG": 0.5045,
-    "TOV_PCT": 0.1504,
-    "ORB_PCT": 0.2829,
-    "FT_RATE": 0.2503,
-    "OPP_EFG": 0.5403,
-    "OPP_TOV_PCT": 0.1348,
-    "DRB_PCT": 0.7112,
-    "OPP_FT_RATE": 0.2929
+    "ORTG": 106.7729,
+    "DRTG": 115.7897,
+    "NET": -9.0168,
+    "PACE": 101.768,
+    "MARGIN": -9.3,
+    "EFG": 0.5134,
+    "TOV_PCT": 0.147,
+    "ORB_PCT": 0.2702,
+    "FT_RATE": 0.2547,
+    "OPP_EFG": 0.5459,
+    "OPP_TOV_PCT": 0.1345,
+    "DRB_PCT": 0.7219,
+    "OPP_FT_RATE": 0.3425
    },
    "players": [
     {
@@ -5127,21 +5127,21 @@
   "SAS": {
    "id": 1610612759,
    "name": "San Antonio Spurs",
-   "elo": 1706.3,
+   "elo": 1726.3,
    "recent": {
-    "ORTG": 112.9931,
-    "DRTG": 105.9477,
-    "NET": 7.0454,
-    "PACE": 100.6793,
-    "MARGIN": 7.1,
-    "EFG": 0.5434,
-    "TOV_PCT": 0.1279,
-    "ORB_PCT": 0.2374,
-    "FT_RATE": 0.2976,
-    "OPP_EFG": 0.5266,
-    "OPP_TOV_PCT": 0.1534,
-    "DRB_PCT": 0.771,
-    "OPP_FT_RATE": 0.256
+    "ORTG": 109.7385,
+    "DRTG": 99.0345,
+    "NET": 10.704,
+    "PACE": 98.8793,
+    "MARGIN": 10.6,
+    "EFG": 0.5057,
+    "TOV_PCT": 0.131,
+    "ORB_PCT": 0.2764,
+    "FT_RATE": 0.3174,
+    "OPP_EFG": 0.4806,
+    "OPP_TOV_PCT": 0.1511,
+    "DRB_PCT": 0.7605,
+    "OPP_FT_RATE": 0.2696
    },
    "players": [
     {
@@ -5319,21 +5319,21 @@
   "TOR": {
    "id": 1610612761,
    "name": "Toronto Raptors",
-   "elo": 1490.3,
+   "elo": 1466.3,
    "recent": {
-    "ORTG": 114.5766,
-    "DRTG": 113.3247,
-    "NET": 1.252,
-    "PACE": 98.602,
-    "MARGIN": 1.1,
-    "EFG": 0.5211,
-    "TOV_PCT": 0.135,
-    "ORB_PCT": 0.3078,
-    "FT_RATE": 0.3423,
-    "OPP_EFG": 0.56,
-    "OPP_TOV_PCT": 0.1605,
-    "DRB_PCT": 0.7364,
-    "OPP_FT_RATE": 0.3491
+    "ORTG": 106.0322,
+    "DRTG": 111.6677,
+    "NET": -5.6355,
+    "PACE": 99.304,
+    "MARGIN": -5.5,
+    "EFG": 0.479,
+    "TOV_PCT": 0.138,
+    "ORB_PCT": 0.2843,
+    "FT_RATE": 0.316,
+    "OPP_EFG": 0.5736,
+    "OPP_TOV_PCT": 0.1774,
+    "DRB_PCT": 0.7416,
+    "OPP_FT_RATE": 0.2943
    },
    "players": [
     {
@@ -5454,7 +5454,7 @@
      "mpg_recent": 9.3,
      "glue": 0.634,
      "mpg_season": 9.357,
-     "counts_if_out": true
+     "counts_if_out": false
     },
     {
      "id": 203937,
@@ -5511,21 +5511,21 @@
   "UTA": {
    "id": 1610612762,
    "name": "Utah Jazz",
-   "elo": 1353.3,
+   "elo": 1377.6,
    "recent": {
-    "ORTG": 110.6936,
-    "DRTG": 115.4047,
-    "NET": -4.7111,
-    "PACE": 104.932,
-    "MARGIN": -5.1,
+    "ORTG": 115.2394,
+    "DRTG": 117.9121,
+    "NET": -2.6727,
+    "PACE": 104.008,
+    "MARGIN": -3.0,
     "EFG": 0.5747,
-    "TOV_PCT": 0.1729,
-    "ORB_PCT": 0.2153,
-    "FT_RATE": 0.2997,
-    "OPP_EFG": 0.5562,
-    "OPP_TOV_PCT": 0.1324,
-    "DRB_PCT": 0.7277,
-    "OPP_FT_RATE": 0.2839
+    "TOV_PCT": 0.1529,
+    "ORB_PCT": 0.2337,
+    "FT_RATE": 0.2892,
+    "OPP_EFG": 0.5754,
+    "OPP_TOV_PCT": 0.131,
+    "DRB_PCT": 0.7406,
+    "OPP_FT_RATE": 0.3047
    },
    "players": [
     {
@@ -5656,7 +5656,7 @@
      "mpg_recent": 19.7,
      "glue": 0.18,
      "mpg_season": 22.353,
-     "counts_if_out": true
+     "counts_if_out": false
     },
     {
      "id": 1642271,
@@ -5713,21 +5713,21 @@
   "WAS": {
    "id": 1610612764,
    "name": "Washington Wizards",
-   "elo": 1342.4,
+   "elo": 1350.7,
    "recent": {
-    "ORTG": 107.7293,
-    "DRTG": 117.1708,
-    "NET": -9.4415,
-    "PACE": 98.964,
-    "MARGIN": -9.1,
-    "EFG": 0.5146,
-    "TOV_PCT": 0.13,
-    "ORB_PCT": 0.2299,
-    "FT_RATE": 0.2723,
-    "OPP_EFG": 0.5606,
-    "OPP_TOV_PCT": 0.1347,
-    "DRB_PCT": 0.7265,
-    "OPP_FT_RATE": 0.268
+    "ORTG": 106.3993,
+    "DRTG": 112.1604,
+    "NET": -5.761,
+    "PACE": 100.594,
+    "MARGIN": -5.6,
+    "EFG": 0.5313,
+    "TOV_PCT": 0.1596,
+    "ORB_PCT": 0.2232,
+    "FT_RATE": 0.2678,
+    "OPP_EFG": 0.5334,
+    "OPP_TOV_PCT": 0.1462,
+    "DRB_PCT": 0.7057,
+    "OPP_FT_RATE": 0.2615
    },
    "players": [
     {
@@ -5818,7 +5818,7 @@
      "mpg_recent": 9.2,
      "glue": 0.338,
      "mpg_season": 4.333,
-     "counts_if_out": true
+     "counts_if_out": false
     },
     {
      "id": 1642860,
