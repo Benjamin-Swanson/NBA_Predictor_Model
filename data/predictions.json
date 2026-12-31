@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:04:32+00:00",
+ "generated_at": "2026-12-31T23:10:23+00:00",
  "date": "2026-12-31",
  "ratings_through": "2026-12-30",
  "unmatched_injuries": [
@@ -20,15 +20,15 @@
    "neutral": false,
    "home_name": "Charlotte Hornets",
    "away_name": "San Antonio Spurs",
-   "home_win_prob": 0.3638,
-   "home_pts": 104.6,
-   "away_pts": 109.5,
+   "home_win_prob": 0.3809,
+   "home_pts": 104.9,
+   "away_pts": 109.2,
    "margin_pct": {
-    "5": -27.8,
-    "25": -13.9,
-    "50": -4.7,
-    "75": 4.5,
-    "95": 17.4
+    "5": -27.2,
+    "25": -13.3,
+    "50": -4.0,
+    "75": 5.1,
+    "95": 18.0
    },
    "total_mean": 214.2,
    "total_pct": {
@@ -43,9 +43,9 @@
    "injuries_home": [
     {
      "name": "Grant Williams",
-     "status": "Out",
+     "status": "Day-To-Day",
      "note": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
-     "out": true
+     "out": false
     },
     {
      "name": "Kon Knueppel",
@@ -97,32 +97,32 @@
    "neutral": false,
    "home_name": "Atlanta Hawks",
    "away_name": "Milwaukee Bucks",
-   "home_win_prob": 0.8243,
-   "home_pts": 118.8,
-   "away_pts": 105.9,
+   "home_win_prob": 0.8222,
+   "home_pts": 118.5,
+   "away_pts": 105.8,
    "margin_pct": {
-    "5": -10.1,
-    "25": 3.8,
-    "50": 13.0,
-    "75": 22.2,
-    "95": 35.1
+    "5": -10.2,
+    "25": 3.7,
+    "50": 12.9,
+    "75": 22.1,
+    "95": 35.0
    },
-   "total_mean": 224.8,
+   "total_mean": 224.5,
    "total_pct": {
-    "5": 195.0,
-    "25": 212.5,
-    "50": 224.8,
-    "75": 237.0,
-    "95": 254.5
+    "5": 194.6,
+    "25": 212.2,
+    "50": 224.5,
+    "75": 236.7,
+    "95": 254.1
    },
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
     {
      "name": "Jock Landale",
-     "status": "Out",
+     "status": "Day-To-Day",
      "note": "Landale (knee) has been ruled out for Thursday's game against the Bucks.",
-     "out": true
+     "out": false
     },
     {
      "name": "Mouhamed Gueye",
@@ -158,9 +158,9 @@
    "injuries_away": [
     {
      "name": "Ryan Rollins",
-     "status": "Out",
+     "status": "Day-To-Day",
      "note": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks.",
-     "out": true
+     "out": false
     },
     {
      "name": "Kyle Kuzma",
@@ -192,23 +192,23 @@
    "neutral": false,
    "home_name": "Cleveland Cavaliers",
    "away_name": "Los Angeles Clippers",
-   "home_win_prob": 0.7305,
+   "home_win_prob": 0.7136,
    "home_pts": 117.6,
-   "away_pts": 109.4,
+   "away_pts": 110.1,
    "margin_pct": {
-    "5": -14.6,
-    "25": -0.8,
-    "50": 8.5,
-    "75": 17.6,
-    "95": 30.6
+    "5": -15.4,
+    "25": -1.5,
+    "50": 7.8,
+    "75": 16.9,
+    "95": 29.8
    },
-   "total_mean": 227.1,
+   "total_mean": 227.8,
    "total_pct": {
-    "5": 197.3,
-    "25": 214.9,
-    "50": 227.2,
-    "75": 239.4,
-    "95": 256.8
+    "5": 198.0,
+    "25": 215.5,
+    "50": 227.8,
+    "75": 240.0,
+    "95": 257.5
    },
    "rest_home": 3,
    "rest_away": 2,
@@ -229,9 +229,9 @@
    "injuries_away": [
     {
      "name": "Baba Miller",
-     "status": "Out",
+     "status": "Day-To-Day",
      "note": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-     "out": true
+     "out": false
     },
     {
      "name": "Bradley Beal",
