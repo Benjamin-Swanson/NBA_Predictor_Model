@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:00:36+00:00",
+ "generated_at": "2026-12-31T21:04:32+00:00",
  "date": "2026-12-31",
  "ratings_through": "2026-12-30",
  "unmatched_injuries": [
@@ -97,15 +97,15 @@
    "neutral": false,
    "home_name": "Atlanta Hawks",
    "away_name": "Milwaukee Bucks",
-   "home_win_prob": 0.8369,
-   "home_pts": 119.2,
-   "away_pts": 105.5,
+   "home_win_prob": 0.8243,
+   "home_pts": 118.8,
+   "away_pts": 105.9,
    "margin_pct": {
-    "5": -9.3,
-    "25": 4.5,
-    "50": 13.8,
-    "75": 22.9,
-    "95": 35.9
+    "5": -10.1,
+    "25": 3.8,
+    "50": 13.0,
+    "75": 22.2,
+    "95": 35.1
    },
    "total_mean": 224.8,
    "total_pct": {
@@ -118,6 +118,12 @@
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
+    {
+     "name": "Jock Landale",
+     "status": "Out",
+     "note": "Landale (knee) has been ruled out for Thursday's game against the Bucks.",
+     "out": true
+    },
     {
      "name": "Mouhamed Gueye",
      "status": "Out",
@@ -186,23 +192,23 @@
    "neutral": false,
    "home_name": "Cleveland Cavaliers",
    "away_name": "Los Angeles Clippers",
-   "home_win_prob": 0.7495,
-   "home_pts": 117.5,
-   "away_pts": 108.5,
+   "home_win_prob": 0.7305,
+   "home_pts": 117.6,
+   "away_pts": 109.4,
    "margin_pct": {
-    "5": -13.9,
-    "25": -0.0,
-    "50": 9.2,
-    "75": 18.4,
-    "95": 31.3
+    "5": -14.6,
+    "25": -0.8,
+    "50": 8.5,
+    "75": 17.6,
+    "95": 30.6
    },
-   "total_mean": 226.2,
+   "total_mean": 227.1,
    "total_pct": {
-    "5": 196.3,
-    "25": 213.9,
-    "50": 226.2,
-    "75": 238.4,
-    "95": 255.8
+    "5": 197.3,
+    "25": 214.9,
+    "50": 227.2,
+    "75": 239.4,
+    "95": 256.8
    },
    "rest_home": 3,
    "rest_away": 2,
@@ -225,18 +231,6 @@
      "name": "Baba Miller",
      "status": "Out",
      "note": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-     "out": true
-    },
-    {
-     "name": "Keaton Wagler",
-     "status": "Day-To-Day",
-     "note": "Wagler (left shoulder soreness) is listed as questionable for Thursday's game against Cleveland, per Ohm Youngmisuk of ESPN.com.",
-     "out": false
-    },
-    {
-     "name": "Darius Garland",
-     "status": "Out",
-     "note": "Garland (ankle) is questionable for Thursday's game in Cleveland.",
      "out": true
     },
     {
@@ -289,12 +283,6 @@
      "status": "Out",
      "note": "Jackson, who's been sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the same calf, Dustin Dopirak of The Indianapolis Star reports.",
      "out": true
-    },
-    {
-     "name": "T.J. McConnell",
-     "status": "Day-To-Day",
-     "note": "McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic.",
-     "out": false
     },
     {
      "name": "Tyrese Haliburton",
@@ -518,51 +506,63 @@
    "neutral": false,
    "home_name": "New Orleans Pelicans",
    "away_name": "Los Angeles Lakers",
-   "home_win_prob": 0.2245,
-   "home_pts": 106.5,
-   "away_pts": 116.9,
+   "home_win_prob": 0.1682,
+   "home_pts": 104.5,
+   "away_pts": 117.5,
    "margin_pct": {
-    "5": -33.3,
-    "25": -19.4,
-    "50": -10.1,
-    "75": -1.0,
-    "95": 11.9
+    "5": -35.9,
+    "25": -22.1,
+    "50": -12.8,
+    "75": -3.7,
+    "95": 9.3
    },
-   "total_mean": 223.5,
+   "total_mean": 222.1,
    "total_pct": {
-    "5": 193.7,
-    "25": 211.2,
-    "50": 223.5,
-    "75": 235.7,
-    "95": 253.2
+    "5": 192.3,
+    "25": 209.9,
+    "50": 222.2,
+    "75": 234.4,
+    "95": 251.8
    },
    "rest_home": 1,
    "rest_away": 2,
    "injuries_home": [
     {
-     "name": "Michael Porter Jr.",
+     "name": "Herbert Jones",
      "status": "Day-To-Day",
-     "note": "Porter (illness) has been ruled out for Wednesday's game against the Pistons.",
+     "note": "Jones (ankle) is listed as questionable for Thursday's game against the Lakers.",
      "out": false
+    },
+    {
+     "name": "Zion Williamson",
+     "status": "Out",
+     "note": "Williamson (lower back pain) is out for Thursday's game against the Lakers.",
+     "out": true
     },
     {
      "name": "Saddiq Bey",
      "status": "Day-To-Day",
-     "note": "Bey (illness) has been ruled out for Wednesday's game against Detroit.",
+     "note": "Bey (illness) is questionable for Thursday's game against the Lakers.",
+     "out": false
+    },
+    {
+     "name": "Michael Porter Jr.",
+     "status": "Day-To-Day",
+     "note": "Porter (illness) is questionable for Thursday's game against the Lakers.",
      "out": false
     }
    ],
    "injuries_away": [
     {
-     "name": "Chris Ma\u00f1on",
+     "name": "Walker Kessler",
      "status": "Day-To-Day",
-     "note": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento.",
+     "note": "Kessler (illness) has been downgraded to questionable for Thursday's game at New Orleans, Trevor Lane of LakersNation.com reports.",
      "out": false
     },
     {
-     "name": "Cameron Carr",
+     "name": "Chris Ma\u00f1on",
      "status": "Day-To-Day",
-     "note": "Carr (right hip contusion) is listed as probable for Thursday's game against the Pelicans, per Trevor Lane of LakersNation.com.",
+     "note": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento.",
      "out": false
     }
    ]
@@ -648,23 +648,23 @@
    "neutral": false,
    "home_name": "Phoenix Suns",
    "away_name": "New York Knicks",
-   "home_win_prob": 0.5846,
-   "home_pts": 111.6,
-   "away_pts": 108.9,
+   "home_win_prob": 0.639,
+   "home_pts": 112.4,
+   "away_pts": 107.7,
    "margin_pct": {
-    "5": -20.2,
-    "25": -6.4,
-    "50": 2.9,
-    "75": 12.0,
-    "95": 25.0
+    "5": -18.2,
+    "25": -4.4,
+    "50": 4.9,
+    "75": 14.0,
+    "95": 27.0
    },
-   "total_mean": 220.6,
+   "total_mean": 220.2,
    "total_pct": {
-    "5": 190.7,
-    "25": 208.3,
-    "50": 220.6,
-    "75": 232.8,
-    "95": 250.2
+    "5": 190.4,
+    "25": 207.9,
+    "50": 220.2,
+    "75": 232.4,
+    "95": 249.9
    },
    "rest_home": 1,
    "rest_away": 1,
@@ -689,6 +689,24 @@
     }
    ],
    "injuries_away": [
+    {
+     "name": "Landry Shamet",
+     "status": "Out",
+     "note": "Shamet (calf) has been ruled out for Thursday's game at Phoenix.",
+     "out": true
+    },
+    {
+     "name": "Jalen Brunson",
+     "status": "Day-To-Day",
+     "note": "Brunson (neck) is listed as questionable for Thursday's game against the Suns.",
+     "out": false
+    },
+    {
+     "name": "OG Anunoby",
+     "status": "Out",
+     "note": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
+     "out": true
+    },
     {
      "name": "Miles McBride",
      "status": "Out",
