@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:04:49+00:00",
+ "generated_at": "2026-12-31T19:00:36+00:00",
  "date": "2026-12-31",
  "ratings_through": "2026-12-30",
  "unmatched_injuries": [
@@ -176,7 +176,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-31T17:04:49+00:00"
+   "predicted_at": "2026-12-31T19:00:36+00:00"
   },
   {
    "game_id": "0022600479",
@@ -188,23 +188,23 @@
    "neutral": false,
    "home_name": "Cleveland Cavaliers",
    "away_name": "Los Angeles Clippers",
-   "home_win_prob": 0.7357,
-   "home_pts": 117.1,
-   "away_pts": 108.7,
+   "home_win_prob": 0.7495,
+   "home_pts": 117.5,
+   "away_pts": 108.5,
    "margin_pct": {
-    "5": -14.4,
-    "25": -0.6,
-    "50": 8.7,
-    "75": 17.8,
-    "95": 30.8
+    "5": -13.9,
+    "25": -0.0,
+    "50": 9.2,
+    "75": 18.4,
+    "95": 31.3
    },
-   "total_mean": 225.9,
+   "total_mean": 226.2,
    "total_pct": {
-    "5": 196.1,
-    "25": 213.7,
-    "50": 226.0,
-    "75": 238.2,
-    "95": 255.6
+    "5": 196.3,
+    "25": 213.9,
+    "50": 226.2,
+    "75": 238.4,
+    "95": 255.8
    },
    "rest_home": 3,
    "rest_away": 2,
@@ -225,9 +225,9 @@
    "injuries_away": [
     {
      "name": "Baba Miller",
-     "status": "Day-To-Day",
-     "note": "Miller (right foot injury management) is questionable for Thursday's game against the Cavaliers.",
-     "out": false
+     "status": "Out",
+     "note": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+     "out": true
     },
     {
      "name": "Keaton Wagler",
@@ -254,7 +254,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-31T17:04:49+00:00"
+   "predicted_at": "2026-12-31T19:00:36+00:00"
   },
   {
    "game_id": "0022600480",
@@ -288,6 +288,12 @@
    "rest_away": 2,
    "injuries_home": [
     {
+     "name": "Quenton Jackson",
+     "status": "Out",
+     "note": "Jackson, who's been sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the same calf, Dustin Dopirak of The Indianapolis Star reports.",
+     "out": true
+    },
+    {
      "name": "T.J. McConnell",
      "status": "Day-To-Day",
      "note": "McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic.",
@@ -297,12 +303,6 @@
      "name": "Tyrese Haliburton",
      "status": "Out",
      "note": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",
-     "out": true
-    },
-    {
-     "name": "Quenton Jackson",
-     "status": "Out",
-     "note": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
      "out": true
     },
     {
@@ -350,7 +350,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-31T17:04:49+00:00"
+   "predicted_at": "2026-12-31T19:00:36+00:00"
   },
   {
    "game_id": "0022600481",
@@ -446,7 +446,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-31T17:04:49+00:00"
+   "predicted_at": "2026-12-31T19:00:36+00:00"
   },
   {
    "game_id": "0022600482",
@@ -458,27 +458,33 @@
    "neutral": false,
    "home_name": "Sacramento Kings",
    "away_name": "Brooklyn Nets",
-   "home_win_prob": 0.4023,
-   "home_pts": 110.3,
-   "away_pts": 113.8,
+   "home_win_prob": 0.4047,
+   "home_pts": 110.2,
+   "away_pts": 113.6,
    "margin_pct": {
     "5": -26.4,
-    "25": -12.6,
-    "50": -3.3,
-    "75": 5.8,
+    "25": -12.5,
+    "50": -3.2,
+    "75": 5.9,
     "95": 18.8
    },
-   "total_mean": 224.3,
+   "total_mean": 224.0,
    "total_pct": {
-    "5": 194.5,
-    "25": 212.0,
-    "50": 224.3,
-    "75": 236.5,
-    "95": 254.0
+    "5": 194.2,
+    "25": 211.7,
+    "50": 224.0,
+    "75": 236.2,
+    "95": 253.7
    },
    "rest_home": 2,
    "rest_away": 2,
    "injuries_home": [
+    {
+     "name": "De'Andre Hunter",
+     "status": "Out",
+     "note": "Hunter (right hip soreness) is out for Thursday's game against the Nets.",
+     "out": true
+    },
     {
      "name": "Leaky Black",
      "status": "Out",
@@ -489,18 +495,6 @@
      "name": "Gabe Vincent",
      "status": "Out",
      "note": "Vincent (knee) is on the inactive list for Thursday's game against the Nets.",
-     "out": true
-    },
-    {
-     "name": "De'Andre Hunter",
-     "status": "Day-To-Day",
-     "note": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness.",
-     "out": false
-    },
-    {
-     "name": "Keegan Murray",
-     "status": "Out",
-     "note": "Murray (ankle) is listed as questionable for Thursday's game against the Nets.",
      "out": true
     },
     {
@@ -518,7 +512,7 @@
      "out": true
     }
    ],
-   "predicted_at": "2026-12-31T17:04:49+00:00"
+   "predicted_at": "2026-12-31T19:00:36+00:00"
   },
   {
    "game_id": "0022600483",
@@ -566,13 +560,19 @@
    ],
    "injuries_away": [
     {
+     "name": "Chris Ma\u00f1on",
+     "status": "Day-To-Day",
+     "note": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento.",
+     "out": false
+    },
+    {
      "name": "Cameron Carr",
      "status": "Day-To-Day",
      "note": "Carr (right hip contusion) is listed as probable for Thursday's game against the Pelicans, per Trevor Lane of LakersNation.com.",
      "out": false
     }
    ],
-   "predicted_at": "2026-12-31T17:04:49+00:00"
+   "predicted_at": "2026-12-31T19:00:36+00:00"
   },
   {
    "game_id": "0022600484",
@@ -636,8 +636,15 @@
      "out": true
     }
    ],
-   "injuries_away": [],
-   "predicted_at": "2026-12-31T17:04:49+00:00"
+   "injuries_away": [
+    {
+     "name": "Tim Hardaway Jr.",
+     "status": "Day-To-Day",
+     "note": "Hardaway (illness) has been downgraded to questionable for Thursday's game at Oklahoma City.",
+     "out": false
+    }
+   ],
+   "predicted_at": "2026-12-31T19:00:36+00:00"
   },
   {
    "game_id": "0022600485",
@@ -709,7 +716,7 @@
      "out": false
     }
    ],
-   "predicted_at": "2026-12-31T17:04:49+00:00"
+   "predicted_at": "2026-12-31T19:00:36+00:00"
   }
  ]
 }
