@@ -1,38 +1,128 @@
 {
- "updated": "2026-12-30T23:09:26+00:00",
- "n": 433,
- "accuracy": 0.6166,
- "log_loss": 0.6323,
- "brier": 0.2219,
- "margin_mae": 11.27,
- "band_coverage": 0.8868,
+ "updated": "2026-12-31T16:04:01+00:00",
+ "n": 439,
+ "accuracy": 0.6196,
+ "log_loss": 0.6297,
+ "brier": 0.2207,
+ "margin_mae": 11.17,
+ "band_coverage": 0.8884,
  "buckets": [
   {
    "bucket": "50-60%",
-   "games": 125,
+   "games": 126,
    "predicted": 0.547,
-   "actual": 0.456
+   "actual": 0.452
   },
   {
    "bucket": "60-70%",
-   "games": 150,
-   "predicted": 0.649,
-   "actual": 0.6
+   "games": 153,
+   "predicted": 0.648,
+   "actual": 0.608
   },
   {
    "bucket": "70-80%",
-   "games": 98,
+   "games": 99,
    "predicted": 0.743,
-   "actual": 0.694
+   "actual": 0.697
   },
   {
    "bucket": "80-100%",
-   "games": 60,
+   "games": 61,
    "predicted": 0.843,
-   "actual": 0.867
+   "actual": 0.869
   }
  ],
  "games": [
+  {
+   "date": "2026-12-30",
+   "game_id": "0022600476",
+   "away": "HOU",
+   "home": "GSW",
+   "home_win_prob": 0.417,
+   "home_won": 1,
+   "pick": "HOU",
+   "confidence": 0.583,
+   "correct": 0,
+   "proj": "115-112",
+   "final": "105-106",
+   "margin_err": 4.0,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-30",
+   "game_id": "0022600475",
+   "away": "NYK",
+   "home": "UTA",
+   "home_win_prob": 0.369,
+   "home_won": 0,
+   "pick": "NYK",
+   "confidence": 0.631,
+   "correct": 1,
+   "proj": "117-113",
+   "final": "115-111",
+   "margin_err": 0.6,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-30",
+   "game_id": "0022600474",
+   "away": "PHI",
+   "home": "PHX",
+   "home_win_prob": 0.682,
+   "home_won": 1,
+   "pick": "PHX",
+   "confidence": 0.682,
+   "correct": 1,
+   "proj": "107-114",
+   "final": "117-123",
+   "margin_err": -0.2,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-30",
+   "game_id": "0022600473",
+   "away": "BOS",
+   "home": "CHI",
+   "home_win_prob": 0.259,
+   "home_won": 0,
+   "pick": "BOS",
+   "confidence": 0.741,
+   "correct": 1,
+   "proj": "120-111",
+   "final": "115-100",
+   "margin_err": -6.0,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-30",
+   "game_id": "0022600472",
+   "away": "WAS",
+   "home": "TOR",
+   "home_win_prob": 0.626,
+   "home_won": 1,
+   "pick": "TOR",
+   "confidence": 0.626,
+   "correct": 1,
+   "proj": "106-111",
+   "final": "100-113",
+   "margin_err": 8.8,
+   "in_band": 1
+  },
+  {
+   "date": "2026-12-30",
+   "game_id": "0022600471",
+   "away": "NOP",
+   "home": "DET",
+   "home_win_prob": 0.853,
+   "home_won": 1,
+   "pick": "DET",
+   "confidence": 0.853,
+   "correct": 1,
+   "proj": "102-116",
+   "final": "97-115",
+   "margin_err": 3.3,
+   "in_band": 1
+  },
   {
    "date": "2026-12-29",
    "game_id": "0022600470",
